@@ -89,14 +89,17 @@
     "nursingStudent": true,
     "eligibilityNote": "전적대학 간호학과. 국내 4년제 또는 교육부 지정 4년제 전문대 간호 과정은 4학기 수료(예정) 및 60학점 등 요건 적용.",
     "schedule": {
-      "필기고사": "2026-12-28"
+      "원서접수": "2026-12-02 09:00 ~ 2026-12-04 18:00",
+      "필기고사": "2026-12-28",
+      "합격자 발표": "2027-02-06"
     },
     "schoolName": "가천대학교",
     "campus": "메디컬캠퍼스",
     "track": "정원 내 일반편입",
     "sourceType": "대학 공식 모집요강 PDF",
     "sourcePage": 10,
-    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+    "scheduleSource": "https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=5"
   },
   {
     "school": "가톨릭관동대",
@@ -184,7 +187,13 @@
     "methods": [
       "학점",
       "면접"
-    ]
+    ],
+    "schedule": {
+      "원서접수": "2026-12-24 ~ 2026-12-30 17:00",
+      "면접": "2027-01-11",
+      "합격자 발표": "2027-01-18 14:00 이후"
+    },
+    "scheduleSource": "https://entrance.gangseo.ac.kr/template/2027pyeonip.pdf#page=5"
   },
   {
     "school": "경운대",
@@ -293,7 +302,15 @@
     "campus": "천안캠퍼스",
     "track": "정원 내 일반편입",
     "sourceType": "대학 공식 모집요강 PDF",
-    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+    "schedule": {
+      "원서접수": "2026-12-07 10:00 ~ 2026-12-10 17:00",
+      "시험": "별도 필기·면접 없음",
+      "합격자 발표": "2027-02-10 18:00",
+      "공인영어 제출": "2026-12-07 10:00 ~ 2026-12-11 18:00",
+      "서류 제출": "2026-12-31 ~ 2027-01-04 18:00"
+    },
+    "scheduleSource": "https://ipsi.dankook.ac.kr/bbs/fileview.php?bbsid=juk_paper&file_seq=6967#page=53"
   },
   {
     "school": "대구가톨릭대",
@@ -418,7 +435,13 @@
     "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
     "evidence": "부산대학교 모집단위별 편입학 모집인원 표의 간호학과 일반편입 3명.",
     "checked": "2026-12-03",
-    "sourcePrintedPage": 4
+    "sourcePrintedPage": 4,
+    "schedule": {
+      "원서접수": "2026-12-08 10:00 ~ 2026-12-10 17:00",
+      "면접": "2027-01-21",
+      "합격자 발표": "2027-02-05 16:00 예정"
+    },
+    "scheduleSource": "https://go.pusan.ac.kr/down/mojib/RF%280%29_261130162045.pdf#page=4"
   },
   {
     "school": "아주대",
@@ -521,7 +544,8 @@
     ],
     "schedule": {
       "원서접수": "2026-12-01 10:00 ~ 2026-12-03 17:00",
-      "필기고사": "2026-12-19"
+      "필기고사": "2026-12-19 10:00 시작",
+      "합격자 발표": "2027-02-05 17:00"
     },
     "logo": "https://www.yonsei.ac.kr/sites/sc/images/sub/img-cha7.png",
     "logoSource": "https://www.yonsei.ac.kr/sc/339/subview.do",
@@ -531,7 +555,8 @@
     "sourceType": "대학 공식 모집요강 PDF",
     "sourcePage": null,
     "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
-    "sourcePrintedPage": 5
+    "sourcePrintedPage": 5,
+    "scheduleSource": "https://admission.yonsei.ac.kr/seoul/upload/guide/20261127110713ZQ7EE9.PDF#page=7"
   },
   {
     "school": "연세대(미래)",
@@ -559,7 +584,13 @@
     "campus": "미래캠퍼스(원주)",
     "track": "정원 내 일반편입",
     "sourceType": "대학 공식 모집요강 PDF",
-    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+    "schedule": {
+      "원서접수": "2026-12-08 10:00 ~ 2026-12-13 23:00",
+      "면접": "2027-01-22 13:00",
+      "합격자 발표": "2027-01-29 17:00"
+    },
+    "scheduleSource": "https://admission.yonsei.ac.kr/mirae/upload/guide/20261130094551W9LYAY.PDF#page=4"
   },
   {
     "school": "이화여대",
@@ -643,7 +674,13 @@
     "track": "정원 내 일반편입",
     "sourceType": "대학 공식 모집요강 PDF",
     "sourcePage": 4,
-    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+    "schedule": {
+      "원서접수": "2026-12-01 13:00 ~ 2026-12-03 17:00",
+      "필기고사": "2026-12-13",
+      "합격자 발표": "2027-02-04 17:00 예정"
+    },
+    "scheduleSource": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=5"
   },
   {
     "school": "전남대",

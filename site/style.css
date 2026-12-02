@@ -52,3 +52,12 @@
   .seat-school .school-icon{width:27px;height:27px;font-size:9px}
   .seat-series{grid-template-columns:minmax(0,1fr) 20px;gap:4px}
 }
+
+/* Card and table schedules */
+.schedule-preview,.schedule-empty{margin:0;border-radius:9px;padding:7px 9px;background:#eff6f5;font-size:.79rem;line-height:1.45}
+.schedule-preview>div{display:grid;grid-template-columns:3.5em minmax(0,1fr);gap:5px}
+.schedule-preview>div+div{margin-top:3px}
+.schedule-preview dt{font-weight:700;color:var(--accent)}
+.schedule-preview dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.schedule-empty{color:var(--muted);background:#f4f6f8}
+.table-schedule{min-width:12rem}
