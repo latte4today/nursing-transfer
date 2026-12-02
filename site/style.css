@@ -2,3 +2,54 @@
 #subscribeDialog{max-width:520px;width:calc(100% - 32px);padding:26px}#subscribeForm{display:grid;gap:14px}#subscribeForm label{display:grid;gap:6px}#subscribeForm label:has(input[type=checkbox]){display:block;font-size:13px}#subscribeForm input:not([type=checkbox]),#subscribeForm select{width:100%}#livePanel{margin-bottom:16px}#liveNotices p{font-size:13px;margin:8px 0}#liveNotices small{color:var(--muted)}
 
 .school-picker-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 15px}#schoolChips{display:flex;flex-wrap:wrap;gap:5px}.pick-chip{border:1px solid #cbded7;border-radius:16px;padding:5px 9px;background:#f0f7f4;color:var(--accent);font-size:12px}.picker-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}.picker-actions span{font-size:12px;color:var(--muted)}#schoolPickerList{max-height:45vh;overflow:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.pick-option{display:flex;align-items:flex-start;gap:8px;padding:8px;border:1px solid var(--border);border-radius:8px;font-size:13px}.pick-option small{display:block;font-size:11px;color:var(--muted)}#auditPanel{margin-bottom:16px}#auditPanel h2{font-size:17px;margin:0 0 10px}.audit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.audit-grid span{font-size:12px;color:var(--muted);padding:8px;background:#f5f7fa;border-radius:7px}.audit-grid b{display:block;font-size:20px;color:var(--ink)}@media(max-width:580px){.audit-grid{grid-template-columns:repeat(2,1fr)}#schoolPickerList{grid-template-columns:1fr}}
+
+/* Two-year seat charts and resolution-independent school icons. */
+.hero{padding-block:20px;margin-bottom:14px}
+.hero h1{margin:0;font-size:clamp(24px,4vw,38px)}
+.school-icon{width:54px;height:54px;position:relative;flex:none;border:1px solid var(--icon-border);background:var(--icon-bg);color:var(--icon-ink);font-size:clamp(14px,2vw,18px);letter-spacing:-.08em;font-weight:850}
+.school-icon img{position:absolute;inset:0;padding:4px}
+.school-icon.theme-0{--icon-bg:#e9f2f1;--icon-ink:#145b51;--icon-border:#d2e6e1}
+.school-icon.theme-1{--icon-bg:#ecf0fb;--icon-ink:#334d86;--icon-border:#dde5f8}
+.school-icon.theme-2{--icon-bg:#f2ebf8;--icon-ink:#694484;--icon-border:#e8ddf2}
+.school-icon.theme-3{--icon-bg:#f9eee4;--icon-ink:#844b24;--icon-border:#f1e0d2}
+.school-icon.theme-4{--icon-bg:#f7ebed;--icon-ink:#8b3e54;--icon-border:#eedade}
+.school-icon.theme-5{--icon-bg:#eaf1f7;--icon-ink:#2f5881;--icon-border:#dbe7f2}
+#admissionChart{margin:16px 0}
+#admissionChart h2{margin:0 0 10px}
+.seat-chart-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;color:var(--muted);font-size:12px;padding:4px 0 12px}
+.legend-current,.legend-previous{display:inline-flex;align-items:center;gap:6px}
+.legend-current::before,.legend-previous::before{content:"";width:10px;height:10px;border-radius:3px;background:#17665e}
+.legend-previous::before{background:#829abc}
+.legend-delta{margin-left:auto}
+.seat-chart-list{max-height:510px;overflow:auto;list-style:none;padding:0;margin:0}
+.seat-chart-row{display:grid;grid-template-columns:minmax(105px,23%) minmax(0,1fr) 53px;gap:12px;align-items:center;min-height:57px;padding:6px 0;border-top:1px solid var(--border)}
+.seat-school{display:flex;align-items:center;gap:8px;min-width:0;padding:0;border:0;background:transparent;text-align:left;color:var(--ink);font-weight:750}
+.seat-school .school-icon{width:34px;height:34px;border-radius:9px;font-size:11px}
+.seat-school .school-icon img{padding:2px}
+.seat-school>span{overflow-wrap:anywhere}
+.seat-bars{display:grid;gap:4px}
+.seat-series{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:6px;align-items:center}
+.seat-track{position:relative;display:block;height:9px;border-radius:4px;background:#f1f4f7}
+.seat-track i{display:block;width:var(--bar-width);height:100%;border-radius:inherit;background:#17665e}
+.previous .seat-track i{background:#829abc}
+.seat-track i.is-zero{width:4px}
+.series-number,.seat-delta{text-align:right;font-size:12px;font-variant-numeric:tabular-nums}
+.seat-delta{color:var(--muted);font-weight:700}
+.seat-delta.gain{color:#17665e}
+.seat-delta.loss{color:#a03246}
+.seat-coverage{border-top:1px solid var(--border);margin-top:10px}
+.seat-coverage>summary,.seat-gap>summary,.verification-details>summary{cursor:pointer;font-size:13px;font-weight:700;padding:10px 0}
+.seat-coverage>summary span{margin-left:8px;color:var(--muted);font-weight:500}
+.seat-gap{padding-left:12px}
+.gap-schools{display:flex;flex-wrap:wrap;gap:6px;max-height:225px;overflow:auto;padding-bottom:8px}
+.gap-schools button{font-size:12px;padding:4px 8px;background:#f6f8fa;color:var(--ink)}
+.verification-details{margin-top:18px}
+.verification-details .filter-panel{margin:8px 0 0}
+@media(max-width:560px){
+  .hero{padding:16px 18px}
+  .hero-side{margin-top:9px;padding-top:9px;gap:2px}
+  .seat-chart-row{grid-template-columns:minmax(78px,29%) minmax(0,1fr) 34px;gap:6px}
+  .seat-school{gap:4px;font-size:12px}
+  .seat-school .school-icon{width:27px;height:27px;font-size:9px}
+  .seat-series{grid-template-columns:minmax(0,1fr) 20px;gap:4px}
+}
