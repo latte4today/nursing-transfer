@@ -16,12 +16,14 @@ async function mail(e,to,subject,body,key){
 }
 export async function onRequest({request,env:e}){
  const path=new URL(request.url).pathname.replace(/\/$/,'');
- if(!e.DB||!e.RESEND_API_KEY||!e.MAIL_FROM||!validURL(origin(e))||!e.INGEST_SECRET||!e.INVITE_CODE)return json({error:'메일 서비스 미설정'},503);
+ if(!e.DB)return json({error:'공지 데이터베이스 미설정'},503);
+ const mailReady=Boolean(e.RESEND_API_KEY&&e.MAIL_FROM&&validURL(origin(e))&&e.INGEST_SECRET&&e.INVITE_CODE);
  try{
  if(request.method==='GET'&&path==='/api/notices'){
   return json({notices:await all(e,'SELECT school,title,url,seen FROM notices WHERE notify=1 ORDER BY seen DESC LIMIT 100'),coverage:await all(e,'SELECT school,checked FROM baselines ORDER BY school')});
  }
  if(request.method!=='POST')return json({error:'허용되지 않는 요청'},405);
+ if(path!=='/api/ingest'&&!mailReady)return json({error:'메일 서비스 미설정'},503);
  // Server-to-server ingestion is authenticated; browser writes are same-origin only.
  if(path!=='/api/ingest'&&request.headers.get('Origin')!==new URL(origin(e)).origin)return json({error:'잘못된 요청 출처'},403);
  if(Number(request.headers.get('Content-Length')||0)>500000)return json({error:'요청 크기 초과'},413);
@@ -58,7 +60,7 @@ export async function onRequest({request,env:e}){
   await e.DB.batch([q(e,'DELETE FROM deliveries WHERE subscription=?',id),q(e,'DELETE FROM subscriptions WHERE id=?',id)]);return json({message:'구독 해지 및 이메일 삭제가 완료되었습니다.'});
  }
  if(path==='/api/ingest'){
-  if(!await eq(request.headers.get('Authorization'),`Bearer ${e.INGEST_SECRET}`))return json({error:'인증 실패'},401);
+  if(!e.INGEST_SECRET||!await eq(request.headers.get('Authorization'),`Bearer ${e.INGEST_SECRET}`))return json({error:'인증 실패'},401);
   if(!Array.isArray(b.checks)||b.checks.length>300)return json({error:'잘못된 수집 데이터'},400);
   let added=0,sent=0,failed=0;
   for(const c of b.checks){
@@ -72,7 +74,7 @@ export async function onRequest({request,env:e}){
    for(let i=0;i<rows.length;i+=15){const chunk=rows.slice(i,i+15);const r=await run(e,'INSERT OR IGNORE INTO notices(id,school,title,url,seen,notify) VALUES '+chunk.map(()=>'(?,?,?,?,?,?)').join(','),...chunk.flat());added+=r.meta.changes;}
    await run(e,'INSERT INTO baselines(school,checked) VALUES(?,?) ON CONFLICT(school) DO UPDATE SET checked=excluded.checked',c.school,t);
   }
-  const subs=await all(e,'SELECT * FROM subscriptions WHERE state=?','active');
+  const subs=mailReady?await all(e,'SELECT * FROM subscriptions WHERE state=?','active'):[];
   for(const s of subs){const scope=JSON.parse(s.scope),pending=await all(e,'SELECT n.* FROM notices n WHERE n.notify=1 AND n.seen>=? AND (json_array_length(?)=0 OR n.school IN (SELECT value FROM json_each(?))) AND NOT EXISTS(SELECT 1 FROM deliveries d WHERE d.subscription=? AND d.notice=n.id) ORDER BY n.seen,n.id LIMIT 300',s.active_at,s.scope,s.scope,s.id);
    for(const n of pending.filter(x=>!scope.length||scope.includes(x.school)).slice(0,15)){
     const link=`${origin(e)}/subscription.html#unsubscribe=${await hash(e.INGEST_SECRET+':unsub:'+s.id)}`;
