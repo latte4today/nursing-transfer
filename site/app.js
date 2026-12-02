@@ -17,11 +17,11 @@ const admissionsStatus=(s,y=yr())=>{
 const seat=(s,y=yr())=>rec(s,y)?.seats??null,change=s=>seat(s)!==null&&seat(s,yr()-1)!==null?seat(s)-seat(s,yr()-1):null;
 const methods=s=>rec(s)?.methods||[];
 function logo(s) {
-  const label = s.name.replace(/대학교|대학|대(?=\(|$)/g, '').replace(/\(.+\)$/, '').trim();
-  const glyph = (label || s.name).slice(0, 3);
-  const theme = Array.from(s.id).reduce((sum, letter) => (sum * 31 + letter.codePointAt(0)) % 6, 0);
-  const official = s.logoType === '공식 교표' && safe(s.logo);
-  return `<div class="mark school-icon theme-${theme}" title="${official?'공식 교표':'학교명 아이콘'}" aria-hidden="true"><span>${esc(glyph)}</span>${official?`<img src="${official}" alt="" loading="lazy" data-school-emblem>`:''}</div>`;
+  const bundled = window.CAMPUS_LOGOS?.[s.id];
+  const original = s.logoType === '공식 교표' ? safe(s.logo) : '';
+  const src = bundled ? 'assets/campus-logos/' + esc(bundled.file) : original;
+  const title = bundled ? (bundled.sourceClass === 'official' ? '대학 홈페이지 이미지' : '학교 교표') : (original ? '공식 교표' : '교표 미확보');
+  return `<div class="mark school-icon${src?' has-emblem':''}" title="${title}" aria-hidden="true"><span class="school-icon-placeholder"></span>${src?`<img src="${src}" alt="" loading="lazy" decoding="async" data-school-emblem>`:''}</div>`;
 }
 const searchLink=(s,y)=>`https://www.google.com/search?q=${encodeURIComponent(`${s.name} ${y}학년도 편입학 모집요강 간호학과${s.domain?' site:'+s.domain:''}`)}`;
 const fmt=n=>n===null||n===undefined?'—':n.toLocaleString('ko-KR');const diff=n=>n===null?'전년 비교 불가':n===0?'전년과 동일':`전년 대비 ${n>0?'+':''}${n}명`;
@@ -77,9 +77,13 @@ function reset(){picked.clear();persistPicked();for(const id of fields){if(['yea
 function selectTab(t){tab=t;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));$('#schoolView').hidden=t==='news';$('#newsView').hidden=t!=='news';visible=48;render();if(t==='news')renderNews()}
 function exportCsv(){let rows=[['대학','지역','학교유형','병원','학년도','일반편입','전년','증감','전형','검증 상태','출처'],...selected.map(s=>[s.name,s.region,s.type,s.hospital||s.hospitalType,yr(),seat(s)??'',seat(s,yr()-1)??'',change(s)??'',methods(s).join(' / '),admissionsStatus(s),rec(s)?.source||''])];let csv='\ufeff'+rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n');const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));l.download=`간호편입-${yr()}.csv`;l.click();setTimeout(()=>URL.revokeObjectURL(l.href),1000)}
 $('#year').innerHTML=Array.from({length:12},(_,i)=>`<option value="${maxYear-i}">${maxYear-i}학년도</option>`).join('');for(const r of [...new Set(schools.map(s=>s.region))].sort())$('#region').add(new Option(r,r));$('#headlineYear').textContent=`${maxYear}학년도`;$('#dataStatus').textContent=data.catalogStatus;$('#lastCheck').textContent=data.crawl?.checked?`최종 수집 ${data.crawl.checked} · ${data.crawl.state}`:'자동 수집 미실행';
-fields.forEach(id=>$('#'+id).addEventListener(id==='search'?'input':'change',()=>{visible=48;render()}));$('#reset').onclick=reset;$('#more').onclick=()=>{visible+=48;render()};$('#viewToggle').onclick=()=>{tableMode=!tableMode;$('#viewToggle').textContent=tableMode?'카드 보기':'표 보기';render()};$('#export').onclick=exportCsv;$('#closeDetail').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});$('#clearSaved').onclick=()=>{saved.clear();try{localStorage.removeItem('nursing-saved')}catch{}render()};document.querySelectorAll('nav button[data-tab]').forEach(b=>b.onclick=()=>selectTab(b.dataset.tab));document.addEventListener('click',e=>{let b=e.target.closest('[data-save]');if(b){e.stopPropagation();save(b.dataset.save);return}let o=e.target.closest('[data-open]');if(o)detail(schools.find(s=>s.id===o.dataset.open))});document.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)&&e.target.matches('article[data-open]')){e.preventDefault();detail(schools.find(s=>s.id===e.target.dataset.open))}});document.addEventListener('error',e=>{if(e.target.matches('img[data-school-emblem]'))useWordmark(e.target)},true);
-document.addEventListener('load',e=>{if(e.target.matches('img[data-school-emblem]')&&Math.min(e.target.naturalWidth,e.target.naturalHeight)<64)useWordmark(e.target)},true);
-function useWordmark(image){image.parentElement.title='학교명 아이콘';image.remove()}
+fields.forEach(id=>$('#'+id).addEventListener(id==='search'?'input':'change',()=>{visible=48;render()}));$('#reset').onclick=reset;$('#more').onclick=()=>{visible+=48;render()};$('#viewToggle').onclick=()=>{tableMode=!tableMode;$('#viewToggle').textContent=tableMode?'카드 보기':'표 보기';render()};$('#export').onclick=exportCsv;$('#closeDetail').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});$('#clearSaved').onclick=()=>{saved.clear();try{localStorage.removeItem('nursing-saved')}catch{}render()};document.querySelectorAll('nav button[data-tab]').forEach(b=>b.onclick=()=>selectTab(b.dataset.tab));document.addEventListener('click',e=>{let b=e.target.closest('[data-save]');if(b){e.stopPropagation();save(b.dataset.save);return}let o=e.target.closest('[data-open]');if(o)detail(schools.find(s=>s.id===o.dataset.open))});document.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)&&e.target.matches('article[data-open]')){e.preventDefault();detail(schools.find(s=>s.id===e.target.dataset.open))}});document.addEventListener('error', event => {
+  const image = event.target;
+  if (!image.matches?.('img[data-school-emblem]')) return;
+  image.parentElement.classList.remove('has-emblem');
+  image.parentElement.title = '교표 이미지 로드 실패';
+  image.remove();
+}, true);
 render();
 
 

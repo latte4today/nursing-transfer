@@ -6,14 +6,13 @@
 /* Two-year seat charts and resolution-independent school icons. */
 .hero{padding-block:20px;margin-bottom:14px}
 .hero h1{margin:0;font-size:clamp(24px,4vw,38px)}
-.school-icon{width:54px;height:54px;position:relative;flex:none;border:1px solid var(--icon-border);background:var(--icon-bg);color:var(--icon-ink);font-size:clamp(14px,2vw,18px);letter-spacing:-.08em;font-weight:850}
+.school-icon{width:54px;height:54px;position:relative;flex:none;border:1px solid var(--border);background:#f2f6f8;color:#55717a}
+.school-icon.has-emblem{background:#fff}
+.school-icon-placeholder{width:56%;height:52%;position:relative;border-bottom:.18em solid currentColor}
+.school-icon-placeholder::before{content:"";position:absolute;inset:0 0 55%;background:currentColor;clip-path:polygon(50% 0,100% 75%,100% 100%,0 100%,0 75%)}
+.school-icon-placeholder::after{content:"";position:absolute;inset:52% 12% 0;background:linear-gradient(90deg,currentColor 0 20%,transparent 20% 40%,currentColor 40% 60%,transparent 60% 80%,currentColor 80% 100%)}
+.school-icon.has-emblem .school-icon-placeholder{visibility:hidden}
 .school-icon img{position:absolute;inset:0;padding:4px}
-.school-icon.theme-0{--icon-bg:#e9f2f1;--icon-ink:#145b51;--icon-border:#d2e6e1}
-.school-icon.theme-1{--icon-bg:#ecf0fb;--icon-ink:#334d86;--icon-border:#dde5f8}
-.school-icon.theme-2{--icon-bg:#f2ebf8;--icon-ink:#694484;--icon-border:#e8ddf2}
-.school-icon.theme-3{--icon-bg:#f9eee4;--icon-ink:#844b24;--icon-border:#f1e0d2}
-.school-icon.theme-4{--icon-bg:#f7ebed;--icon-ink:#8b3e54;--icon-border:#eedade}
-.school-icon.theme-5{--icon-bg:#eaf1f7;--icon-ink:#2f5881;--icon-border:#dbe7f2}
 #admissionChart{margin:16px 0}
 #admissionChart h2{margin:0 0 10px}
 .seat-chart-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;color:var(--muted);font-size:12px;padding:4px 0 12px}
