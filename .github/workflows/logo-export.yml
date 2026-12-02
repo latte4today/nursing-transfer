@@ -148,14 +148,18 @@ jobs:
                   try:
                       rr=requests.get(url,timeout=10);rr.raise_for_status();add(rr.content,url,'catalog official-source candidate')
                   except Exception:pass
-              # exact name matches; multiple matches are not silently resolved.
-              hits=byname.get(a,[])
-              if len(hits)==1:
-                  n=hits[0]['id']
-                  for folder,pat in [('public/img/png 복사본',str(n)+' *'),('public/img/png','PNG_'+str(n)+'.png')]:
-                      for f in (oldbase/folder).glob(pat):
-                          if f.is_file():
-                              add(f.read_bytes(),'https://github.com/feel5ny/univ_Logo/blob/master/'+str(f.relative_to(oldbase)),'historical third-party PNG candidate')
+              # Match actual school name in the original source filename, never its list number.
+              # Older images are candidates; renamed and merged institutions need a current source.
+              import unicodedata
+              def named_key(f):
+                  raw=unicodedata.normalize('NFC',f.name)
+                  raw=re.sub(r'^\d+\s+\d+\.\s*','',raw)
+                  return norm(re.sub(r'_C\.png$','',raw,flags=re.I))
+              named_aliases={'성신여대':['성신여자대','성신여대'],'경인여대':['경인여자대','경인여대'],'부산여대':['부산여자대','부산여대'],'수원여대':['수원여자대','수원여대'],'이화여대':['이화여자대','이화여대'],'국립부경대':['부경대','국립부경대'],'국립군산대':['군산대','국립군산대'],'국립목포대':['목포대','국립목포대'],'국립순천대':['순천대','국립순천대'],'국립한국교통대':['한국교통대','국립한국교통대'],'원광보건대':['원광보건대']}
+              acceptable=set(norm(x) for x in [b,a]+named_aliases.get(b,[]))
+              for f in (oldbase/'public/img/png 복사본').glob('*.png'):
+                  if named_key(f) in acceptable:
+                      add(f.read_bytes(),'https://github.com/feel5ny/univ_Logo/blob/master/'+str(f.relative_to(oldbase)),'historical third-party PNG candidate (source name matched)')
               # Public official page preferred, where known.
               page=ui_pages.get(b)
               if not page:
@@ -184,7 +188,7 @@ jobs:
           (root/'manifest.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
           stats={'catalog_count':len(rows),'files':sum(bool(x['file']) for x in rows),'vector':sum(x['format']=='svg' for x in rows),'high_resolution_raster':sum(x['quality']=='native >=256px both axes' for x in rows),'lower_resolution':sum(x['quality']=='lower resolution' for x in rows),'missing':sum(not x['file'] for x in rows),'official_current_verified':0}
           (root/'summary.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
-          (root/'README.txt').write_text('Actual logo candidates, no fabricated letter icons. School IDs match the current catalog. High-resolution means SVG or both raster dimensions >=256 pixels, without artificial upscaling. All images need current official emblem identity/usage review; historical third-party images may be obsolete. Missing schools are listed in manifest.csv. Do not automatically publish candidates without review. This export does not change the production site.\n',encoding='utf-8')
+          (root/'README.txt').write_text('Matched by original source filename, not historical numerical index. Actual logo candidates, no fabricated letter icons. School IDs match the current catalog. High-resolution means SVG or both raster dimensions >=256 pixels, without artificial upscaling. All images need current official emblem identity/usage review; historical third-party images may be obsolete. Missing schools are listed in manifest.csv. Do not automatically publish candidates without review. This export does not change the production site.\n',encoding='utf-8')
           print(json.dumps(stats,ensure_ascii=False))
           shutil.make_archive('nursing-school-logo-candidates','zip',root)
           PY
