@@ -22,3 +22,24 @@ test('registration, consent, confirmation, baseline, scope, retry, dedup, unsubs
  const unsub=active.unsubscribe.split('#unsubscribe=')[1];assert.equal((await call('unsubscribe',{token:unsub})).status,200);assert.equal(db.prepare('SELECT count(*) n FROM subscriptions').get().n,0);
  assert.equal((await call('ingest',{checks:[scan('A',[item('새 공지','https://uni.ac.kr/notice/4')])]})).sent,0);
 });
+
+test('public notice ingestion runs without a configured mail provider',async()=>{
+ const endpoint=path=>new URL('/api/'+path,env.SITE_URL);
+ const read=path=>new Request(endpoint(path));
+ const post=(path,key,body)=>new Request(endpoint(path),{
+  method:'POST',headers:{Authorization:'Bearer '+key},body:JSON.stringify(body)
+ });
+ const unconfiguredMail={DB:D1,INGEST_SECRET:env.INGEST_SECRET};
+ const response=await onRequest({request:post('ingest',env.INGEST_SECRET,{
+  checks:[scan('C',[item('initial')])]
+ }),env:unconfiguredMail});
+ assert.equal(response.status,200);
+ assert.equal((await response.json()).sent,0);
+ const feed=await onRequest({request:read('notices'),env:unconfiguredMail});
+ assert.equal(feed.status,200);
+ assert.ok((await feed.json()).coverage.some(row=>row.school==='C'));
+ const unauthenticated=await onRequest({
+  request:post('ingest','undefined',{checks:[]}),env:{DB:D1}
+ });
+ assert.equal(unauthenticated.status,401);
+});
