@@ -8,7 +8,7 @@ permissions:
 jobs:
   export:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -64,6 +64,75 @@ jobs:
                   if not ext or min(w,h)<24:return None
                   return (ext,w,h,min(w,h)>=256)
               except Exception: return None
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin, urlparse, unquote
+          # Manually located, public university identity pages. No login bypass.
+          ui_pages={
+              '강서대':'https://www.kcu.ac.kr/kcua/homeService?menuCode=HC1602',
+              '성신여대':'https://www.sungshin.ac.kr/main_kor/10928/subview.do',
+              '신한대':'https://counsel.shinhan.ac.kr/kr/88/subview.do',
+              '화성의과학대':'https://www.hsmu.ac.kr/web/contents/HSMU10302000.do',
+              '서영대':'https://www.seoyeong.ac.kr/syu/cm/cntnts/cntntsView.do?cntntsId=63&mi=2294',
+              '용인예술과학대':'https://www.ysc.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN248',
+              '재능대':'https://www.jeiu.ac.kr/college/college1_4.asp',
+              '대전과학기술대':'https://www.dst.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN041',
+              '울산과학대':'https://www.uc.ac.kr/kr/CMS/Contents/Contents.do?mCode=MN028',
+              '경동대':'https://www.kduniv.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN200',
+              '유원대':'https://u1.ac.kr/u1/introduction/symbol01.do',
+              '동아보건대':'https://www.duh.ac.kr/intro_page.htm',
+              '국립경국대':'https://www.gknu.ac.kr/main/html.do?menu_idx=84',
+              '신경주대':'https://sgu.ac.kr/about/symbol',
+              '경상국립대':'https://www.gnu.ac.kr/main/cm/cntnts/cntntsView.do?cntntsId=6225&mi=13278',
+              '국립창원대':'https://ilc.gc.ac.kr/CW0101/104011.asp?mi=104011',
+              '원광보건대':'https://www.wu.ac.kr/wu/1338/subview.do',
+              '가톨릭대':'https://www.catholic.ac.kr/ko/about/symbol.do',
+              '아주대':'https://www.ajou.ac.kr/kr/intro/uibasic01.do',
+              '가천대':'https://www.gachon.ac.kr/kor/807/subview.do',
+              '부산대':'https://www.pusan.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN154',
+              '고려대':'https://www.korea.ac.kr/ko/373/subview.do',
+              '부산가톨릭대':'https://nursing.cup.ac.kr/entrance/home/front/symbols/mark.do',
+              '충북대':'https://www.chungbuk.ac.kr/www/selectWebSymbol.do?key=594&symbol=1',
+              '동아대':'https://www.donga.ac.kr/about/symbols/ui/symbol',
+              '광주보건대':'https://www.ghu.ac.kr/Signature',
+              '유한대':'https://www.yuhan.ac.kr/ibuilder.do?menu_idx=3029'
+          }
+          headers={'User-Agent':'Mozilla/5.0 (compatible; UniversityLogoResearch/1.0; public identity page collection)'}
+          def htmlget(u):
+              r=requests.get(u,headers=headers,timeout=(5,12));r.raise_for_status()
+              return BeautifulSoup(r.content,'html.parser'),r.url
+          # Discover the directory's explicitly linked official identity pages.
+          directory={}
+          try:
+              soup,baseurl=htmlget('https://getlogo.kr/')
+              for a in soup.select('a[href*="/agency/"]'):
+                  label=a.get_text(' ',strip=True)
+                  if '대학교' not in label and '대학' not in label: continue
+                  directory[label]=urljoin(baseurl,a['href'])
+          except Exception as e: print('directory unavailable',str(e)[:200])
+          def official_candidates(page,add):
+              try: soup,actual=htmlget(page)
+              except Exception: return
+              candidates={}
+              for el in soup.find_all(['img','a']):
+                  raw=(el.get('data-src') or el.get('src')) if el.name=='img' else el.get('href')
+                  if not raw or raw.startswith(('data:','javascript:','#','mailto:')): continue
+                  u=urljoin(actual,raw); host=urlparse(u).hostname or ''
+                  if urlparse(u).scheme!='https' and urlparse(u).scheme!='http':continue
+                  if host.split('.')[-2:]!=(urlparse(actual).hostname or '').split('.')[-2:]:continue
+                  alt=el.get('alt','')+' '+el.get('title','')+' '+el.get_text(' ',strip=True)
+                  tag=(unquote(raw)+' '+alt).lower()
+                  if re.search(r'favicon|sprite|icon_|btn_|arrow|banner|mascot|캐릭터|흑백|black|white|50주년|기념|슬로건|slogan|bg_',tag):continue
+                  score=0
+                  if re.search(r'심[벌볼]|emblem|symbol|교표|문장|휘장',tag):score+=8
+                  if re.search(r'로고|logo|\bui\b|ui_|ci_',tag):score+=3
+                  if el.name=='a' and re.search(r'\.(?:svg|png|jpe?g|webp)(?:$|\?)',raw,re.I):score+=2
+                  if el.name=='a' and re.search(r'png|jpg|이미지',alt,re.I) and re.search(r'다운로드|다운받기|download',alt,re.I):score+=2
+                  if score>=3 and (el.name=='img' or re.search(r'\.(?:svg|png|jpe?g|webp)(?:$|\?)|download',raw,re.I)):candidates[u]=max(score,candidates.get(u,0))
+              for u,score in sorted(candidates.items(),key=lambda v:-v[1])[:5]:
+                  try:
+                      r=requests.get(u,headers=headers,timeout=(5,12));r.raise_for_status()
+                      add(r.content,u,'public university UI page candidate: '+page)
+                  except Exception:pass
           def collect(s):
               sid=s['id']; name=s['name']; b=base(name); a=norm(aliases.get(b,b)); results=[]
               def add(data,url,kind):
@@ -87,8 +156,20 @@ jobs:
                       for f in (oldbase/folder).glob(pat):
                           if f.is_file():
                               add(f.read_bytes(),'https://github.com/feel5ny/univ_Logo/blob/master/'+str(f.relative_to(oldbase)),'historical third-party PNG candidate')
+              # Public official page preferred, where known.
+              page=ui_pages.get(b)
+              if not page:
+                  for label,durl in directory.items():
+                      if s.get('domain') and s['domain'] in label:
+                          try:
+                              soup,actual=htmlget(durl)
+                              a=next((a for a in soup.find_all('a',href=True) if '공식 CI 다운로드' in a.get_text(' ',strip=True)),None)
+                              if a: page=urljoin(actual,a['href'])
+                          except Exception:pass
+                          break
+              if page: official_candidates(page,add)
               # Highest native resolution first; retain vector original.
-              results.sort(key=lambda x:(x[0][0]=='svg', x[0][3], min(x[0][1],x[0][2]),max(x[0][1],x[0][2])),reverse=True)
+              results.sort(key=lambda x:(x[0][0]=='svg', x[0][3], 'public university UI page' in x[3], min(x[0][1],x[0][2]),max(x[0][1],x[0][2])),reverse=True)
               safe=re.sub(r'[\\/:*?"<>|]','_',sid)
               row={'id':sid,'name':name,'region':s.get('region',''),'domain':s.get('domain',''),'file':'','format':'','width':'','height':'','quality':'missing','source':'','provenance':'','verification':'manual current-emblem review required','sha256':''}
               if results:
