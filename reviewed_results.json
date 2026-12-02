@@ -11,5 +11,57 @@
     "source": "https://enter.honam.ac.kr/ipsiLastYear/category0/download/46/481057",
     "evidence": "일반편입 3학년 간호학과 행. 원문 지표는 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
     "checked": "2026-12-02"
+  },
+  {
+    "school": "호남대",
+    "year": 2022,
+    "track": "일반편입",
+    "metric": "전적대학 학점",
+    "statistic": "원문 커트라인",
+    "value": 3.9,
+    "unit": "평점",
+    "population": "최초합격자",
+    "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/33/341891",
+    "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+    "checked": "2026-12-02"
+  },
+  {
+    "school": "호남대",
+    "year": 2023,
+    "track": "일반편입",
+    "metric": "전적대학 학점",
+    "statistic": "원문 커트라인",
+    "value": 4.13,
+    "unit": "평점",
+    "population": "최초합격자",
+    "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/35/373612",
+    "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+    "checked": "2026-12-02"
+  },
+  {
+    "school": "호남대",
+    "year": 2024,
+    "track": "일반편입",
+    "metric": "전적대학 학점",
+    "statistic": "원문 커트라인",
+    "value": 3.87,
+    "unit": "평점",
+    "population": "최초합격자",
+    "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/39/417250",
+    "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+    "checked": "2026-12-02"
+  },
+  {
+    "school": "호남대",
+    "year": 2025,
+    "track": "일반편입",
+    "metric": "전적대학 학점",
+    "statistic": "원문 커트라인",
+    "value": 4.11,
+    "unit": "평점",
+    "population": "최초합격자",
+    "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/43/471322",
+    "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+    "checked": "2026-12-02"
   }
 ]
