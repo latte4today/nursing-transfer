@@ -1,0 +1,80 @@
+name: Collect official admissions data
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Collection to run
+        type: choice
+        options:
+          - notices
+          - catalog
+        default: notices
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+    - cron: '17 */6 * * *'
+permissions:
+  contents: read
+jobs:
+  notices:
+    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'notices') || (github.event.schedule == '7,22,37,52 * * * *' && vars.SITE_URL != '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: nursing-transfer-notices
+    env:
+      SITE_URL: ${{ vars.SITE_URL }}
+      INGEST_SECRET: ${{ secrets.INGEST_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Check official notices
+        run: |
+          if [ -n "$SITE_URL" ] && [ -n "$INGEST_SECRET" ]; then
+            python scripts/watch.py
+          else
+            PYTHONPATH=scripts python - <<'PY'
+          import concurrent.futures, json
+          from watch import DATA, scan
+          data = json.loads((DATA / 'catalog.json').read_text(encoding='utf-8'))
+          schools = [s for s in data['schools'] if s.get('noticeUrl') or s.get('resultUrls')]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              results = list(pool.map(scan, schools))
+          for school, (result, errors) in zip(schools, results):
+              print(school['id'], len(result['items']) if result else 0, errors)
+          print('Configured:', len(schools), 'Successful:', sum(bool(r) for r, _ in results))
+          if not any(result for result, _ in results):
+              raise SystemExit(1)
+          PY
+          fi
+  catalog:
+    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'catalog') || github.event.schedule == '17 */6 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency: nursing-transfer-catalog
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Collect public documents
+        id: collection
+        continue-on-error: true
+        run: python scripts/update.py --deep
+      - run: python scripts/audit.py
+      - name: Commit reviewed data and collection diagnostics
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update public admissions data and diagnostics'
+            git push origin HEAD:main
+          fi
+      - name: Surface collection failure
+        if: steps.collection.outcome == 'failure'
+        run: exit 1
