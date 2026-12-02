@@ -6,10 +6,10 @@
 
 | 항목 | 이전 | 이번 |
 |---|---:|---:|
-| 2026학년도 확인 | 2곳 | 15곳 |
-| 2027학년도 확인 | 6곳 | 8곳 |
-| 두 해 비교 가능 | 1곳 | 7곳 |
-| 전체 검증 기록 | 12건 | 36건 |
+| 2026학년도 확인 | 2곳 | 17곳 |
+| 2027학년도 확인 | 6곳 | 9곳 |
+| 두 해 비교 가능 | 1곳 | 9곳 |
+| 전체 검증 기록 | 12건 | 46건 |
 
 | 대학·캠퍼스 | 2026 | 2027 | 증감 |
 |---|---:|---:|---:|
@@ -19,7 +19,9 @@
 | 가천대 | 5 | 5 | 0 |
 | 호남대 | 11 | 8 | -3 |
 | 연세대(미래) | 4 | 4 | 0 |
+| 단국대(천안) | 12 | 15 | 3 |
 | 전주대 | 1 | 3 | 2 |
+| 부산대 | 3 | 3 | 0 |
 
 ## 후보별 조사 현황
 
@@ -27,8 +29,8 @@
 
 | 학년도 | 확인 | 미선발 | 원문 검증 대기 | 검색 실패 |
 |---|---:|---:|---:|---:|
-| 2026 | 14 | 1 | 30 | 160 |
-| 2027 | 7 | 1 | 33 | 164 |
+| 2026 | 16 | 1 | 28 | 160 |
+| 2027 | 8 | 1 | 32 | 164 |
 
 [205개 후보별 2026·2027 조사 결과 및 누락 사유](site/data/coverage-2026-2027.csv) · [2018~2025 연도별 확인 현황](site/data/coverage-2018-2025.csv)
 
@@ -38,16 +40,26 @@
 
 | 대학·캠퍼스 | 학년도 | 일반편입 모집 | 지원·경쟁률 | 근거 | 검증 날짜 |
 |---|---:|---:|---|---|---|
+| 가천대학교 · 메디컬캠퍼스 | 2022 | 3 |  | [해당 표](https://admission.gachon.ac.kr/upload/BBS0021/202111292012509YERF8.PDF) | 2026-12-03 |
+| 가천대학교 · 메디컬캠퍼스 | 2023 | 4 |  | [PDF 10쪽](https://admission.gachon.ac.kr/upload/BBS0004/20221129145045Q3ER7G.PDF#page=10) | 2026-12-03 |
+| 가천대학교 · 메디컬캠퍼스 | 2024 | 10 |  | [해당 표](https://admission.gachon.ac.kr/upload/BBS0021/20231121130648ZFT267.PDF) | 2026-12-03 |
+| 가천대학교 · 메디컬캠퍼스 | 2025 | 3 | 252명 · 84:1 | [해당 표](https://admission.gachon.ac.kr/upload/BBS0021/20241113111737S6HBZF.PDF) | 2026-12-03 |
 | 가천대학교 · 메디컬캠퍼스 | 2026 | 5 | 247명 · 49.4:1 | [해당 표](https://admission.gachon.ac.kr/upload/BBS0021/202511121304434GTSFQ.PDF) | 2026-12-03 |
 | 가천대학교 · 메디컬캠퍼스 | 2027 | 5 |  | [PDF 10쪽](https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=10) | 2026-12-02 |
 | 가톨릭관동대학교 · 강릉 | 2026 | 11 |  | [PDF 4쪽](https://ipsi.cku.ac.kr/sites/iphak/atchmnfl/pdfView/8/temp_1765848291142100.pdf#page=4) | 2026-12-03 |
 | 가톨릭대 · 성의교정 | 2026 | 8 |  | [해당 표](https://songeui.catholic.ac.kr/nursing/admission/transfer.do) | 2026-12-02 |
 | 고려대 · 서울캠퍼스 | 2026 | 1 |  | [PDF 4쪽](https://oku.korea.ac.kr/attach/202512/1764722608708_0.pdf#page=4) | 2026-12-03 |
 | 고려대 · 서울캠퍼스 | 2027 | 0 (미선발) |  | [PDF 4쪽](https://oku.korea.ac.kr/attach/202611/1795998394871_0.pdf#page=4) | 2026-12-02 |
+| 단국대학교 · 천안캠퍼스 | 2026 | 12 | 99명 · 8.25:1 | [인쇄 64쪽](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10420441.html) | 2026-12-03 |
 | 단국대학교 · 천안캠퍼스 | 2027 | 15 |  | [인쇄 54쪽](https://ipsi.dankook.ac.kr/bbs/fileview.php?bbsid=juk_paper&file_seq=6967) | 2026-12-03 |
 | 동남보건대학교 · 수원 | 2026 | 13 |  | [PDF 3쪽](https://ipsi.dongnam.ac.kr/sites/ipsi/files/2026%ED%95%99%EB%85%84%EB%8F%84%20%EC%A0%84%EA%B8%B0%20%ED%8E%B8%EC%9E%85%ED%95%99%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf#page=3) | 2026-12-03 |
 | 동아대학교 · 구덕캠퍼스 | 2026 | 0 (미선발) |  | [해당 표](https://ent.donga.ac.kr/upload/BBS0021/20251209130913XQLRNV.PDF) | 2026-12-03 |
+| 부산대학교 · 양산캠퍼스 | 2023 | 10 |  | [인쇄 4쪽](https://go.pusan.ac.kr/down/mojib/RF%280%29_221206144923.pdf) | 2026-12-03 |
+| 부산대학교 · 양산캠퍼스 | 2024 | 13 |  | [인쇄 3쪽](https://go.pusan.ac.kr/down/mojib/RF%280%29_23120410432.pdf) | 2026-12-03 |
+| 부산대학교 · 양산캠퍼스 | 2025 | 3 |  | [해당 표](https://go.pusan.ac.kr/down/mojib/RF%280%29_241127161021.pdf) | 2026-12-03 |
 | 부산대 · 양산캠퍼스 | 2026 | 3 |  | [해당 표](https://go.pusan.ac.kr/down/mojib/RF%280%29_25120491210.pdf) | 2026-12-03 |
+| 부산대학교 · 양산캠퍼스 | 2027 | 3 |  | [PDF 6쪽](https://go.pusan.ac.kr/down/mojib/RF%280%29_261130162045.pdf#page=6) | 2026-12-03 |
+| 아주대학교 · 수원 | 2026 | 12 | 357명 · 29.75:1 | [PDF 11쪽](https://www.iajou.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=4512#page=11) | 2026-12-03 |
 | 연세대학교 · 서울캠퍼스 | 2023 | 7 | 117명 · 16.71:1 | [해당 표](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080441.html) | 2026-12-03 |
 | 연세대학교 · 서울캠퍼스 | 2024 | 11 | 116명 · 10.55:1 | [해당 표](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080511.html) | 2026-12-03 |
 | 연세대학교 · 서울캠퍼스 | 2025 | 9 | 144명 · 16:1 | [해당 표](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080591.html) | 2026-12-03 |
@@ -79,6 +91,8 @@
 
 동남보건대 2026학년도는 전기 2·3학년 정원 내 일반편입의 합계이며 학년별 값을 함께 저장했습니다. 가톨릭관동대는 확인한 1차 모집의 정원 내 수치입니다.
 
+
+아주대 2027학년도는 공식 첨부 HWPX를 내려받았으나 본문을 읽을 수 없어 보류했습니다. 단국대 천안 2026학년도는 학교 발행 모집요강 사본의 보건유형 표와 최종 경쟁률을 서로 대조했습니다. [아주대 2027 공지](https://www.iajou.ac.kr/notice/view.php?bn=79047) · [단국대 천안 최종 경쟁률](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10420441.html)
 
 ## 2026년 12월 2일 검증 기록
 

@@ -1030,7 +1030,25 @@
       "domain": "iajou.ac.kr",
       "noticeUrl": "https://www.iajou.ac.kr/notice/?m_type=PYEONIP",
       "logo": "",
-      "history": {},
+      "history": {
+        "2026": {
+          "seats": 12,
+          "status": "공식 확인",
+          "source": "https://www.iajou.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=4512#page=11",
+          "checked": "2026-12-03",
+          "note": "공식 모집요강 모집단위 및 모집인원 표의 간호학과 일반전형 12명. 최종 경쟁률에서 지원 357명 확인.",
+          "applicants": 357,
+          "competition": 29.75,
+          "schoolName": "아주대학교",
+          "campus": "수원",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 11,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+          "officialListing": "https://www.iajou.ac.kr/notice/view.php?bn=77814&f=&m_type=&nPage=-702&s=",
+          "supplementalSource": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11040641.html"
+        }
+      },
       "methods": [
         "편입영어",
         "면접"
@@ -1749,6 +1767,67 @@
       "noticeUrl": "https://admission.gachon.ac.kr/admission/html/transfer/notice.asp",
       "logo": "",
       "history": {
+        "2022": {
+          "seats": 3,
+          "status": "공식 확인",
+          "source": "https://admission.gachon.ac.kr/upload/BBS0021/202111292012509YERF8.PDF",
+          "checked": "2026-12-03",
+          "note": "대학 모집요강의 간호학과 일반편입학 열 또는 일반편입 전형 세부표의 모집 3명.",
+          "applicants": null,
+          "competition": null,
+          "schoolName": "가천대학교",
+          "campus": "메디컬캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+        },
+        "2023": {
+          "seats": 4,
+          "status": "공식 확인",
+          "source": "https://admission.gachon.ac.kr/upload/BBS0004/20221129145045Q3ER7G.PDF#page=10",
+          "checked": "2026-12-03",
+          "note": "대학 모집요강의 간호학과 일반편입학 열 또는 일반편입 전형 세부표의 모집 4명.",
+          "applicants": null,
+          "competition": null,
+          "schoolName": "가천대학교",
+          "campus": "메디컬캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 10,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+        },
+        "2024": {
+          "seats": 10,
+          "status": "공식 확인",
+          "source": "https://admission.gachon.ac.kr/upload/BBS0021/20231121130648ZFT267.PDF",
+          "checked": "2026-12-03",
+          "note": "대학 모집요강의 간호학과 일반편입학 열 또는 일반편입 전형 세부표의 모집 10명.",
+          "applicants": null,
+          "competition": null,
+          "schoolName": "가천대학교",
+          "campus": "메디컬캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+        },
+        "2025": {
+          "seats": 3,
+          "status": "공식 확인",
+          "source": "https://admission.gachon.ac.kr/upload/BBS0021/20241113111737S6HBZF.PDF",
+          "checked": "2026-12-03",
+          "note": "대학 모집요강의 간호학과 일반편입학 열 또는 일반편입 전형 세부표의 모집 3명.",
+          "applicants": 252,
+          "competition": 84,
+          "schoolName": "가천대학교",
+          "campus": "메디컬캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+          "supplementalSource": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190451.html"
+        },
         "2026": {
           "seats": 5,
           "status": "공식 확인",
@@ -4692,6 +4771,24 @@
       "noticeUrl": "",
       "logo": "",
       "history": {
+        "2026": {
+          "seats": 12,
+          "status": "공식 확인",
+          "source": "https://ipsi.dankook.ac.kr/cheonan/doumi/mojip.html?bbsid=che_paper&ctg_cd=05",
+          "checked": "2026-12-03",
+          "note": "학교 발행 2026 모집요강의 천안 보건유형 표에서 일반편입 12명 확인. 최종 경쟁률 표에서 모집 12명, 지원 99명 확인.",
+          "applicants": 99,
+          "competition": 8.25,
+          "schoolName": "단국대학교",
+          "campus": "천안캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "학교 발행 PDF 사본 및 최종 경쟁률 HTML 교차 확인",
+          "sourcePage": null,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+          "sourcePrintedPage": 64,
+          "documentUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10420441.html",
+          "supplementalSource": "https://www.kimyoung.co.kr/board/md_yogang_view.asp?bid=md_yogang&idx=231057"
+        },
         "2027": {
           "seats": 15,
           "status": "공식 확인",
@@ -6593,6 +6690,53 @@
       "noticeUrl": "",
       "logo": "",
       "history": {
+        "2023": {
+          "seats": 10,
+          "status": "공식 확인",
+          "source": "https://go.pusan.ac.kr/down/mojib/RF%280%29_221206144923.pdf",
+          "checked": "2026-12-03",
+          "note": "부산대학교 모집단위별 편입학 모집인원 표의 간호학과 일반편입 10명.",
+          "applicants": null,
+          "competition": null,
+          "schoolName": "부산대학교",
+          "campus": "양산캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+          "sourcePrintedPage": 4
+        },
+        "2024": {
+          "seats": 13,
+          "status": "공식 확인",
+          "source": "https://go.pusan.ac.kr/down/mojib/RF%280%29_23120410432.pdf",
+          "checked": "2026-12-03",
+          "note": "부산대학교 모집단위별 편입학 모집인원 표의 간호학과 일반편입 13명.",
+          "applicants": null,
+          "competition": null,
+          "schoolName": "부산대학교",
+          "campus": "양산캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+          "sourcePrintedPage": 3
+        },
+        "2025": {
+          "seats": 3,
+          "status": "공식 확인",
+          "source": "https://go.pusan.ac.kr/down/mojib/RF%280%29_241127161021.pdf",
+          "checked": "2026-12-03",
+          "note": "부산대학교 모집단위별 편입학 모집인원 표의 간호학과 일반편입 3명.",
+          "applicants": null,
+          "competition": null,
+          "schoolName": "부산대학교",
+          "campus": "양산캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+        },
         "2026": {
           "seats": 3,
           "status": "공식 확인",
@@ -6607,6 +6751,22 @@
           "sourceType": "대학 공식 모집요강 PDF",
           "sourcePage": null,
           "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+        },
+        "2027": {
+          "seats": 3,
+          "status": "공식 확인",
+          "source": "https://go.pusan.ac.kr/down/mojib/RF%280%29_261130162045.pdf#page=6",
+          "checked": "2026-12-03",
+          "note": "부산대학교 모집단위별 편입학 모집인원 표의 간호학과 일반편입 3명.",
+          "applicants": null,
+          "competition": null,
+          "schoolName": "부산대학교",
+          "campus": "양산캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 6,
+          "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+          "sourcePrintedPage": 4
         }
       },
       "methods": [],
@@ -7886,20 +8046,20 @@
     "reviewCoverage": {
       "checked": "2026-12-03",
       "activeCandidates": 205,
-      "verifiedSeatRecords": 36,
+      "verifiedSeatRecords": 46,
       "verifiedSeatsByYear": {
         "2018": 0,
         "2019": 0,
         "2020": 0,
         "2021": 0,
-        "2022": 2,
-        "2023": 3,
-        "2024": 4,
-        "2025": 4,
-        "2026": 15,
-        "2027": 8
+        "2022": 3,
+        "2023": 5,
+        "2024": 6,
+        "2025": 6,
+        "2026": 17,
+        "2027": 9
       },
-      "comparisonSchools": 7,
+      "comparisonSchools": 9,
       "comparisonSchoolIds": [
         "고려대",
         "연세대",
@@ -7907,7 +8067,9 @@
         "가천대",
         "호남대",
         "연세대(미래)",
-        "전주대"
+        "단국대(천안)",
+        "전주대",
+        "부산대"
       ],
       "coverageUrl": "/data/coverage-2026-2027.csv",
       "historicalCoverageUrl": "/data/coverage-2018-2025.csv"
