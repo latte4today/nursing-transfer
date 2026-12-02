@@ -1,0 +1,116 @@
+name: Export school logo candidates (isolated)
+on:
+  push:
+    branches: [logo-collection-export]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests beautifulsoup4 defusedxml
+      - name: Collect real files and record sources
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, re, os, pathlib, subprocess, shutil, csv, concurrent.futures, requests, hashlib, io
+          from PIL import Image
+          from defusedxml import ElementTree
+          root=pathlib.Path('logo-export')
+          for f in ('high-resolution-candidates','lower-resolution-candidates'): (root/f).mkdir(parents=True,exist_ok=True)
+          catalog=json.loads(pathlib.Path('site/data/catalog.json').read_text(encoding='utf-8'))
+          schools=catalog['schools']
+          # Older archive is explicitly a candidate source, not proof of current official identity.
+          old='https://github.com/feel5ny/univ_Logo.git'
+          med='https://github.com/SeokhyeonLeeMed/med-map.git'
+          subprocess.run(['git','clone','--depth','1',old,'/tmp/old-logos'],check=False)
+          subprocess.run(['git','clone','--depth','1','--filter=blob:none','--sparse',med,'/tmp/med-logos'],check=False)
+          if pathlib.Path('/tmp/med-logos').exists():
+              subprocess.run(['git','-C','/tmp/med-logos','sparse-checkout','set','public/logos/univ'],check=False)
+          oldbase=pathlib.Path('/tmp/old-logos')
+          olddb=json.loads((oldbase/'db.json').read_text(encoding='utf-8'))['logoLists'] if (oldbase/'db.json').exists() else []
+          aliases={'성신여대':'성신여자대','경인여대':'경인여자대','부산여대':'부산여자대','수원여대':'수원여자대','인제대':'인제대','국립부경대':'부경대','국립군산대':'군산대','국립목포대':'목포대','국립순천대':'순천대','국립한국교통대':'한국교통대','울산과학대':'울산과학대','원광보건대':'원광보건대','상명대':'상명대'}
+          vectors={'연세대':'yonsei','이화여대':'ewha','고려대':'korea','서울대':'snu','경희대':'khu','중앙대':'cau','한양대':'hanyang','건국대':'konkuk','경북대':'knu','부산대':'pnu','동국대':'dongguk'}
+          def norm(x):
+              return re.sub(r'대학교|대학$', '대', re.sub(r'\s+','',x))
+          def base(x):
+              return norm(re.sub(r'\([^)]*\)','',x))
+          byname={}
+          for d in olddb:
+              byname.setdefault(norm(d['university']),[]).append(d)
+          def check(data):
+              if len(data)>12000000: return None
+              if b'<svg' in data[:8192]:
+                  try:
+                      r=ElementTree.fromstring(data)
+                      if r.tag.split('}')[-1]!='svg': return None
+                      # Reject active SVG content, external URLs, embedded rasters.
+                      for el in r.iter():
+                          if el.tag.split('}')[-1] in ('script','foreignObject','image'): return None
+                          for k,v in el.attrib.items():
+                              if k.split('}')[-1].lower().startswith('on') or (k.split('}')[-1]=='href' and not v.startswith('#')): return None
+                      return ('svg',0,0,True)
+                  except Exception: return None
+              try:
+                  im=Image.open(io.BytesIO(data)); im.verify()
+                  im=Image.open(io.BytesIO(data)); w,h=im.size
+                  ext={'PNG':'png','JPEG':'jpg','WEBP':'webp','GIF':'gif'}.get(im.format)
+                  if not ext or min(w,h)<24:return None
+                  return (ext,w,h,min(w,h)>=256)
+              except Exception: return None
+          def collect(s):
+              sid=s['id']; name=s['name']; b=base(name); a=norm(aliases.get(b,b)); results=[]
+              def add(data,url,kind):
+                  c=check(data)
+                  if c: results.append((c,data,url,kind))
+              # Vector candidate collection; no independent official-current verification.
+              if b in vectors:
+                  f=pathlib.Path('/tmp/med-logos/public/logos/univ')/(vectors[b]+'.svg')
+                  if f.exists(): add(f.read_bytes(), 'https://github.com/SeokhyeonLeeMed/med-map/blob/main/public/logos/univ/'+f.name,'third-party vector candidate')
+              # Only use existing university source URL if not a favicon.
+              url=s.get('logo','')
+              if url and not re.search(r'favicon|apple-icon|favi\.|\.ico(?:$|\?)',url,re.I):
+                  try:
+                      rr=requests.get(url,timeout=10);rr.raise_for_status();add(rr.content,url,'catalog official-source candidate')
+                  except Exception:pass
+              # exact name matches; multiple matches are not silently resolved.
+              hits=byname.get(a,[])
+              if len(hits)==1:
+                  n=hits[0]['id']
+                  for folder,pat in [('public/img/png 복사본',str(n)+' *'),('public/img/png','PNG_'+str(n)+'.png')]:
+                      for f in (oldbase/folder).glob(pat):
+                          if f.is_file():
+                              add(f.read_bytes(),'https://github.com/feel5ny/univ_Logo/blob/master/'+str(f.relative_to(oldbase)),'historical third-party PNG candidate')
+              # Highest native resolution first; retain vector original.
+              results.sort(key=lambda x:(x[0][0]=='svg', x[0][3], min(x[0][1],x[0][2]),max(x[0][1],x[0][2])),reverse=True)
+              safe=re.sub(r'[\\/:*?"<>|]','_',sid)
+              row={'id':sid,'name':name,'region':s.get('region',''),'domain':s.get('domain',''),'file':'','format':'','width':'','height':'','quality':'missing','source':'','provenance':'','verification':'manual current-emblem review required','sha256':''}
+              if results:
+                  c,data,url,kind=results[0];ext,w,h,hi=c
+                  dest=root/('high-resolution-candidates' if hi else 'lower-resolution-candidates')/(safe+'.'+ext)
+                  dest.write_bytes(data)
+                  row.update(file=str(dest.relative_to(root)),format=ext,width=w or '',height=h or '',quality='vector' if ext=='svg' else ('native >=256px both axes' if hi else 'lower resolution'),source=url,provenance=kind,sha256=hashlib.sha256(data).hexdigest())
+              return row
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as e: rows=list(e.map(collect,schools))
+          with (root/'manifest.csv').open('w',encoding='utf-8-sig',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+          (root/'manifest.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
+          stats={'catalog_count':len(rows),'files':sum(bool(x['file']) for x in rows),'vector':sum(x['format']=='svg' for x in rows),'high_resolution_raster':sum(x['quality']=='native >=256px both axes' for x in rows),'lower_resolution':sum(x['quality']=='lower resolution' for x in rows),'missing':sum(not x['file'] for x in rows),'official_current_verified':0}
+          (root/'summary.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
+          (root/'README.txt').write_text('Actual logo candidates, no fabricated letter icons. School IDs match the current catalog. High-resolution means SVG or both raster dimensions >=256 pixels, without artificial upscaling. All images need current official emblem identity/usage review; historical third-party images may be obsolete. Missing schools are listed in manifest.csv. Do not automatically publish candidates without review. This export does not change the production site.\n',encoding='utf-8')
+          print(json.dumps(stats,ensure_ascii=False))
+          shutil.make_archive('nursing-school-logo-candidates','zip',root)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nursing-school-logo-candidates
+          path: |
+            nursing-school-logo-candidates.zip
+            logo-export/summary.json
+          retention-days: 7
