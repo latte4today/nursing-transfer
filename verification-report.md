@@ -1,5 +1,86 @@
 # 전국 간호학과 편입 데이터 검증 보고서
 
+2026년 12월 3일 기준이며, 원문 검증은 진행 중입니다.
+
+## 2026·2027학년도 일반편입 모집인원
+
+| 항목 | 이전 | 이번 |
+|---|---:|---:|
+| 2026학년도 확인 | 2곳 | 15곳 |
+| 2027학년도 확인 | 6곳 | 8곳 |
+| 두 해 비교 가능 | 1곳 | 7곳 |
+| 전체 검증 기록 | 12건 | 36건 |
+
+| 대학·캠퍼스 | 2026 | 2027 | 증감 |
+|---|---:|---:|---:|
+| 고려대 | 1 | 0 | -1 |
+| 연세대 | 11 | 13 | 2 |
+| 이화여대 | 4 | 6 | 2 |
+| 가천대 | 5 | 5 | 0 |
+| 호남대 | 11 | 8 | -3 |
+| 연세대(미래) | 4 | 4 | 0 |
+| 전주대 | 1 | 3 | 2 |
+
+## 후보별 조사 현황
+
+현행 화면의 205개 후보마다 2026과 2027을 각각 검색하고, 두 해를 함께 찾는 검색을 추가했습니다. 검색으로 확보한 단서는 공식 수치에 포함되지 않습니다. 검증 완료는 해당 학년도·캠퍼스의 일반편입 모집인원 표를 확인한 경우에 한합니다. 중복 지원 유형, 학사편입, 의료인력 전형은 일반편입에서 제외했습니다. 두 해 모두 검증한 학교만 비교 가능으로 집계했습니다. 0명은 해당 모집이 없음을 원문에서 확인한 경우입니다.
+
+| 학년도 | 확인 | 미선발 | 원문 검증 대기 | 검색 실패 |
+|---|---:|---:|---:|---:|
+| 2026 | 14 | 1 | 30 | 160 |
+| 2027 | 7 | 1 | 33 | 164 |
+
+[205개 후보별 2026·2027 조사 결과 및 누락 사유](site/data/coverage-2026-2027.csv) · [2018~2025 연도별 확인 현황](site/data/coverage-2018-2025.csv)
+
+`미발표`와 `미공개`는 대학이 해당 상태를 명시했을 경우에만 기록합니다. 검색으로 원문을 확보하지 못한 경우에는 `검색 실패`, 공식 관련 단서를 확보했으나 모집표를 대조하지 못한 경우에는 `원문 검증 대기`, 해당 연도 조사에 착수하지 않은 경우에는 `미조사`로 표시했습니다. PDF 쪽 번호와 인쇄 쪽 번호를 구분했습니다. HTML에 쪽이 없거나 PDF의 쪽 번호가 아직 미확인인 경우 출처에 해당 표 위치를 기록했습니다. 미검증 학교의 캠퍼스 이름이 따로 식별되지 않을 때 조사표에 기존 후보의 소재지를 표기했습니다.
+
+## 검증 기록
+
+| 대학·캠퍼스 | 학년도 | 일반편입 모집 | 지원·경쟁률 | 근거 | 검증 날짜 |
+|---|---:|---:|---|---|---|
+| 가천대학교 · 메디컬캠퍼스 | 2026 | 5 | 247명 · 49.4:1 | [해당 표](https://admission.gachon.ac.kr/upload/BBS0021/202511121304434GTSFQ.PDF) | 2026-12-03 |
+| 가천대학교 · 메디컬캠퍼스 | 2027 | 5 |  | [PDF 10쪽](https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=10) | 2026-12-02 |
+| 가톨릭관동대학교 · 강릉 | 2026 | 11 |  | [PDF 4쪽](https://ipsi.cku.ac.kr/sites/iphak/atchmnfl/pdfView/8/temp_1765848291142100.pdf#page=4) | 2026-12-03 |
+| 가톨릭대 · 성의교정 | 2026 | 8 |  | [해당 표](https://songeui.catholic.ac.kr/nursing/admission/transfer.do) | 2026-12-02 |
+| 고려대 · 서울캠퍼스 | 2026 | 1 |  | [PDF 4쪽](https://oku.korea.ac.kr/attach/202512/1764722608708_0.pdf#page=4) | 2026-12-03 |
+| 고려대 · 서울캠퍼스 | 2027 | 0 (미선발) |  | [PDF 4쪽](https://oku.korea.ac.kr/attach/202611/1795998394871_0.pdf#page=4) | 2026-12-02 |
+| 단국대학교 · 천안캠퍼스 | 2027 | 15 |  | [인쇄 54쪽](https://ipsi.dankook.ac.kr/bbs/fileview.php?bbsid=juk_paper&file_seq=6967) | 2026-12-03 |
+| 동남보건대학교 · 수원 | 2026 | 13 |  | [PDF 3쪽](https://ipsi.dongnam.ac.kr/sites/ipsi/files/2026%ED%95%99%EB%85%84%EB%8F%84%20%EC%A0%84%EA%B8%B0%20%ED%8E%B8%EC%9E%85%ED%95%99%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf#page=3) | 2026-12-03 |
+| 동아대학교 · 구덕캠퍼스 | 2026 | 0 (미선발) |  | [해당 표](https://ent.donga.ac.kr/upload/BBS0021/20251209130913XQLRNV.PDF) | 2026-12-03 |
+| 부산대 · 양산캠퍼스 | 2026 | 3 |  | [해당 표](https://go.pusan.ac.kr/down/mojib/RF%280%29_25120491210.pdf) | 2026-12-03 |
+| 연세대학교 · 서울캠퍼스 | 2023 | 7 | 117명 · 16.71:1 | [해당 표](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080441.html) | 2026-12-03 |
+| 연세대학교 · 서울캠퍼스 | 2024 | 11 | 116명 · 10.55:1 | [해당 표](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080511.html) | 2026-12-03 |
+| 연세대학교 · 서울캠퍼스 | 2025 | 9 | 144명 · 16:1 | [해당 표](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080591.html) | 2026-12-03 |
+| 연세대학교 · 서울캠퍼스 | 2026 | 11 | 147명 · 13.36:1 | [인쇄 5쪽](https://admission.yonsei.ac.kr/seoul/upload/guide/20251128171519N9YQLH.PDF) | 2026-12-03 |
+| 연세대학교 · 서울캠퍼스 | 2027 | 13 |  | [인쇄 5쪽](https://admission.yonsei.ac.kr/seoul/upload/guide/20261127110713ZQ7EE9.PDF) | 2026-12-02 |
+| 연세대학교 · 미래캠퍼스(원주) | 2026 | 4 |  | [PDF 4쪽](https://admission.yonsei.ac.kr/mirae/upload/guide/202512021048166QQ2VS.PDF#page=4) | 2026-12-03 |
+| 연세대학교 · 미래캠퍼스(원주) | 2027 | 4 |  | [PDF 4쪽](https://admission.yonsei.ac.kr/mirae/upload/guide/20261130094551W9LYAY.PDF#page=4) | 2026-12-03 |
+| 이화여자대학교 · 서울 | 2022 | 4 |  | [PDF 3쪽](https://admission.ewha.ac.kr/upload/GUIDES/202112031353229WVGSJ.pdf#page=3) | 2026-12-03 |
+| 이화여자대학교 · 서울 | 2023 | 3 |  | [PDF 3쪽](https://admission.ewha.ac.kr/upload/GUIDES/20221202135323LQPD55.pdf#page=3) | 2026-12-03 |
+| 이화여자대학교 · 서울 | 2024 | 3 |  | [PDF 3쪽](https://admission.ewha.ac.kr/upload/GUIDES/20231201154627HS6Z79.pdf#page=3) | 2026-12-03 |
+| 이화여자대학교 · 서울 | 2025 | 3 |  | [PDF 3쪽](https://admission.ewha.ac.kr/upload/GUIDES/20241127142031JNM55N.pdf#page=3) | 2026-12-03 |
+| 이화여자대학교 · 서울 | 2026 | 4 |  | [PDF 4쪽](https://admission.ewha.ac.kr/upload/GUIDES/20251127172336ME8QZU.pdf#page=4) | 2026-12-03 |
+| 이화여자대학교 · 서울 | 2027 | 6 |  | [PDF 4쪽](https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=4) | 2026-12-02 |
+| 전남대학교 · 광주캠퍼스 | 2026 | 11 |  | [인쇄 3쪽](https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2026/2026-mo-251124.pdf) | 2026-12-03 |
+| 전주대학교 · 전주 | 2024 | 1 |  | [PDF 18쪽](https://www.jj.ac.kr/_attach/jj/file/2024/07/ICrhrJBXfhzJkdjRJeUCOdtHCT.pdf#page=18) | 2026-12-03 |
+| 전주대학교 · 전주 | 2025 | 2 |  | [PDF 18쪽](https://www.jj.ac.kr/_attach/jj/file/2024/11/PsRYpUQJigtFmsmLzmVbmdzoHj.pdf#page=18) | 2026-12-03 |
+| 전주대학교 · 전주 | 2026 | 1 |  | [PDF 10쪽](https://www.jj.ac.kr/_attach/jj/file/2025/12/fvCmhreqvdUVoTkkdPnmuBSpIl.pdf#page=10) | 2026-12-03 |
+| 전주대학교 · 전주 | 2027 | 3 |  | [PDF 16쪽](https://www.jj.ac.kr/iphak/transfer/guidelines.do?articleNo=536242&attachNo=265984&mode=download#page=16) | 2026-12-02 |
+| 차의과학대학교 · 포천 | 2026 | 9 |  | [PDF 4쪽](https://admission.cha.ac.kr/wp-content/uploads/2025/12/%EB%B0%B0%ED%8F%AC%EC%9A%A9-2026%ED%95%99%EB%85%84%EB%8F%84-%EB%8C%80%ED%95%99-%ED%8E%B8%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95-%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf#page=4) | 2026-12-03 |
+| 한국성서대학교 · 서울 | 2026 | 3 |  | [PDF 3쪽](https://ipsi.bible.ac.kr/file/enrol2026.pdf#page=3) | 2026-12-03 |
+| 호남대학교 · 광주 | 2022 | 5 | 20명 · 4:1 | [해당 표](https://enter.honam.ac.kr/ipsiLastYear/category39/download/33/341891) | 2026-12-02 |
+| 호남대학교 · 광주 | 2023 | 4 | 18명 · 4.5:1 | [해당 표](https://enter.honam.ac.kr/ipsiLastYear/category39/download/35/373612) | 2026-12-02 |
+| 호남대학교 · 광주 | 2024 | 7 | 10명 · 1.43:1 | [해당 표](https://enter.honam.ac.kr/ipsiLastYear/category39/download/39/417250) | 2026-12-02 |
+| 호남대학교 · 광주 | 2025 | 7 | 14명 · 2:1 | [해당 표](https://enter.honam.ac.kr/ipsiLastYear/category39/download/43/471322) | 2026-12-02 |
+| 호남대학교 · 광주 | 2026 | 11 | 9명 · 0.82:1 | [해당 표](https://enter.honam.ac.kr/ipsiLastYear/category0/download/46/481057) | 2026-12-02 |
+| 호남대학교 · 광주 | 2027 | 8 |  | [PDF 2쪽](https://enter.honam.ac.kr/notice/download/328/500696#page=2) | 2026-12-02 |
+
+이화여대 일반편입은 두 간호 전공을 합산했습니다. 연세대 서울 2023~2025학년도는 입학처가 연결한 최종 경쟁률의 모집인원과 지원인원을 확인했습니다. [이화여대 편입학 모집요강 보관함](https://admission.ewha.ac.kr/admission/html/transfer/guide.asp) · [연세대 서울 입학처 경쟁률](https://admission.yonsei.ac.kr/seoul/admission/html/transfer/competition.asp)
+
+동남보건대 2026학년도는 전기 2·3학년 정원 내 일반편입의 합계이며 학년별 값을 함께 저장했습니다. 가톨릭관동대는 확인한 1차 모집의 정원 내 수치입니다.
+
+
+## 2026년 12월 2일 검증 기록
 
 2026년 12월 2일 기준입니다. 현재 상태는 **부분 검증**입니다.
 

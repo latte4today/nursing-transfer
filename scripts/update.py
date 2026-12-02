@@ -208,7 +208,7 @@ def apply_review(d):
   if type(v) is not int or v<0 or not official(source,s.get('domain','')) or not r.get('evidence'):raise ValueError(f'Invalid review: {r}')
   old=s['history'].get(year)
   new={'seats':v,'status':'공식 확인','source':source,'checked':r.get('checked',CHECK),'note':r['evidence'],'applicants':r.get('applicants'),'competition':r.get('competition')}
-  for key in ('methods','eligibility','eligibilityNote','nursingStudent','schedule'):
+  for key in ('methods','eligibility','eligibilityNote','nursingStudent','schedule','track','schoolName','campus','sourceType','sourcePage','sourcePrintedPage','sourceSection','officialListing','supplementalSource','documentUrl','explicitZero','seatsByEntryYear'):
    if key in r:new[key]=r[key]
   if old and old.get('status')=='공식 확인' and any(old.get(k)!=new.get(k) for k in ('seats','applicants','competition')):
    s.setdefault('revisions',[]).append({'year':year,'previous':old,'current':new,'replaced':CHECK})
