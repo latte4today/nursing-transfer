@@ -6,6 +6,7 @@ import argparse, concurrent.futures as cf, csv, datetime as dt, hashlib, io, jso
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parents[1]; DATA=ROOT/'site/data'; NOW=dt.datetime.now(ZoneInfo('Asia/Seoul')); CHECK=NOW.strftime('%Y-%m-%d %H:%M KST'); UA='NursingTransferDirectory/1.0 (public admission notices; low frequency)'; LIMIT=8*1024*1024
 
+
 def get(url,limit=LIMIT):
  import requests
  with requests.get(url,headers={'User-Agent':UA},timeout=(8,18),stream=True) as r:
@@ -36,6 +37,7 @@ def extract_pdf(url):
     if len(out)<8:out.append({'page':index+1,'text':snippet[:300]})
  return out
 
+
 def spreadsheet_evidence(b,legacy=False):
  """Collect nursing rows and nearby context; never label an average as a cutoff."""
  if legacy:
@@ -57,13 +59,16 @@ def spreadsheet_evidence(b,legacy=False):
    if text:previous=(previous+[text])[-4:]
  return out
 
+
 def extract_attachment(url):
  if re.search(r'\.xls[x]?(?:$|[?#])',url,re.I):
   b,_,_=get(url);return spreadsheet_evidence(b,bool(re.search(r'\.xls(?:$|[?#])',url,re.I)))
  return extract_pdf(url)
 
+
 def evidence_summary(evidence):
  return ' / '.join((f'{x["page"]}쪽' if 'page' in x else f'{x["sheet"]} {x["row"]}행')+': '+x['text'] for x in evidence)[:700]
+
 
 def quota_from_rows(rows):
  """Strict simple table parser. Never infer a zero from absence or a dash."""
@@ -83,6 +88,7 @@ def quota_from_rows(rows):
   # Multiple nursing programs or campuses: no automatic aggregate.
  return None
 
+
 def pdf_quota(url,expected_year):
  import fitz
  b,_,_=get(url);doc=fitz.open(stream=b,filetype='pdf'); results=[]
@@ -96,6 +102,7 @@ def pdf_quota(url,expected_year):
     if q is not None:results.append((q,idx+1))
   except Exception:continue
  return results[0] if len(results)==1 else None
+
 
 def collect_school(s,year,deep=False):
  from bs4 import BeautifulSoup
@@ -153,6 +160,7 @@ def collect_school(s,year,deep=False):
    except Exception:pass
  return candidates,errors
 
+
 def import_catalog(csv_path,school_path=None):
  """Import official data.go.kr CSV exports; keep historical IDs by matching names/campus/region."""
  def read(p):
@@ -188,6 +196,7 @@ def import_catalog(csv_path,school_path=None):
   s['catalogStatus']=f'{latest} 공공데이터 학과 목록 확인';s['catalogSource']='https://www.data.go.kr/data/15107737/standard.do';s['domain']=s.get('domain') or websites.get(norm(name),'');seen.add(s['id'])
  d['catalogStatus']=f'{latest} 공공데이터 대조 {len(seen)}곳 · 초기 후보 포함';write(d);print(f'added {added}; matched {len(seen)}')
 
+
 def write(d):
  (DATA/'catalog.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');(DATA/'catalog.js').write_text('window.CATALOG='+json.dumps(d,ensure_ascii=False).replace('\u2028','\\u2028').replace('\u2029','\\u2029')+';\n',encoding='utf-8')
 def apply_review(d):
@@ -206,6 +215,9 @@ def apply_review(d):
   s['history'][year]=new
   if 'methods' in r:s['methods']=r['methods'];s['methodYear']=int(year)
   if 'eligibility' in r:s['eligibility']=r['eligibility']
+  if 'logo' in r and official(r['logo'],s.get('domain','')) and official(r.get('logoSource',''),s.get('domain','')):
+   s.update(logo=r['logo'],logoType='공식 교표',logoSource=r['logoSource'],logoChecked=r['checked'])
+
 
 def apply_results(d):
  path=ROOT/'reviewed_results.json'
@@ -221,6 +233,7 @@ def apply_results(d):
   if old and old.get('value')!=row['value']:
    s.setdefault('resultRevisions',[]).append({'year':y,'previous':old,'current':row,'replaced':CHECK})
   records[:]=[a for a in records if key(a)!=key(row)]+[row]
+
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--catalog-csv');p.add_argument('--school-csv');p.add_argument('--deep',action='store_true');p.add_argument('--all',action='store_true');p.add_argument('--offline',action='store_true');args=p.parse_args()
