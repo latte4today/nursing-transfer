@@ -6,13 +6,14 @@
 
 | 항목 | 이전 | 이번 |
 |---|---:|---:|
-| 2026학년도 확인 | 2곳 | 17곳 |
-| 2027학년도 확인 | 6곳 | 9곳 |
-| 두 해 비교 가능 | 1곳 | 9곳 |
-| 전체 검증 기록 | 12건 | 46건 |
+| 2026학년도 확인 | 2곳 | 22곳 |
+| 2027학년도 확인 | 6곳 | 10곳 |
+| 두 해 비교 가능 | 1곳 | 10곳 |
+| 전체 검증 기록 | 12건 | 54건 |
 
 | 대학·캠퍼스 | 2026 | 2027 | 증감 |
 |---|---:|---:|---:|
+| 강서대 | 5 | 3 | -2 |
 | 고려대 | 1 | 0 | -1 |
 | 연세대 | 11 | 13 | 2 |
 | 이화여대 | 4 | 6 | 2 |
@@ -29,8 +30,8 @@
 
 | 학년도 | 확인 | 미선발 | 원문 검증 대기 | 검색 실패 |
 |---|---:|---:|---:|---:|
-| 2026 | 16 | 1 | 28 | 160 |
-| 2027 | 8 | 1 | 32 | 164 |
+| 2026 | 21 | 1 | 26 | 157 |
+| 2027 | 9 | 1 | 31 | 164 |
 
 [205개 후보별 2026·2027 조사 결과 및 누락 사유](site/data/coverage-2026-2027.csv) · [2018~2025 연도별 확인 현황](site/data/coverage-2018-2025.csv)
 
@@ -48,10 +49,18 @@
 | 가천대학교 · 메디컬캠퍼스 | 2027 | 5 |  | [PDF 10쪽](https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=10) | 2026-12-02 |
 | 가톨릭관동대학교 · 강릉 | 2026 | 11 |  | [PDF 4쪽](https://ipsi.cku.ac.kr/sites/iphak/atchmnfl/pdfView/8/temp_1765848291142100.pdf#page=4) | 2026-12-03 |
 | 가톨릭대 · 성의교정 | 2026 | 8 |  | [해당 표](https://songeui.catholic.ac.kr/nursing/admission/transfer.do) | 2026-12-02 |
+| 강서대학교 · 서울 | 2024 | 2 |  | [PDF 9쪽](https://entrance.gangseo.ac.kr/template/2024pyeonip.pdf#page=9) | 2026-12-03 |
+| 강서대학교 · 서울 | 2025 | 2 |  | [PDF 5쪽](https://entrance.gangseo.ac.kr/template/2025pyeonip.pdf#page=5) | 2026-12-03 |
+| 강서대학교 · 서울 | 2026 | 5 |  | [PDF 6쪽](https://entrance.gangseo.ac.kr/template/2026pyeonip.pdf#page=6) | 2026-12-03 |
+| 강서대학교 · 서울 | 2027 | 3 |  | [PDF 6쪽](https://entrance.gangseo.ac.kr/template/2027pyeonip.pdf#page=6) | 2026-12-03 |
+| 경운대학교 · 구미 | 2026 | 13 |  | [PDF 16쪽](https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer.pdf#page=16) | 2026-12-03 |
+| 경인여자대학교 · 인천 | 2026 | 17 |  | [PDF 3쪽](https://start.kiwu.ac.kr/new_start/kiwu/file/2026_transfer.pdf#page=3) | 2026-12-03 |
 | 고려대 · 서울캠퍼스 | 2026 | 1 |  | [PDF 4쪽](https://oku.korea.ac.kr/attach/202512/1764722608708_0.pdf#page=4) | 2026-12-03 |
 | 고려대 · 서울캠퍼스 | 2027 | 0 (미선발) |  | [PDF 4쪽](https://oku.korea.ac.kr/attach/202611/1795998394871_0.pdf#page=4) | 2026-12-02 |
+| 국립공주대학교 · 공주 | 2026 | 5 |  | [해당 표](https://ipsi.kongju.ac.kr/download/viewer/1767571431826/index.html) | 2026-12-03 |
 | 단국대학교 · 천안캠퍼스 | 2026 | 12 | 99명 · 8.25:1 | [인쇄 64쪽](https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10420441.html) | 2026-12-03 |
 | 단국대학교 · 천안캠퍼스 | 2027 | 15 |  | [인쇄 54쪽](https://ipsi.dankook.ac.kr/bbs/fileview.php?bbsid=juk_paper&file_seq=6967) | 2026-12-03 |
+| 대구가톨릭대학교 · 루가캠퍼스 | 2026 | 5 | 162명 · 32.4:1 | [PDF 12쪽](https://academics.cu.ac.kr/home/board/Future/horti/notice/27198/download/file/19230#page=12) | 2026-12-03 |
 | 동남보건대학교 · 수원 | 2026 | 13 |  | [PDF 3쪽](https://ipsi.dongnam.ac.kr/sites/ipsi/files/2026%ED%95%99%EB%85%84%EB%8F%84%20%EC%A0%84%EA%B8%B0%20%ED%8E%B8%EC%9E%85%ED%95%99%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf#page=3) | 2026-12-03 |
 | 동아대학교 · 구덕캠퍼스 | 2026 | 0 (미선발) |  | [해당 표](https://ent.donga.ac.kr/upload/BBS0021/20251209130913XQLRNV.PDF) | 2026-12-03 |
 | 부산대학교 · 양산캠퍼스 | 2023 | 10 |  | [인쇄 4쪽](https://go.pusan.ac.kr/down/mojib/RF%280%29_221206144923.pdf) | 2026-12-03 |
