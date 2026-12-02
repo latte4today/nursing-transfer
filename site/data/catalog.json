@@ -131,7 +131,17 @@
       "domain": "korea.ac.kr",
       "noticeUrl": "https://oku.korea.ac.kr/",
       "logo": "",
-      "history": {},
+      "history": {
+        "2027": {
+          "seats": 0,
+          "status": "공식 확인",
+          "source": "https://oku.korea.ac.kr/attach/202611/1795998394871_0.pdf#page=4",
+          "checked": "2026-12-02",
+          "note": "서울캠퍼스 11월 30일 수정 최종 모집요강. 간호대학 일반편입 열은 대시, 학사편입 열은 2명.",
+          "applicants": null,
+          "competition": null
+        }
+      },
       "methods": [
         "전공필기"
       ],
@@ -291,7 +301,7 @@
       "hospital": "세브란스병원",
       "domain": "yonsei.ac.kr",
       "noticeUrl": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/notice.asp",
-      "logo": "https://www.yonsei.ac.kr/favicon.ico",
+      "logo": "https://www.yonsei.ac.kr/sites/sc/images/sub/img-cha7.png",
       "history": {
         "2027": {
           "seats": 13,
@@ -354,7 +364,9 @@
       },
       "hospitalSource": "https://www.yonsei.ac.kr/bbs/sc/61/1013217/download.do#page=93",
       "hospitalChecked": "2026-12-02",
-      "logoType": "공식 홈페이지 아이콘"
+      "logoType": "공식 교표",
+      "logoSource": "https://www.yonsei.ac.kr/sc/339/subview.do",
+      "logoChecked": "2026-12-02"
     },
     {
       "id": "이화여대",
@@ -3079,6 +3091,42 @@
           "note": "2026학년도 편입 입시결과의 정원 내 일반편입 간호학과 3학년 모집 11명, 지원 9명, 경쟁률 0.82.",
           "applicants": 9,
           "competition": 0.82
+        },
+        "2022": {
+          "seats": 5,
+          "status": "공식 확인",
+          "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/33/341891",
+          "checked": "2026-12-02",
+          "note": "공식 입시결과 간호학과 일반편입 열: 모집 5명, 지원 20명, 경쟁률 4.00:1.",
+          "applicants": 20,
+          "competition": 4
+        },
+        "2023": {
+          "seats": 4,
+          "status": "공식 확인",
+          "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/35/373612",
+          "checked": "2026-12-02",
+          "note": "공식 입시결과 간호학과 일반편입 열: 모집 4명, 지원 18명, 경쟁률 4.50:1.",
+          "applicants": 18,
+          "competition": 4.5
+        },
+        "2024": {
+          "seats": 7,
+          "status": "공식 확인",
+          "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/39/417250",
+          "checked": "2026-12-02",
+          "note": "공식 입시결과 간호학과 일반편입 열: 모집 7명, 지원 10명, 경쟁률 1.43:1.",
+          "applicants": 10,
+          "competition": 1.43
+        },
+        "2025": {
+          "seats": 7,
+          "status": "공식 확인",
+          "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/43/471322",
+          "checked": "2026-12-02",
+          "note": "공식 입시결과 간호학과 일반편입 열: 모집 7명, 지원 14명, 경쟁률 2.00:1.",
+          "applicants": 14,
+          "competition": 2
         }
       },
       "methods": [
@@ -3119,6 +3167,58 @@
             "population": "최초합격자",
             "source": "https://enter.honam.ac.kr/ipsiLastYear/category0/download/46/481057",
             "evidence": "일반편입 3학년 간호학과 행. 원문 지표는 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+            "status": "공식 확인",
+            "checked": "2026-12-02"
+          }
+        ],
+        "2022": [
+          {
+            "metric": "전적대학 학점",
+            "statistic": "원문 커트라인",
+            "value": 3.9,
+            "unit": "평점",
+            "population": "최초합격자",
+            "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/33/341891",
+            "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+            "status": "공식 확인",
+            "checked": "2026-12-02"
+          }
+        ],
+        "2023": [
+          {
+            "metric": "전적대학 학점",
+            "statistic": "원문 커트라인",
+            "value": 4.13,
+            "unit": "평점",
+            "population": "최초합격자",
+            "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/35/373612",
+            "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+            "status": "공식 확인",
+            "checked": "2026-12-02"
+          }
+        ],
+        "2024": [
+          {
+            "metric": "전적대학 학점",
+            "statistic": "원문 커트라인",
+            "value": 3.87,
+            "unit": "평점",
+            "population": "최초합격자",
+            "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/39/417250",
+            "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
+            "status": "공식 확인",
+            "checked": "2026-12-02"
+          }
+        ],
+        "2025": [
+          {
+            "metric": "전적대학 학점",
+            "statistic": "원문 커트라인",
+            "value": 4.11,
+            "unit": "평점",
+            "population": "최초합격자",
+            "source": "https://enter.honam.ac.kr/ipsiLastYear/category39/download/43/471322",
+            "evidence": "간호학과 일반편입 열의 최초합격자 기준 커트라인(평균평점). 평점 만점은 표에서 확인되지 않음.",
             "status": "공식 확인",
             "checked": "2026-12-02"
           }
@@ -6718,15 +6818,39 @@
       "source": "한입신문"
     },
     {
+      "title": "[2027편입] 충북대, 일반 170명 학사 63명 이내.. 영어 환산방식 변경 - 한입신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBadHUyX3JlTk1wVHZYNDVPYTBsaFpOY01XVlBDNGF0bUJxbGZ1R3RPNERWMFlwcFZhMnRjbFJ3QUphdTc0RGQzSkNtZWxLRmFyblFiTmE3LVAxSWpoWjBrbzlqRVB1Y3BlVlE?oc=5",
+      "date": "Sun, 29 Nov 2026 05:09:05 GMT",
+      "source": "한입신문"
+    },
+    {
+      "title": "[2027편입] 이화여대, 일반 199명 학사 63명.. 12월 1일 접수 - 한입신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0elpOSW9Va3UwdTh2a082X2dXY0JGSTVVUkZBTXJRMV93RVo3UzcwU2dyRzlqcjVEVWd5TnFGd0ZRU0RaOUNYTGxhS25SQnBCNExDd0J0SGgyMmZLVmRJUnpTZ1dUc0ZEQWc?oc=5",
+      "date": "Sun, 29 Nov 2026 04:44:19 GMT",
+      "source": "한입신문"
+    },
+    {
       "title": "[2027편입] 가천대 591명 모집.. 학점은행제 일반편입 지원자격 확대 - 한입신문",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnNWIwSER5ZmZvQVpnalo0OXpJMDZ3NkpEQVVvMVlGYlo1WnQ4enNPQzJfLVlKZUFTYzJHQzE3SEFDaWlfUHdnYjZDYWpuSi1fWTdQcmZNb2tuNkhsR3RHQTJmcTVEdmpzZVE?oc=5",
       "date": "Thu, 26 Nov 2026 04:14:10 GMT",
       "source": "한입신문"
     },
     {
+      "title": "[2027편입] UNIST, 73명 모집.. 2개 모집단위 중복지원 허용 - 한입신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVC1DZVpEZTNvc0hLSEhGZExLdldNU0tuRnJXd1dxWThxNE9hSGZMYjA2YlRwUVN5eVZtUlljSHNuZ1F2dTVkWFo2OTZTWXFjcFJ4US1ZSVNfQVN1RldRNFBFcDhIVjZZc0E?oc=5",
+      "date": "Mon, 16 Nov 2026 09:37:32 GMT",
+      "source": "한입신문"
+    },
+    {
       "title": "[2027편입] 전남대, 일반 647명, 학사 83명 이내 모집.. 원서접수 12월 11~15일 - 한입신문",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81T284X1pNOWMyZmIzOEF4ZlpmdUZjeUhLbmhNU1JaWF9hQmZUVGZPWVpoSnhEbGUtZVpkanV6bUVWRUxwdzlCanhZSFBHS2p6ZnpDUUNXUnhvRnY2R3E0UjNkbXRUY3F2VkE?oc=5",
       "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "한입신문"
+    },
+    {
+      "title": "[2027편입] 강원대, 강릉캠 원주캠 2개년 경쟁률 안내.. 2026학년 일반편입 2.33대 1 - 한입신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56XzFQQXFManVDZHp0djVocVNEYUhlcGVNVHNFck55bzlMVDhKVFE3Z3VpdU9wanpQcVkwNlFGSTBEdmdoTWg5OEcwQ24yb18yc0VteFJQcXUwazF5R0gtejQyRXpYdzh3QVE?oc=5",
+      "date": "Mon, 02 Nov 2026 08:00:00 GMT",
       "source": "한입신문"
     },
     {
@@ -6742,10 +6866,28 @@
       "source": "간호사신문"
     },
     {
+      "title": "건양대, 2026학년도 편입학 경쟁률 4.83대 1 - 세종의소리",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nVkpTVkpnaTZ3TmdHQzVxMXpTOHFGaVFWWGNLWm14b0p6TFpzWm9iWGxORUZEc2liaTMzWHp6VF8yU29CYU1KbVdOVGFocmUxbGlDc055dzg3a0xJeFhWTnJXOUlrSUE?oc=5",
+      "date": "Wed, 14 Jan 2026 08:00:00 GMT",
+      "source": "세종의소리"
+    },
+    {
+      "title": "2026학년 상위권대학 편입 모집 확대.. 메가스터디교육 김영편입, 선제적 대비 ‘김영패스’ 운영 - 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9od2pfclJBR05sVmNLbUFnOUZSYU85V1gxc2stdzZ0LWpTUUMzTGZFQVd2WE9DYlpXSG1WU2lBcjc1WlFkODBzdmxWRGF2RG1PazZaY3pfZGNmenphNTRsVFc4eThVeWNmbUhxMA?oc=5",
+      "date": "Thu, 08 Jan 2026 08:00:00 GMT",
+      "source": "베리타스알파"
+    },
+    {
       "title": "삼육대, 편입학 224명 모집… 15일부터 원서접수 - 한겨레",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14dDhRcGZYd0hmR0NIUUdwdnN2MUdwSVFXcG1mVWo4djBBdXFjSXBDZDVfYms4bjFFZG9xOFZVeXA4SjNFdlNlaTBPVGU0UzhaejE2ektmTkxJTURRa1ZSUlE4M2F4ejQ?oc=5",
       "date": "Thu, 11 Dec 2025 08:00:00 GMT",
       "source": "한겨레"
+    },
+    {
+      "title": "삼육대, 2026학년도 편입생 모집...오는 15~18일 원서 접수 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55QWVhRGpoVWxKUDdSMGlUdV83aXROMVpOYU9ZNEhEWnRUek53Si1oQUpKMGcxT0VJWldIQTZfNVo5eW9MR0kxcnAwLTZYckNGaFJNbE1vUVJBb3lzaU5aSWdaQkZtQkxsNnfSAW9BVV95cUxOWXJLQV9MOWt5cENqSXVnSndpVW9MTjJ0dmNoYTIxTVJpZEFJd1NTUkdvZ19qN3cyZnlRNkRvQ2lBR3lwckNNSDZIa0VjcHBhZmR4TnpnWDRrLS1PNVdYUy1WcWRQbkpfZVlpNDNDRHc?oc=5",
+      "date": "Thu, 11 Dec 2025 08:00:00 GMT",
+      "source": "머니투데이"
     },
     {
       "title": "“간호사 수급, 숫자보다 질적 관리가 우선” - 간호사신문",
@@ -6806,6 +6948,12 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4clkzWlVzbU5iZEhua0xVMXhCc0tSc2dVVWd3V1UybjZHSVQycTc1WVVSV0Jhc2Z2Z2lWV0M4WWgxaVgtVTRtaDIyTWFBVHNsWXdqSTVNZ2YwMlpuR0JrTNIBeEFVX3lxTE91Q2R1alZtV29GUndTUVVxNHRyY21YZmwwSzlwVTVLUmZuS0djaUZrRkN2dGNPb1Z4YkFqV29ac21ZYVk5Z3BCNFVfVzVNUUY5ZWkzTGtyWDgtTzR5OWJ3SFVXNHZ1XzNrT1RDcVVmZ1k5eVd1bWFXQw?oc=5",
       "date": "Thu, 27 Feb 2025 08:00:00 GMT",
       "source": "뉴시스"
+    },
+    {
+      "title": "삼육대, 2025학년도 편입학 205명 모집… 23일부터 원서접수 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hNk53WWwyVjdBNjhiWDJlbnpCN3FuUTJYei1icWVYNEZBWkZoU19vRXFGV1BQRWhUM3hZbzJiVnRRd3Z3UmotcGZIdXBwSXdRNEw4dFhyaXlHNXRINU5GVWFPclB0ZU0?oc=5",
+      "date": "Tue, 17 Dec 2024 08:00:00 GMT",
+      "source": "한겨레"
     },
     {
       "title": "서울대선 의대 다음으로 높다…간호대, 증원해도 잘나가는 이유 - 중앙일보",
@@ -6910,16 +7058,40 @@
       "source": "MEDI:GATE NEWS"
     },
     {
+      "title": "가천대, 2022학년도 편입학 원서접수 마감...경쟁률 30 대 1 - 한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmN3VoNWM5NUlxZG1wT2ZNRUlBdHF3MzJVUFR5Ym51eTc5QWI0RU5FZXN2c1RpbHVlejRKblVyMmZXLXZRempTRHowYlRnY1ZQcklBbVJYU2h6S2kwamRQSVphZkNMdw?oc=5",
+      "date": "Mon, 06 Dec 2021 08:00:00 GMT",
+      "source": "한국대학신문"
+    },
+    {
       "title": "김영편입, 간호학과편입과 인서울편입 동시 준비 가능한 전략 분석 - 피앤피뉴스",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95TmlydzNXNTJBODRRdGJxYlJDX1FkdGdOTjFiUTluUE5IVjlDSEQzclA4UjVzZmpIcDBUVExweTVLOFM5Q2RVa2FaVmdDaTl4TVVkYVJWdWNFaXVl?oc=5",
       "date": "Thu, 12 Aug 2021 07:00:00 GMT",
       "source": "피앤피뉴스"
     },
     {
+      "title": "편입교육 1위 아이비김영, 내달 스팩 상장 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByR0Q3amRKTjYtYmRsdFFnbXpvMWNjOHc1Tml6ODlKc0JCNXZ3UFRibncyU1dKSWxfRmxiRWpRTVFHR2Z4ZWFYNTBsQXhiUQ?oc=5",
+      "date": "Tue, 18 Aug 2020 07:00:00 GMT",
+      "source": "전자신문"
+    },
+    {
+      "title": "'마지막' 2020의치대 학사편입 385명.. 중복지원 가능 - 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90RkwxTkZ6eG5XbHhFZTM5ZzR1WDNsVVh1dkFlTG9JN256RjhXMG9vMHFET1ROajU0WVVoUmRBQ251MzQ2N0I5NHlGRERaT253a25OZ19QcXJQVk1MeDNKUzdQeTlTQUNKdFJPbg?oc=5",
+      "date": "Thu, 29 Aug 2019 07:00:00 GMT",
+      "source": "베리타스알파"
+    },
+    {
       "title": "'유턴 입학' 대신 간호학과 편입 인기몰이… 이유는? - 에듀인사이드",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TOUY0QmpmOHpmZlBJSzVoV2Q3OEYwYjNYRXZyN2h5R1M3X1gtQTE3UjVhYVA1bGQ0cWluZ1lvQ2R4anM1a002dmgyaGVhN0NZb3N2bk5mRzJMTEFVRVdlSEUxY1Zhdw?oc=5",
       "date": "Wed, 07 Aug 2019 07:00:00 GMT",
       "source": "에듀인사이드"
+    },
+    {
+      "title": "간호학과 편입학 30% 확대..5년간 한시운영 - 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1McG5mQWw0MFRrRnk5TERiSmFKc1g0WmEzbnpGZUtESEctYmhHdUU5MnVXR2x4ZVZ4b1dFN19sQVhrNkcyVl9wSkM4UDZJdDFZQU02UVlQTk9TN3VHOUx5MTluOUE0MkZucFliQg?oc=5",
+      "date": "Wed, 10 Oct 2018 07:00:00 GMT",
+      "source": "베리타스알파"
     },
     {
       "title": "간호학과 편입학 입학정원 30%로 확대 - 한국대학신문",
@@ -6940,7 +7112,7 @@
       "title": "편입학 2027학년도 편입학전형 요강 및 서식 안내",
       "url": "https://admission.yonsei.ac.kr/seoul/admission/html/counsel/dataView.asp?BBS_NO=3553&s_code=BBS_SUBJECT&s_data=&s_page=1",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -6949,7 +7121,7 @@
       "title": "공지 2027학년도 편입학모집 지원자 기재사항 변경 신청 안내 NEW 2026.12.01",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -6958,7 +7130,7 @@
       "title": "공지 2027학년도 편입학모집 원서접수 및 지원현황 NEW 2026.12.01",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -6967,7 +7139,7 @@
       "title": "2027학년도 편입학전형 모집요강 NEW 2026.11.26",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -6976,7 +7148,7 @@
       "title": "편입학 공지사항 2027학년도 편입학모집 원서접수 및 지원현황 2026.12.01",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -6985,7 +7157,7 @@
       "title": "편입학 공지사항 2027학년도 편입학전형 모집요강 2026.11.26",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -6994,7 +7166,7 @@
       "title": "HOT 2027학년도 편입학 입학전형시행계획 공지",
       "url": "https://admission.cau.ac.kr/detail.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D&board_seq=3313&pageNo=1",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -7003,7 +7175,7 @@
       "title": "2027학년도 아주대학교 편입학 모집요강 공지",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79047&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -7012,7 +7184,7 @@
       "title": "2027학년도 아주대학교 편입학 시행계획 공지",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79008&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -7021,7 +7193,7 @@
       "title": "편입 2027학년도 아주대학교 편입학 모집요강 공지 2026.11.17",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79047&m_type=PYEONIP",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -7030,9 +7202,200 @@
       "title": "편입 2027학년도 아주대학교 편입학 시행계획 공지 2026.11.02",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79008&m_type=PYEONIP",
       "year": 2027,
-      "checked": "2026-12-02 19:35 KST",
+      "checked": "2026-12-02 19:37 KST",
       "kind": "공식 공지",
       "official": true
+    },
+    {
+      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
+      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+      "source": "아이티비즈",
+      "school": "연세대",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "연세대",
+      "title": "[편입학] 2026학년도 편입학전형 최종 합격자 발표(충원3차 포함) 작성일: 2026/01/31 ㅣ 조회수 : 1086",
+      "url": "https://www2.yonsei.ac.kr/entrance/2026/transfer/trans/pass.asp",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대",
+      "title": "[편입학] 2026학년도 편입학전형 음악대학 실기시험 유의사항 및 일정 안내(조 안내) 작성일: 2026/01/09 ㅣ 조회수 : 1015",
+      "url": "https://www2.yonsei.ac.kr/entrance/2026/transfer/notice_music/docu.asp",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대",
+      "title": "[편입학] 2026학년도 편입학전형(군위탁편입학) 면접구술시험 수험생 유의사항 및 일정 안내 작성일: 2026/01/06 ㅣ 조회수 : 3955",
+      "url": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/noticeView.asp?BBS_NO=3462&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "메가스터디교육 김영편입 “2026학년도 편입학 모집 1천명 이상 증가···상위권 진학 기회 확대” - 이넷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZjg3eVM3VUFtQmpUY2lxbHNNSWc5anZQYzVqTVJJS3pHV0htMzd6NEJ6VldKckFZdlA1WHgxZFVyZDJ5Y0JaMkpoNWFrLTJSTU5uYnZyRzNxNExYMkh0b0RQczk0ZV96V3ZYatIBcEFVX3lxTE5QdXZVamw3dGpxTU5iVnkwa0hvUnFwb21waWw1MlhiY3NVWlRTMkE1R0Vma09BdnpablJRYlJuM2dBaC1LNzFiNlZoYU9FSGVkVzdJV1M1SWpRSkFSLVBCTHBuWTFPeEVpRDlRdjdRUEY?oc=5",
+      "date": "Wed, 17 Dec 2025 08:00:00 GMT",
+      "source": "이넷뉴스",
+      "school": "이화여대",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "아주대",
+      "title": "2026학년도 편입생 교육과정 상담일정 안내",
+      "url": "https://www.iajou.ac.kr/notice/view.php?bn=78367&m_type=PYEONIP&nPage=0&f=&s=",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "아주대",
+      "title": "2026학년도 아주대학교 편입학 모집요강 공지",
+      "url": "https://www.iajou.ac.kr/notice/view.php?bn=77814&m_type=PYEONIP&nPage=0&f=&s=",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "한세대학교, 2026학년도 편입학 155명 모집 - 교수신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tQ2NyZE56dE5FSXdIbGFheG1Pamo1RFpIUnp2V1U2UGpkRzROdXA1ZTI5LTB6UWptb0RRYWxBVDY5REVnLV9PRV9RZ3U0VW5aeEctd2phVlFPT2o2aHVpSng3M1hpOTA?oc=5",
+      "date": "Mon, 08 Dec 2025 08:00:00 GMT",
+      "source": "교수신문",
+      "school": "한세대",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "메가스터디교육 김영편입 “2026학년도 편입학 모집 1천명 이상 증가···상위권 진학 기회 확대” - 이넷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZjg3eVM3VUFtQmpUY2lxbHNNSWc5anZQYzVqTVJJS3pHV0htMzd6NEJ6VldKckFZdlA1WHgxZFVyZDJ5Y0JaMkpoNWFrLTJSTU5uYnZyRzNxNExYMkh0b0RQczk0ZV96V3ZYatIBcEFVX3lxTE5QdXZVamw3dGpxTU5iVnkwa0hvUnFwb21waWw1MlhiY3NVWlRTMkE1R0Vma09BdnpablJRYlJuM2dBaC1LNzFiNlZoYU9FSGVkVzdJV1M1SWpRSkFSLVBCTHBuWTFPeEVpRDlRdjdRUEY?oc=5",
+      "date": "Wed, 17 Dec 2025 08:00:00 GMT",
+      "source": "이넷뉴스",
+      "school": "가천대",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
+      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+      "source": "아이티비즈",
+      "school": "연세대(미래)",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "유한대, 2026학년도 편입학 266명 모집 - 대학저널",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11STVfSU4ydW5XdXJETTlYMHdPQUlMeHplc3o3TGpUSnZvYUhvemRjMXFBYmI0bDN3Vkk1cVR1TjNrWXdYUEUzUE40WDZwQWVsV1JtaEt3a1dFN2x2RXfSAWpBVV95cUxQTXl4Um5lazgwbXNkT3VJY1JkSjNTZ3hMMGVCS2Z3ckZldzhuTHc0MHhuX29HbXo0eXlCM1NWOXFqMndkdjZvclUweXhGMXdIWFk1NGJGTTZPa0Y3VzhINE9jSlIxTjhBVnBn?oc=5",
+      "date": "Fri, 05 Dec 2025 08:00:00 GMT",
+      "source": "대학저널",
+      "school": "공주대",
+      "year": 2026,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "아주대",
+      "title": "2025학년도 편입학 모집요강 공지",
+      "url": "https://www.iajou.ac.kr/notice/view.php?bn=75777&m_type=PYEONIP&nPage=0&f=&s=",
+      "year": 2025,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "아주대",
+      "title": "2024학년도 편입학 충원합격 정보",
+      "url": "https://www.iajou.ac.kr/notice/view.php?bn=76281&m_type=PYEONIP&nPage=0&f=&s=",
+      "year": 2024,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "[편입생모집] 국립군산대 2023학년도 편입생 모집 - 교수신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMG5KYnBvdGFUcVQ0dEV2NG53S1lnajQtSjE1UnBuaDFHTXNwRzY0OGNlOGNfWm04Zk9NeTU2bDhOV2ZOVnVjbFUweTc0bTNGWjM1MVFObU1DTDFlU2h6OXpMa2g1QQ?oc=5",
+      "date": "Fri, 20 Jan 2023 08:00:00 GMT",
+      "source": "교수신문",
+      "school": "국립군산대",
+      "year": 2023,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "신한대, 내달 7일까지 2020학년도 편입학 추가모집 원서접수 - 뉴스웨이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00X0pKQXlXWExMNW5HYTh4TlBzdTBHbFRrXzQ3bjZUUGhqd2tLQ2hJQWJRcExReTQyNmNFNzJWdXhzUXktUGQ2NHE2amp5aE5oTGZ5MVdiZGhjNE1yRDljd0VKY05ubXA1Vnc?oc=5",
+      "date": "Thu, 16 Jan 2020 08:00:00 GMT",
+      "source": "뉴스웨이",
+      "school": "신한대",
+      "year": 2020,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "중앙대",
+      "title": "편입 '26학년도 편입학 모집요강 공지",
+      "url": "https://admission.cau.ac.kr/detail.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D&board_seq=3139&pageNo=1",
+      "year": null,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "2023 공주대 편입생 305명 모집…1월 2일부터 원서접수 시작! - 에듀진 인터넷 교육신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QWXlKNUJFOWFwMF9iWVhkOTVWa05EUUZDeGF5aU81U0pmdEhtUU1EYklmR2x4YTM0a3d3LVl6clgxVnNSQkF6TmFZLUJ2S1J6ZzU0NnNSZDJ6Y24xaGVFTjdCOUlneEl5YkE?oc=5",
+      "date": "Thu, 29 Dec 2022 08:00:00 GMT",
+      "source": "에듀진 인터넷 교육신문",
+      "school": "공주대",
+      "year": null,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "전주대",
+      "title": "편입학 [2027 편입학] 모집요강 바로가기 원서접수(유웨이어플라이): 12. 28.(월)~31.(목) 2026.11.30",
+      "url": "https://www.jj.ac.kr/iphak/transfer/guidelines.do",
+      "year": null,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "대학편입학 모집인원 늘어…지원엔 `호기' - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84XzVtdWJKeHFTc3JGZHI3TWlHWXNXV0Vha25UWFBhSnhEMjdIdjM5OFBoSHF2X2VKZG1NLUtyMjdWYnBDMzdEdktrV1l0WnN0NjBVTEhwOUpudTDSAWBBVV95cUxPLXJZb2NZRXhiLVR1bEV3cE9xWlhxUVliekpvZGhrZzZYQ29OVmFpQnlWMS1VWlJGZnRxZnVicVdGMFpJRzFGei1BR3dKRHh2Z0pvWXlfeFhtT0hRT0pPUms?oc=5",
+      "date": "Thu, 07 Jan 2010 08:00:00 GMT",
+      "source": "연합뉴스",
+      "school": "고려대",
+      "year": null,
+      "checked": "2026-12-02 19:37 KST",
+      "kind": "검색 발견",
+      "official": false
     },
     {
       "title": "메가스터디교육 김영편입 “2026학년도 편입학 모집 1천명 이상 증가···상위권 진학 기회 확대” - 이넷뉴스",
@@ -7044,202 +7407,19 @@
       "checked": "2026-12-02 19:35 KST",
       "kind": "검색 발견",
       "official": false
-    },
-    {
-      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
-      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "source": "아이티비즈",
-      "school": "연세대",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "school": "연세대",
-      "title": "[편입학] 2026학년도 편입학전형 최종 합격자 발표(충원3차 포함) 작성일: 2026/01/31 ㅣ 조회수 : 1086",
-      "url": "https://www2.yonsei.ac.kr/entrance/2026/transfer/trans/pass.asp",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "연세대",
-      "title": "[편입학] 2026학년도 편입학전형 음악대학 실기시험 유의사항 및 일정 안내(조 안내) 작성일: 2026/01/09 ㅣ 조회수 : 1015",
-      "url": "https://www2.yonsei.ac.kr/entrance/2026/transfer/notice_music/docu.asp",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "연세대",
-      "title": "[편입학] 2026학년도 편입학전형(군위탁편입학) 면접구술시험 수험생 유의사항 및 일정 안내 작성일: 2026/01/06 ㅣ 조회수 : 3955",
-      "url": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/noticeView.asp?BBS_NO=3462&s_code=BBS_SUBJECT&s_data=&s_page=1",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "title": "메가스터디교육 김영편입 “2026학년도 편입학 모집 1천명 이상 증가···상위권 진학 기회 확대” - 이넷뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZjg3eVM3VUFtQmpUY2lxbHNNSWc5anZQYzVqTVJJS3pHV0htMzd6NEJ6VldKckFZdlA1WHgxZFVyZDJ5Y0JaMkpoNWFrLTJSTU5uYnZyRzNxNExYMkh0b0RQczk0ZV96V3ZYatIBcEFVX3lxTE5QdXZVamw3dGpxTU5iVnkwa0hvUnFwb21waWw1MlhiY3NVWlRTMkE1R0Vma09BdnpablJRYlJuM2dBaC1LNzFiNlZoYU9FSGVkVzdJV1M1SWpRSkFSLVBCTHBuWTFPeEVpRDlRdjdRUEY?oc=5",
-      "date": "Wed, 17 Dec 2025 08:00:00 GMT",
-      "source": "이넷뉴스",
-      "school": "이화여대",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "school": "아주대",
-      "title": "2026학년도 편입생 교육과정 상담일정 안내",
-      "url": "https://www.iajou.ac.kr/notice/view.php?bn=78367&m_type=PYEONIP&nPage=0&f=&s=",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "아주대",
-      "title": "2026학년도 아주대학교 편입학 모집요강 공지",
-      "url": "https://www.iajou.ac.kr/notice/view.php?bn=77814&m_type=PYEONIP&nPage=0&f=&s=",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "title": "한세대학교, 2026학년도 편입학 155명 모집 - 교수신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tQ2NyZE56dE5FSXdIbGFheG1Pamo1RFpIUnp2V1U2UGpkRzROdXA1ZTI5LTB6UWptb0RRYWxBVDY5REVnLV9PRV9RZ3U0VW5aeEctd2phVlFPT2o2aHVpSng3M1hpOTA?oc=5",
-      "date": "Mon, 08 Dec 2025 08:00:00 GMT",
-      "source": "교수신문",
-      "school": "한세대",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "메가스터디교육 김영편입 “2026학년도 편입학 모집 1천명 이상 증가···상위권 진학 기회 확대” - 이넷뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZjg3eVM3VUFtQmpUY2lxbHNNSWc5anZQYzVqTVJJS3pHV0htMzd6NEJ6VldKckFZdlA1WHgxZFVyZDJ5Y0JaMkpoNWFrLTJSTU5uYnZyRzNxNExYMkh0b0RQczk0ZV96V3ZYatIBcEFVX3lxTE5QdXZVamw3dGpxTU5iVnkwa0hvUnFwb21waWw1MlhiY3NVWlRTMkE1R0Vma09BdnpablJRYlJuM2dBaC1LNzFiNlZoYU9FSGVkVzdJV1M1SWpRSkFSLVBCTHBuWTFPeEVpRDlRdjdRUEY?oc=5",
-      "date": "Wed, 17 Dec 2025 08:00:00 GMT",
-      "source": "이넷뉴스",
-      "school": "가천대",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
-      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "source": "아이티비즈",
-      "school": "연세대(미래)",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "유한대, 2026학년도 편입학 266명 모집 - 대학저널",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11STVfSU4ydW5XdXJETTlYMHdPQUlMeHplc3o3TGpUSnZvYUhvemRjMXFBYmI0bDN3Vkk1cVR1TjNrWXdYUEUzUE40WDZwQWVsV1JtaEt3a1dFN2x2RXfSAWpBVV95cUxQTXl4Um5lazgwbXNkT3VJY1JkSjNTZ3hMMGVCS2Z3ckZldzhuTHc0MHhuX29HbXo0eXlCM1NWOXFqMndkdjZvclUweXhGMXdIWFk1NGJGTTZPa0Y3VzhINE9jSlIxTjhBVnBn?oc=5",
-      "date": "Fri, 05 Dec 2025 08:00:00 GMT",
-      "source": "대학저널",
-      "school": "공주대",
-      "year": 2026,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "school": "아주대",
-      "title": "2025학년도 편입학 모집요강 공지",
-      "url": "https://www.iajou.ac.kr/notice/view.php?bn=75777&m_type=PYEONIP&nPage=0&f=&s=",
-      "year": 2025,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "아주대",
-      "title": "2024학년도 편입학 충원합격 정보",
-      "url": "https://www.iajou.ac.kr/notice/view.php?bn=76281&m_type=PYEONIP&nPage=0&f=&s=",
-      "year": 2024,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "title": "[편입생모집] 국립군산대 2023학년도 편입생 모집 - 교수신문",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMG5KYnBvdGFUcVQ0dEV2NG53S1lnajQtSjE1UnBuaDFHTXNwRzY0OGNlOGNfWm04Zk9NeTU2bDhOV2ZOVnVjbFUweTc0bTNGWjM1MVFObU1DTDFlU2h6OXpMa2g1QQ?oc=5",
-      "date": "Fri, 20 Jan 2023 08:00:00 GMT",
-      "source": "교수신문",
-      "school": "국립군산대",
-      "year": 2023,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "신한대, 내달 7일까지 2020학년도 편입학 추가모집 원서접수 - 뉴스웨이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00X0pKQXlXWExMNW5HYTh4TlBzdTBHbFRrXzQ3bjZUUGhqd2tLQ2hJQWJRcExReTQyNmNFNzJWdXhzUXktUGQ2NHE2amp5aE5oTGZ5MVdiZGhjNE1yRDljd0VKY05ubXA1Vnc?oc=5",
-      "date": "Thu, 16 Jan 2020 08:00:00 GMT",
-      "source": "뉴스웨이",
-      "school": "신한대",
-      "year": 2020,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "school": "중앙대",
-      "title": "편입 '26학년도 편입학 모집요강 공지",
-      "url": "https://admission.cau.ac.kr/detail.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D&board_seq=3139&pageNo=1",
-      "year": null,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "title": "2023 공주대 편입생 305명 모집…1월 2일부터 원서접수 시작! - 에듀진 인터넷 교육신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QWXlKNUJFOWFwMF9iWVhkOTVWa05EUUZDeGF5aU81U0pmdEhtUU1EYklmR2x4YTM0a3d3LVl6clgxVnNSQkF6TmFZLUJ2S1J6ZzU0NnNSZDJ6Y24xaGVFTjdCOUlneEl5YkE?oc=5",
-      "date": "Thu, 29 Dec 2022 08:00:00 GMT",
-      "source": "에듀진 인터넷 교육신문",
-      "school": "공주대",
-      "year": null,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "school": "전주대",
-      "title": "편입학 [2027 편입학] 모집요강 바로가기 원서접수(유웨이어플라이): 12. 28.(월)~31.(목) 2026.11.30",
-      "url": "https://www.jj.ac.kr/iphak/transfer/guidelines.do",
-      "year": null,
-      "checked": "2026-12-02 19:35 KST",
-      "kind": "공식 공지",
-      "official": true
     }
   ],
   "crawl": {
     "state": "부분 실패",
-    "checked": "2026-12-02 19:35 KST",
+    "checked": "2026-12-02 19:37 KST",
     "attempted": 61,
-    "success": 56,
+    "success": 59,
     "errors": [
       "가천대 공식 공지: ConnectTimeout",
       "가천대 공식 공지: ConnectTimeout",
       "호남대 공식 공지: SSLError",
       "호남대 공식 공지: SSLError",
-      "호남대 공식 공지: SSLError",
-      "한림성심대 검색: HTTPError",
-      "예수대 검색: HTTPError",
-      "제주한라대 검색: HTTPError"
+      "호남대 공식 공지: SSLError"
     ]
   },
   "audit": {
