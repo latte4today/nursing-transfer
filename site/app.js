@@ -89,7 +89,7 @@ function renderCampusMap() {
     button.textContent = '학교 상세 보기';
     button.addEventListener('click', () => detail(s));
     content.append(title, address, button);
-    const marker = campusMarker(s).bindPopup(content).addTo(campusPins);
+    const marker = campusMarker(s).bindPopup(content, {autoPanPadding:[18,18]}).addTo(campusPins);
     marker.on('popupopen', () => { picker.value = s.id; });
     campusMarkers.set(s.id, marker);
     return marker.getLatLng();
@@ -104,7 +104,7 @@ function renderCampusMap() {
 function focusHomeCampus(id) {
   const marker = campusMarkers.get(id);
   if (!marker) return;
-  campusMap.setView(marker.getLatLng(), Math.max(campusMap.getZoom(), 14));
+  campusMap.setView(marker.getLatLng(), Math.max(campusMap.getZoom(), 14), {animate:false});
   marker.openPopup();
 }
 
@@ -234,7 +234,7 @@ $('#campusMapSchool').addEventListener('change', e => {
 $('#detail').addEventListener('close', () => {
   if (!$('#detail').open) clearDetailCampusMap();
 });
-fields.forEach(id=>$('#'+id).addEventListener(id==='search'?'input':'change',()=>{visible=48;render()}));$('#reset').onclick=reset;$('#more').onclick=()=>{visible+=48;render()};$('#viewToggle').onclick=()=>{tableMode=!tableMode;$('#viewToggle').textContent=tableMode?'카드 보기':'표 보기';render()};$('#export').onclick=exportCsv;$('#closeDetail').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});$('#clearSaved').onclick=()=>{saved.clear();try{localStorage.removeItem('nursing-saved')}catch{}render()};document.querySelectorAll('nav button[data-tab]').forEach(b=>b.onclick=()=>selectTab(b.dataset.tab));document.addEventListener('click',e=>{let b=e.target.closest('[data-save]');if(b){e.stopPropagation();save(b.dataset.save);return}const mapButton=e.target.closest('[data-show-campus]');if(mapButton){focusHomeCampus(mapButton.dataset.showCampus);$('#campusMapPanel').scrollIntoView({block:'start'});return}let o=e.target.closest('[data-open]');if(o)detail(schools.find(s=>s.id===o.dataset.open))});document.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)&&e.target.matches('article[data-open]')){e.preventDefault();detail(schools.find(s=>s.id===e.target.dataset.open))}});document.addEventListener('error', event => {
+fields.forEach(id=>$('#'+id).addEventListener(id==='search'?'input':'change',()=>{visible=48;render()}));$('#reset').onclick=reset;$('#more').onclick=()=>{visible+=48;render()};$('#viewToggle').onclick=()=>{tableMode=!tableMode;$('#viewToggle').textContent=tableMode?'카드 보기':'표 보기';render()};$('#export').onclick=exportCsv;$('#closeDetail').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});$('#clearSaved').onclick=()=>{saved.clear();try{localStorage.removeItem('nursing-saved')}catch{}render()};document.querySelectorAll('nav button[data-tab]').forEach(b=>b.onclick=()=>selectTab(b.dataset.tab));document.addEventListener('click',e=>{let b=e.target.closest('[data-save]');if(b){e.stopPropagation();save(b.dataset.save);return}const mapButton=e.target.closest('[data-show-campus]');if(mapButton){$('#campusMapPanel').scrollIntoView({block:'start'});focusHomeCampus(mapButton.dataset.showCampus);return}let o=e.target.closest('[data-open]');if(o)detail(schools.find(s=>s.id===o.dataset.open))});document.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)&&e.target.matches('article[data-open]')){e.preventDefault();detail(schools.find(s=>s.id===e.target.dataset.open))}});document.addEventListener('error', event => {
   const image = event.target;
   if (!image.matches?.('img[data-school-emblem]')) return;
   image.parentElement.classList.remove('has-emblem');

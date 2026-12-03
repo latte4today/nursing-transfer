@@ -80,5 +80,5 @@
 .campus-pin:focus-visible::before,.campus-pin:hover::before{background:#07423c;outline:2px solid #07423c}
 .schedule-preview dd{min-width:0}.schedule-preview .schedule-date{font-size:.94em}
 
-.campus-card-map{justify-self:start;padding:4px 8px;font-size:.78rem}
+.campus-card-map{align-self:flex-start;padding:4px 8px;font-size:.78rem}
 #campusMapPanel{scroll-margin-top:7rem}

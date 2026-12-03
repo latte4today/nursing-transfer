@@ -65,7 +65,7 @@ jobs:
             for (let attempt = 0; attempt < 24; attempt++) {
               try {
                 const response = await fetch(url + '?map-check=' + Date.now(), {signal:AbortSignal.timeout(10000)});
-                if (response.ok && (await response.text()).includes('id="campusMapSchool"')) break;
+                if (response.ok && (await response.text()).includes('app.js?v=campus-map-2')) break;
               } catch (error) {
                 console.log(error.message);
               }
