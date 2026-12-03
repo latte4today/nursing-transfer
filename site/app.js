@@ -30,16 +30,27 @@ function scheduleFor(s, year=yr()) {
   const reviewed = rec(s, year);
   return s.scheduleByYear?.[year] ?? {schedule:reviewed?.schedule, source:reviewed?.scheduleSource || reviewed?.source};
 }
+function scheduleValue(full) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?(?:\s*~\s*(?:(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?|(\d{2}:\d{2})))?(?:\s+(예정|이후|시작))?$/.exec(full);
+  if (!match) return `<span class="schedule-date">${esc(full==='별도 필기·면접 없음'?'별도 고사 없음':full)}</span>`;
+  const [, year, month, day, startTime, endYear, endMonth, endDay, endTime, sameDayEnd, qualifier] = match;
+  let date = month+'/'+day;
+  if (endDay) date += '–'+(year===endYear&&month===endMonth?endDay:endMonth+'/'+endDay);
+  const clock = endDay ? endTime : sameDayEnd ? [startTime,sameDayEnd].filter(Boolean).join('–') : startTime;
+  return `<span class="schedule-date">${date}</span>`+
+    (clock?`<span class="schedule-time">${clock}${qualifier&&qualifier!=='예정'?' '+qualifier:''}</span>`:'')+
+    (qualifier==='예정'?'<span class="schedule-state">예정</span>':'');
+}
 function schedulePreview(s) {
   const {schedule} = scheduleFor(s);
-  if (!schedule || !Object.keys(schedule).length) {
+  const fields = [['원서접수','접수'],['필기고사','필기'],['면접','면접'],['시험','시험'],['합격자 발표','발표']]
+    .filter(([key]) => schedule?.[key]);
+  if (!fields.length) {
     return '<p class="schedule-empty">'+(seat(s)===0?'일반편입 미선발':'전형일정 미확인')+'</p>';
   }
-  const labels = [['원서접수','접수'],['필기고사','필기'],['면접','면접'],['시험','시험'],['합격자 발표','합격 발표']];
-  return '<dl class="schedule-preview" aria-label="전형일정">'+labels.filter(([key])=>schedule[key]).map(([key,label])=>{
+  return '<dl class="schedule-preview" aria-label="전형일정">'+fields.map(([key,label])=>{
     const full = schedule[key];
-    const compact = full.replace(/\b\d{4}-(\d{2})-(\d{2})/g, '$1/$2');
-    return `<div><dt>${label}</dt><dd title="${esc(full)}">${esc(compact)}</dd></div>`;
+    return `<div><dt>${label}</dt><dd title="${esc(full)}">${scheduleValue(full)}</dd></div>`;
   }).join('')+'</dl>';
 }
 function render(){renderPicked();selected=filter();const sort=$('#sort').value;const desc=(a,b)=>a===null?b===null?0:1:b===null?-1:b-a;selected.sort((a,b)=>({seats:()=>desc(seat(a),seat(b)),change:()=>desc(change(a),change(b)),last:()=>desc(seat(a,yr()-1),seat(b,yr()-1)),competition:()=>{let x=rec(a)?.competition??null,y=rec(b)?.competition??null;return x===null?(y===null?0:1):y===null?-1:x-y},name:()=>0,region:()=>a.region.localeCompare(b.region,'ko')}[sort]())||a.name.localeCompare(b.name,'ko'));

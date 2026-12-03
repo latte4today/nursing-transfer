@@ -55,9 +55,13 @@
 
 /* Card and table schedules */
 .schedule-preview,.schedule-empty{margin:0;border-radius:9px;padding:7px 9px;background:#eff6f5;font-size:.79rem;line-height:1.45}
-.schedule-preview>div{display:grid;grid-template-columns:3.5em minmax(0,1fr);gap:5px}
+.schedule-preview{container-type:inline-size}
+.schedule-preview>div{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px}
 .schedule-preview>div+div{margin-top:3px}
 .schedule-preview dt{font-weight:700;color:var(--accent)}
-.schedule-preview dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.schedule-preview dd{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;column-gap:4px;font-variant-numeric:tabular-nums}
+.schedule-date,.schedule-time,.schedule-state{white-space:nowrap}
+.schedule-time,.schedule-state{color:var(--muted);font-size:.88em}
+@container (max-width:140px){.schedule-time{display:none}}
 .schedule-empty{color:var(--muted);background:#f4f6f8}
 .table-schedule{min-width:12rem}
