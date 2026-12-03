@@ -17,7 +17,26 @@ def get(url,limit=LIMIT):
   with requests.Session() as session:
    session.mount('https://',adapter)
    return fetch_bytes(session,url,limit,(15,22))
- return fetch_bytes(requests,url,limit,(8,18))
+ try:
+  return fetch_bytes(requests,url,limit,(8,18))
+ except requests.exceptions.SSLError:
+  if not official(url,'honam.ac.kr') or up.urlsplit(url).scheme!='https':
+   raise
+  return fetch_honam_with_curl(url,limit)
+
+def fetch_honam_with_curl(url,limit):
+ # This host negotiates successfully with system curl. Keep normal HTTPS verification.
+ import subprocess
+ response=subprocess.run([
+  'curl','--disable','--fail','--location','--max-redirs','4','--silent','--show-error',
+  '--proto','=https','--proto-redir','=https','--connect-timeout','8','--max-time','20',
+  '--max-filesize',str(limit),'--user-agent',UA,'--write-out','\\n%{content_type}\\n%{url_effective}',url
+ ],capture_output=True,check=True,timeout=24).stdout
+ body,content_type,final=response.rsplit(b'\n',2)
+ final_url=final.decode('utf-8')
+ if len(body)>limit or not official(final_url,'honam.ac.kr'):
+  raise ValueError('Unexpected official response from curl')
+ return body,final_url,content_type.decode('ascii',errors='replace')
 
 def fetch_bytes(client,url,limit,timeout):
  with client.get(url,headers={'User-Agent':UA},timeout=timeout,stream=True) as r:

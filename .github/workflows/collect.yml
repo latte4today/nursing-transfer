@@ -5,6 +5,8 @@ on:
     paths:
       - .github/workflows/collect.yml
       - scripts/refresh_schedules.py
+      - scripts/update.py
+      - reviewed.json
   workflow_dispatch:
     inputs:
       task:
@@ -71,7 +73,7 @@ jobs:
       - name: Check the last six-hour collection window
         id: catalog
         env:
-          FORCE_CATALOG: ${{ github.event_name == 'workflow_dispatch' && inputs.task == 'catalog' }}
+          FORCE_CATALOG: ${{ github.event_name == 'push' && contains(github.event.head_commit.modified, 'scripts/update.py') || github.event_name == 'workflow_dispatch' && inputs.task == 'catalog' }}
           SCHEDULE_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.task == 'schedules' }}
         run: |
           python - <<'PY'
@@ -110,7 +112,7 @@ jobs:
         continue-on-error: true
         run: python scripts/update.py --deep
       - name: Verify catalog consistency
-        if: steps.catalog.outputs.due == 'true'
+        if: github.event_name == 'push' || steps.catalog.outputs.due == 'true'
         run: python scripts/audit.py
       - name: Publish verified changes and collection status
         run: |
@@ -149,7 +151,10 @@ jobs:
                   browser_catalog = json.loads(browser_data.text.strip().removeprefix('window.CATALOG=').removesuffix(';'))
                   schedules = public.get('automaticSchedules', {}).get(year, {})
                   location_count = sum(bool(s.get('nursingLocation')) for s in public['schools'])
-                  if ('id="campusMapPanel"' in page.text and location_count == sum(bool(s.get('nursingLocation')) for s in expected['schools'])
+                  def reviewed_seats(catalog):
+                      return {(s['id'], year): h['seats'] for s in catalog['schools'] for year,h in s.get('history', {}).items() if h.get('status') == '공식 확인'}
+                  if ('id="campusMapPanel"' in page.text
+                      and reviewed_seats(public) == reviewed_seats(browser_catalog) == reviewed_seats(expected) and location_count == sum(bool(s.get('nursingLocation')) for s in expected['schools'])
                       and public.get('crawl') == browser_catalog.get('crawl') == expected.get('crawl')
                       and all(schedules.get(school, {}).get('schedule') == record['schedule'] for school, record in expected_schedules.items())):
                       print('Public site verified:', location_count, 'campus locations and sources for', ', '.join(schedules), 'catalog checked', public.get('crawl', {}).get('checked'))

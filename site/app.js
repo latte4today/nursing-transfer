@@ -213,7 +213,7 @@ function renderSchedule(s, expanded=false) {
 }
 function render(){renderPicked();selected=filter();const sort=$('#sort').value;const desc=(a,b)=>a===null?b===null?0:1:b===null?-1:b-a;selected.sort((a,b)=>Number(seat(a)===null)-Number(seat(b)===null)||({seats:()=>desc(seat(a),seat(b)),change:()=>desc(change(a),change(b)),last:()=>desc(seat(a,yr()-1),seat(b,yr()-1)),competition:()=>{let x=rec(a)?.competition??null,y=rec(b)?.competition??null;return x===null?(y===null?0:1):y===null?-1:x-y},name:()=>0,region:()=>a.region.localeCompare(b.region,'ko')}[sort]())||a.name.localeCompare(b.name,'ko'));
 $('#count').textContent=selected.length;
-$('#coverageSummary').textContent=`${yr()}학년도 모집인원 공식 확인 ${schools.filter(s=>seat(s)!==null).length}/${schools.length}곳 · 지도 위치 확인 ${schools.filter(hasCampusLocation).length}곳 · 공지 감시 주소 등록 ${schools.filter(s=>s.noticeUrl||s.resultUrls?.length).length}곳`;
+$('#coverageSummary').textContent=`${yr()}학년도 모집인원 공식 확인 ${schools.filter(s=>seat(s)!==null).length}/${schools.length}곳 · 지도 위치 확인 ${schools.filter(hasCampusLocation).length}곳 · 공지 감시 주소 등록 ${schools.filter(s=>s.noticeUrl||s.resultUrls?.length).length}곳 · 모집인원은 원문 확인 후 반영`;
 $('#savedCount').textContent=saved.size;
 $('#admissionChart').hidden=tab!=='schools';
 if(tab==='schools'){
