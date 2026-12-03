@@ -40,7 +40,7 @@ jobs:
                   url=urllib.parse.urljoin(final,anchor['href'])
                   if not name.lower().endswith('.pdf') or not official(url,'cau.ac.kr'):
                       continue
-                  raw,_,_=get(url)
+                  raw,_,_=get(url,limit=40*1024*1024)
                   pdf=fitz.open(stream=raw,filetype='pdf')
                   print('Historical PDF:',url)
                   for page in pdf:
