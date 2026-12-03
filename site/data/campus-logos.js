@@ -6,7 +6,7 @@ window.CAMPUS_LOGOS = {
     "sourceClass": "archive"
   },
   "경희대": {
-    "file": "3579104bab1269f2d81d9286.svg",
+    "file": "3579104bab1269f2d81d9286.webp",
     "source": "https://github.com/SeokhyeonLeeMed/med-map/blob/main/public/logos/univ/khu.svg",
     "quality": "SVG 벡터",
     "sourceClass": "vector"
@@ -582,7 +582,7 @@ window.CAMPUS_LOGOS = {
     "sourceClass": "archive"
   },
   "건국대(글로컬)": {
-    "file": "8171f74cf0035be792c950d4.svg",
+    "file": "8171f74cf0035be792c950d4.webp",
     "source": "https://github.com/SeokhyeonLeeMed/med-map/blob/main/public/logos/univ/konkuk.svg",
     "quality": "SVG 벡터",
     "sourceClass": "vector"
