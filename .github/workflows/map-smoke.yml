@@ -12,7 +12,7 @@ permissions:
   contents: read
 jobs:
   maps:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - run: npm install --no-save playwright@1.51.1
@@ -49,6 +49,9 @@ jobs:
               assert.equal(filtered, 2);
               assert.equal(await home.locator('.campus-pin').count(), 1);
               await page.locator('.campus-card-map').click();
+              await popup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
+              await popup.locator('.leaflet-popup-close-button').click();
+              await home.locator('.campus-pin').click();
               await popup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
               console.log(label + ': map tiles, ' + count + ' pins, search, and campus detail verified');
             } finally {
