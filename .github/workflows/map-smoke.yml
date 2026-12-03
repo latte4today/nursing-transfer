@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - run: npm install --no-save playwright@1.51.1
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install chromium
       - name: Check desktop and mobile maps on Cloudflare Pages
         run: |
           node <<'JS'
@@ -48,11 +48,14 @@ jobs:
               const filtered = await picker.locator('option').count();
               assert.equal(filtered, 2);
               assert.equal(await home.locator('.campus-pin').count(), 1);
+              await popup.waitFor({state:'detached'});
               await page.locator('.campus-card-map').click();
-              await popup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
-              await popup.locator('.leaflet-popup-close-button').click();
+              const schoolPopup = popup.filter({hasText:'이화여대'});
+              await schoolPopup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
+              await schoolPopup.locator('.leaflet-popup-close-button').click();
+              await schoolPopup.waitFor({state:'detached'});
               await home.locator('.campus-pin').click();
-              await popup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
+              await schoolPopup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
               console.log(label + ': map tiles, ' + count + ' pins, search, and campus detail verified');
             } finally {
               await context.close();
