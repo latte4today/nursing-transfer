@@ -24,7 +24,7 @@ permissions:
   contents: read
 jobs:
   notices:
-    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'notices') || (github.event.schedule == '7,22,37,52 * * * *' && vars.SITE_URL != '')
+    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'notices') || ((github.event_name == 'push' || github.event.schedule == '7,22,37,52 * * * *') && vars.SITE_URL != '')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency: nursing-transfer-notices
@@ -73,7 +73,7 @@ jobs:
       - name: Check the last six-hour collection window
         id: catalog
         env:
-          FORCE_CATALOG: ${{ github.event_name == 'push' && contains(github.event.head_commit.modified, 'scripts/update.py') || github.event_name == 'workflow_dispatch' && inputs.task == 'catalog' }}
+          FORCE_CATALOG: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' && inputs.task == 'catalog' }}
           SCHEDULE_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.task == 'schedules' }}
         run: |
           python - <<'PY'
