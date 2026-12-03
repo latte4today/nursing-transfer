@@ -1,0 +1,77 @@
+name: Verify public campus maps
+on:
+  push:
+    branches: [main]
+    paths:
+      - site/index.html
+      - site/app.js
+      - site/style.css
+      - .github/workflows/map-smoke.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  maps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: npm install --no-save playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Check desktop and mobile maps on Cloudflare Pages
+        run: |
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          const { chromium, devices } = require('playwright');
+          const url = 'https://nursing-transfer.pages.dev/';
+          const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+          async function check(browser, options, label) {
+            const context = await browser.newContext(options);
+            try {
+              const page = await context.newPage();
+              await page.goto(url + '?map-check=' + Date.now(), {waitUntil:'domcontentloaded'});
+              const home = page.locator('#campusMap');
+              await home.locator('.campus-pin').first().waitFor();
+              assert.ok(await home.isVisible());
+              await home.locator('.leaflet-tile-loaded').first().waitFor({timeout:25000});
+              const count = await home.locator('.campus-pin').count();
+              assert.ok(count > 1);
+              const picker = page.locator('#campusMapSchool');
+              const mappedSchool = await picker.locator('option').nth(1).getAttribute('value');
+              await picker.selectOption(mappedSchool);
+              const popup = home.locator('.leaflet-popup');
+              await popup.getByRole('button', {name:'학교 상세 보기'}).click();
+              const detail = page.locator('#detailCampusMap');
+              await detail.locator('.campus-pin').waitFor();
+              await detail.locator('.leaflet-tile-loaded').first().waitFor({timeout:25000});
+              await page.locator('#closeDetail').click();
+              await page.locator('#search').fill('이화여대');
+              const filtered = await picker.locator('option').count();
+              assert.equal(filtered, 2);
+              assert.equal(await home.locator('.campus-pin').count(), 1);
+              await page.locator('.campus-card-map').click();
+              await popup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
+              console.log(label + ': map tiles, ' + count + ' pins, search, and campus detail verified');
+            } finally {
+              await context.close();
+            }
+          }
+          (async () => {
+            for (let attempt = 0; attempt < 24; attempt++) {
+              try {
+                const response = await fetch(url + '?map-check=' + Date.now(), {signal:AbortSignal.timeout(10000)});
+                if (response.ok && (await response.text()).includes('id="campusMapSchool"')) break;
+              } catch (error) {
+                console.log(error.message);
+              }
+              if (attempt === 23) throw new Error('The new map did not appear on the production URL');
+              await pause(5000);
+            }
+            const browser = await chromium.launch();
+            try {
+              await check(browser, {viewport:{width:1440,height:900}}, 'Desktop');
+              await check(browser, devices['iPhone 13'], 'Mobile');
+            } finally {
+              await browser.close();
+            }
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          JS

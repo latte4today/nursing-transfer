@@ -66,4 +66,19 @@
 .schedule-empty{color:var(--muted);background:#f4f6f8}
 .table-schedule{min-width:12rem}
 
-.campus-map-panel{margin:14px 0}.campus-map-panel summary{font-weight:750;cursor:pointer}#campusMap{height:clamp(280px,45vh,470px);border-radius:12px;isolation:isolate;background:#edf4f2}#campusMapStatus{margin:8px 0;font-size:.86rem}.schedule-preview dd{min-width:0}.schedule-preview .schedule-date{font-size:.94em}
+
+.campus-map-panel{margin:0 0 14px}
+.campus-map-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.campus-map-heading h2{margin:0}
+.campus-map-heading select{max-width:100%;min-width:0}
+.campus-map{border-radius:12px;isolation:isolate;background:#edf4f2}
+#campusMap{height:clamp(280px,46vh,480px)}
+#campusMapStatus{margin:8px 0 0;font-size:.86rem}
+.detail-campus-map{height:clamp(190px,30vh,300px);margin:8px 0}
+.campus-pin::before{content:"";position:absolute;left:4px;top:4px;width:20px;height:20px;box-sizing:border-box;border:2px solid #fff;border-radius:50% 50% 50% 0;background:#17665e;transform:rotate(-45deg);box-shadow:0 1px 4px #0007}
+.campus-pin::after{content:"";position:absolute;left:11px;top:11px;width:6px;height:6px;border-radius:50%;background:#fff}
+.campus-pin:focus-visible::before,.campus-pin:hover::before{background:#07423c;outline:2px solid #07423c}
+.schedule-preview dd{min-width:0}.schedule-preview .schedule-date{font-size:.94em}
+
+.campus-card-map{justify-self:start;padding:4px 8px;font-size:.78rem}
+#campusMapPanel{scroll-margin-top:7rem}
