@@ -6,7 +6,10 @@ from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from update import DATA, NOW, get, official, write
 
-HONAM_NOTICE = 'https://nursing.honam.ac.kr/AdmissionNotice/1/read/328'
+HONAM_NOTICES = (
+    'https://nursing.honam.ac.kr/AdmissionNotice/1/read/328',
+    'https://enter.honam.ac.kr/notice/category28/1/read/328',
+)
 SOURCES = {
     '호남대': ('honam.ac.kr', 'https://enter.honam.ac.kr/transSchedule'),
     '아주대': ('iajou.ac.kr', 'https://www.iajou.ac.kr/notice/view.php?bn=79047'),
@@ -133,17 +136,17 @@ def document(school, html, year):
                     if value := dated(rows.get(key, ''), year, ranged):
                         result[label] = value
                 if not result.get('서류 제출'):
-                    return None
+                    continue
                 return result
-        body = re.search(r'편입\s*전형일정(.{0,1400}?)(?=미충원|$)', text)
-        if not body or not re.search(r'면\s*접\s*:.{0,220}?' + NURSING, body[1]):
+        body = re.search(r'편입\s*전형일정(.{0,1450}?)(?=미충원|$)', text)
+        if not body:
             return None
         return fields(body[1], [
-            ('원서접수', r'원서접수\s*:\s*(.{1,100}?)(?=\s*서류제출|\s*-)', True),
-            ('면접', r'면\s*접\s*:\s*([^()]{1,80}?(?:\([월화수목금토일]\)[^(]{1,80})?)(?=\(대면)', True),
-            ('서류 제출', r'서류제출\s*:\s*(.{1,80}?)\s*(?:-\s*)?면\s*접', False),
-            ('합격자 발표', r'합격자\s*발표\s*:\s*(.{1,60}?)(?=\s*(?:-\s*)?등록\s*기간|$)', False),
-            ('등록금 납부', r'등록\s*기간\s*:\s*(.{1,85})', True),
+            ('원서접수', r'원서\s*접수\s*[:：]\s*(.{1,110}?)(?=\s*[-–]?\s*서류\s*제출)', True),
+            ('서류 제출', r'서류\s*제출\s*[:：]\s*(.{1,100}?)(?=\s*[-–]?\s*면\s*접)', False),
+            ('면접', r'면\s*접\s*[:：]\s*(.{1,100}?)(?=\(?대면\s*면접).{0,220}?' + NURSING, True),
+            ('합격자 발표', r'합격자\s*발표\s*[:：]\s*(.{1,85}?)(?=\s*[-–]?\s*등록\s*기간)', False),
+            ('등록금 납부', r'등록\s*기간\s*[:：]\s*(.{1,100})', True),
         ], year)
     if school == '아주대':
         body = re.search(r'주요\s*일정(.{0,1600}?)(?=※\s*점심시간|$)', text)
@@ -187,15 +190,17 @@ def scan(school, year, candidates):
         recent.append(url)
     latest = list(dict.fromkeys(recent))[:3]
     found = []
-    seeds = [seed, HONAM_NOTICE] if school == '호남대' else [seed]
+    seeds = [seed, *HONAM_NOTICES] if school == '호남대' else [seed]
     for url in latest or seeds:
         try:
             html, final, content_type = get(url, 2 * 1024 * 1024)
             schedule = document(school, html, year) if official(final, domain) and 'html' in content_type.lower() else None
-        except (ValueError, OSError):
+        except Exception as error:
+            print(f'{school}: {url}: {type(error).__name__}: {error}')
             schedule = None
-        except Exception:
-            schedule = None
+        else:
+            if not schedule:
+                print(f'{school}: {final}: official schedule not matched ({content_type})')
         if schedule and ' ~ ' in schedule['원서접수']:
             found.append((schedule, final))
             if not latest:
