@@ -49,14 +49,34 @@ jobs:
               assert.equal(filtered, 2);
               assert.equal(await home.locator('.campus-pin').count(), 1);
               await popup.waitFor({state:'detached'});
-              await page.locator('.campus-card-map').click();
+              const schoolCard = page.locator('.school-card');
+              assert.equal(await schoolCard.getByRole('button', {name:'지도에서 보기'}).count(), 0);
+              for (const width of [options.viewport.width, 520, 390, 320]) {
+                await page.setViewportSize({width,height:options.viewport.height});
+                const layout = await schoolCard.evaluate(card => {
+                  const date = card.querySelector('.schedule-primary');
+                  const time = card.querySelector('.schedule-time');
+                  const dateBox = date.getBoundingClientRect();
+                  const timeBox = time.getBoundingClientRect();
+                  return {
+                    width:card.getBoundingClientRect().width,
+                    columns:getComputedStyle(card.parentElement).gridTemplateColumns.split(' ').length,
+                    aligned:Math.abs(dateBox.left - timeBox.left) < 1,
+                    timeOnOwnLine:timeBox.top >= dateBox.bottom && timeBox.height < 2 * parseFloat(getComputedStyle(time).lineHeight),
+                    fits:date.scrollWidth <= date.clientWidth && time.scrollWidth <= time.clientWidth,
+                  };
+                });
+                assert.ok(layout.width >= 239 && layout.aligned && layout.timeOnOwnLine && layout.fits, JSON.stringify(layout));
+                assert.equal(layout.columns, width >= 520 ? (width === 520 ? 2 : 5) : 1);
+              }
+              await page.setViewportSize(options.viewport);
+              await schoolCard.click();
+              await detail.locator('.campus-pin').waitFor();
+              await page.locator('#closeDetail').click();
               const schoolPopup = popup.filter({hasText:'이화여대'});
-              await schoolPopup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
-              await schoolPopup.locator('.leaflet-popup-close-button').click();
-              await schoolPopup.waitFor({state:'detached'});
               await home.locator('.campus-pin').click();
               await schoolPopup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
-              console.log(label + ': map tiles, ' + count + ' pins, search, and campus detail verified');
+              console.log(label + ': map tiles, ' + count + ' pins, campus detail, and aligned schedule rows verified');
             } finally {
               await context.close();
             }
@@ -65,7 +85,7 @@ jobs:
             for (let attempt = 0; attempt < 24; attempt++) {
               try {
                 const response = await fetch(url + '?map-check=' + Date.now(), {signal:AbortSignal.timeout(10000)});
-                if (response.ok && (await response.text()).includes('app.js?v=campus-map-2')) break;
+                if (response.ok && (await response.text()).includes('app.js?v=schedule-layout-1')) break;
               } catch (error) {
                 console.log(error.message);
               }
