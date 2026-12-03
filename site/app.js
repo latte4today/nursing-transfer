@@ -189,8 +189,13 @@ function scheduleValue(full) {
     (clock?`<span class="schedule-time">${clock}${clockNote}</span>`:'');
 }
 
+const summaryScheduleStages = new Set([
+  '원서접수', documentStage, '필기고사', '시험', '면접', '1단계 합격 발표', '합격자 발표'
+]);
+
 function renderSchedule(s, expanded=false) {
-  const entries = scheduleFor(s);
+  const schedule = scheduleFor(s);
+  const entries = expanded ? schedule : schedule.filter(entry => summaryScheduleStages.has(entry.stage));
   if (!entries.length) {
     return '<p class="schedule-empty">'+(seat(s)===0?'일반편입 미선발':'전형 일정 미확인')+'</p>';
   }
