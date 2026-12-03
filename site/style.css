@@ -55,13 +55,16 @@
 
 /* Card and table schedules */
 .schedule-preview,.schedule-empty{margin:0;border-radius:9px;padding:8px 10px;background:#eff6f5;font-size:.81rem;line-height:1.4}
-.schedule-preview>div{display:grid;grid-template-columns:3.6em minmax(0,1fr);column-gap:6px}
+.schedule-preview>div{display:grid;grid-template-columns:4.15em minmax(0,1fr);column-gap:6px}
 .schedule-preview>div+div{margin-top:5px}
-.schedule-preview dt{font-weight:700;color:var(--accent);white-space:nowrap}
+.schedule-preview dt{font-weight:700;color:var(--accent);word-break:keep-all;overflow-wrap:break-word}
 .schedule-preview dd{display:grid;min-width:0;margin:0;row-gap:1px;word-break:keep-all;overflow-wrap:break-word;font-variant-numeric:tabular-nums}
 .schedule-primary{font-weight:650;white-space:nowrap}
 .schedule-time,.schedule-state{color:var(--muted);font-size:.9em}
 .schedule-empty{color:var(--muted);background:#f4f6f8}
+.schedule-note,.schedule-source{color:var(--muted);font-size:.88em;line-height:1.4}
+.schedule-detail>div{grid-template-columns:minmax(6.25em,28%) minmax(0,1fr);column-gap:12px}
+.schedule-detail>div+div{padding-top:5px;border-top:1px solid #dbe8e5}
 .table-schedule{min-width:15rem}
 
 .campus-map-panel{margin:0 0 14px}

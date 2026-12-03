@@ -17,6 +17,14 @@ NURSING = r'간호\s*(?:학과|학부|대학)'
 HEADER = re.compile(r'(20\d{2})\s*학년도\s*(?:[가-힣대학교 ]{0,22}\s+)?편입\s*(?:학|생)?\s*(?:전형일정|모집요강)')
 
 def dated(raw, year, ranged=False):
+    if ranged:
+        # Some official tables omit the month on the second date of a range.
+        start = STAMP.search(raw)
+        if start and start[2]:
+            tail = raw[start.end():]
+            tail = re.sub(r'^(\s*[~∼–-]\s*)(\d{1,2})\.(?=\s*(?:\([월화수목금토일]\)|$))',
+                          lambda match: f'{match[1]}{start[2]}.{match[2]}.', tail)
+            raw = raw[:start.end()] + tail
     matches = list(STAMP.finditer(raw))
     if not matches or len(matches) > (2 if ranged else 1):
         return None
@@ -44,17 +52,23 @@ def dated(raw, year, ranged=False):
         return None
     if len(output) == 2 and len(output[1]) >= 10 and output[1][:10] < output[0][:10]:
         return None
-    qual = re.match(r'\s*(예정|이후|시작)', raw[matches[-1].end():])
-    return ' ~ '.join(output) + (f' {qual[1]}' if qual else '')
+    tail = raw[matches[-1].end():]
+    qualifier = re.match(r'\s*(예정|이후|시작)', tail)
+    cutoff = re.match(r'\s*까지(\s*도착분)?', tail)
+    suffix = qualifier[1] if qualifier else ''
+    if cutoff and not ranged:
+        suffix = '도착 마감' if cutoff[1] else '마감'
+    return ' ~ '.join(output) + (f' {suffix}' if suffix else '')
 
-def fields(text, schema, year):
+def fields(text, schema, year, *, required=True):
     output = {}
     for name, rule, ranged in schema:
         hits = {dated(m[1], year, ranged) for m in re.finditer(rule, text)}
         hits.discard(None)
-        if len(hits) != 1:
+        if len(hits) == 1:
+            output[name] = hits.pop()
+        elif required:
             return None
-        output[name] = hits.pop()
     return output
 
 class ScheduleHTML(HTMLParser):
@@ -110,14 +124,26 @@ def document(school, html, year):
             result = {label:dated(rows.get(key, '').split('(대면')[0], year, ranged) for label,key,ranged in (
                 ('원서접수','원서접수',True), ('면접','면접전형',True), ('합격자 발표','합격자발표',False))}
             if all(result.values()) and ' ~ ' in result['원서접수']:
+                for label, key, ranged in (
+                    ('서류 제출', '서류제출', False),
+                    ('등록금 납부', '등록기간', True),
+                    ('추가모집 합격 통보', '추가모집합격통보마감', False),
+                    ('추가모집 합격 등록', '추가모집합격등록마감', False),
+                ):
+                    if value := dated(rows.get(key, ''), year, ranged):
+                        result[label] = value
+                if not result.get('서류 제출'):
+                    return None
                 return result
-        body = re.search(r'편입\s*전형일정(.{0,1100}?)(?=등록기간|$)', text)
+        body = re.search(r'편입\s*전형일정(.{0,1400}?)(?=미충원|$)', text)
         if not body or not re.search(r'면\s*접\s*:.{0,220}?' + NURSING, body[1]):
             return None
         return fields(body[1], [
             ('원서접수', r'원서접수\s*:\s*(.{1,100}?)(?=\s*서류제출|\s*-)', True),
             ('면접', r'면\s*접\s*:\s*([^()]{1,80}?(?:\([월화수목금토일]\)[^(]{1,80})?)(?=\(대면)', True),
-            ('합격자 발표', r'합격자\s*발표\s*:\s*(.{1,60})', False),
+            ('서류 제출', r'서류제출\s*:\s*(.{1,80}?)\s*(?:-\s*)?면\s*접', False),
+            ('합격자 발표', r'합격자\s*발표\s*:\s*(.{1,60}?)(?=\s*(?:-\s*)?등록\s*기간|$)', False),
+            ('등록금 납부', r'등록\s*기간\s*:\s*(.{1,85})', True),
         ], year)
     if school == '아주대':
         body = re.search(r'주요\s*일정(.{0,1600}?)(?=※\s*점심시간|$)', text)
@@ -129,12 +155,19 @@ def document(school, html, year):
             ('면접', r'면접전형\s*:\s*([^※◎]{1,45})', False),
             ('합격자 발표', r'최초합격자\s*발표\s*:\s*([^※◎]{1,45})', False),
         ]
-        return fields(body[1], schema, year)
+        result = fields(body[1], schema, year)
+        if result:
+            result.update(fields(body[1], [
+                ('고사장 안내', r'수강능력시험\s*고사장\s*조회\s*:\s*([^◎]{1,45})', False),
+                ('1단계 합격 발표', r'1단계\s*합격자\s*발표\s*:\s*([^※◎]{1,45})', False),
+            ], year, required=False))
+        return result
     if school == '전주대':
         if not re.search(r'일반편입학\s*:\s*' + NURSING, text):
             return None
         schema = [
             ('원서접수', r'1\.\s*원서접수\s*기간\s*:\s*(.{1,105}?)\s*2\.\s*서류제출', True),
+            ('서류 제출', r'2\.\s*서류제출\s*기간\s*:\s*(.{1,90}?)\s*3\.\s*원서접수', False),
             ('면접', r'4\.\s*면접고사\s*.{0,100}?일정\s*:\s*(.{1,75}?)(?=\s*(?:●|※|대상|장소))', True),
             ('합격자 발표', r'5\.\s*합격자\s*발표\s*:\s*((?:20\d\d)[^※●]{1,40})', False),
         ]
@@ -175,7 +208,10 @@ def scan(school, year, candidates):
         return school, None, '공식 일정 충돌'
     schedule, final = found[0]
     now = NOW.isoformat(timespec='minutes')
-    return school, {'schedule':schedule,'source':final,'checked':now}, None
+    notes = {}
+    if school == '호남대':
+        notes = {key: '미충원 발생 시' for key in schedule if key.startswith('추가모집 ')}
+    return school, {'schedule':schedule,'source':final,'checked':now, 'notes':notes}, None
 
 def main():
     data = json.loads((DATA/'catalog.json').read_text(encoding='utf-8'))
@@ -192,7 +228,7 @@ def main():
             continue
         result[school] = '공식 일정 확인'
         prior = records.get(school)
-        if prior and all(info[k] == prior[k] for k in ('schedule','source')):
+        if prior and all(info.get(k) == prior.get(k) for k in ('schedule','source','notes')):
             continue
         saved = schools[school].get('scheduleByYear',{}).get(str(year)) or schools[school].get('history',{}).get(str(year),{})
         previous = prior or {k:saved.get(k) for k in ('schedule','source') if saved.get(k)}

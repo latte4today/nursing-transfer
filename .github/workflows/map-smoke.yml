@@ -51,6 +51,13 @@ jobs:
               await popup.waitFor({state:'detached'});
               const schoolCard = page.locator('.school-card');
               assert.equal(await schoolCard.getByRole('button', {name:'지도에서 보기'}).count(), 0);
+              const stage = (container, label) => container.locator('dl[aria-label="전형 일정"] > div').filter({
+                has:page.locator('dt').filter({hasText:new RegExp('^' + label + '$')})
+              });
+              assert.match(await stage(schoolCard, '원서접수').locator('dd').getAttribute('title'), /2026-12-01/);
+              assert.match(await stage(schoolCard, '서류접수').locator('dd').getAttribute('title'), /2026-12-21/);
+              assert.match(await stage(schoolCard, '등록금 납부').locator('dd').getAttribute('title'), /2027-02-10/);
+              assert.equal(await stage(schoolCard, '1단계 합격 발표').count(), 1);
               for (const width of [options.viewport.width, 520, 390, 320]) {
                 await page.setViewportSize({width,height:options.viewport.height});
                 const layout = await schoolCard.evaluate(card => {
@@ -72,11 +79,13 @@ jobs:
               await page.setViewportSize(options.viewport);
               await schoolCard.click();
               await detail.locator('.campus-pin').waitFor();
+              assert.match(await stage(page.locator('#detail'), '서류접수').innerText(), /1단계 필답고사 합격자/);
+              assert.equal(await stage(page.locator('#detail'), '서류접수').getByRole('link', {name:'공식 출처'}).count(), 1);
               await page.locator('#closeDetail').click();
               const schoolPopup = popup.filter({hasText:'이화여대'});
               await home.locator('.campus-pin').click();
               await schoolPopup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
-              console.log(label + ': map tiles, ' + count + ' pins, campus detail, and aligned schedule rows verified');
+              console.log(label + ': map tiles, ' + count + ' pins, campus detail, and distinct application, document, and registration dates verified');
             } finally {
               await context.close();
             }
@@ -85,7 +94,7 @@ jobs:
             for (let attempt = 0; attempt < 24; attempt++) {
               try {
                 const response = await fetch(url + '?map-check=' + Date.now(), {signal:AbortSignal.timeout(10000)});
-                if (response.ok && (await response.text()).includes('app.js?v=schedule-layout-1')) break;
+                if (response.ok && (await response.text()).includes('app.js?v=all-schedules-1')) break;
               } catch (error) {
                 console.log(error.message);
               }

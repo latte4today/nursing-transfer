@@ -138,14 +138,45 @@ function refreshLoadedMaps() {
   if ($('#detail').open) renderDetailCampusMap(detailSchool);
 }
 
+const documentStage = '서류 제출';
+
 function scheduleFor(s, year=yr()) {
   const reviewed = rec(s, year);
-  const saved = s.scheduleByYear?.[year] ?? {schedule:reviewed?.schedule, source:reviewed?.scheduleSource || reviewed?.source, reviewedDate:reviewed?.checked};
+  const saved = s.scheduleByYear?.[year] ?? {
+    schedule:reviewed?.schedule, source:reviewed?.scheduleSource || reviewed?.source,
+    reviewedDate:reviewed?.scheduleChecked || reviewed?.checked,
+    notes:reviewed?.scheduleNotes, sources:reviewed?.scheduleSources
+  };
   const automatic = data.automaticSchedules?.[year]?.[s.id];
-  return automatic && !(saved.reviewedDate && saved.reviewedDate > automatic.checked.slice(0,10)) ? automatic : saved;
+  const preferAutomatic = automatic && (!saved.reviewedDate || saved.reviewedDate <= automatic.checked.slice(0,10));
+  const dates = {};
+  for (const record of preferAutomatic ? [saved, automatic] : [automatic, saved]) {
+    for (const [key, value] of Object.entries(record?.schedule || {})) {
+      if (!value) continue;
+      const stage = /^(?:서류\s*제출|서류\s*접수)$/.test(key) ? documentStage : key;
+      const prior = dates[stage];
+      const sameValue = prior?.value === value;
+      // Keep a verified start date when an update confirms the same submission deadline.
+      if (stage === documentStage && record.checked && prior?.value.includes(' ~ ')
+          && prior.value.split(' ~ ')[1] + ' 마감' === value) continue;
+      dates[stage] = {
+        stage, value,
+        note:record.notes?.[key] || (sameValue ? prior.note : ''),
+        source:record.sources?.[key] || (sameValue ? prior.source : record.source) || record.source,
+        checked:record.checked || record.reviewedDate
+      };
+    }
+  }
+  return Object.values(dates).sort((a,b) => {
+    const aDate = a.value.match(/^\d{4}-\d{2}-\d{2}/)?.[0] || '';
+    const bDate = b.value.match(/^\d{4}-\d{2}-\d{2}/)?.[0] || '';
+    if (!aDate || !bDate) return Number(!aDate) - Number(!bDate);
+    return aDate.localeCompare(bDate);
+  });
 }
+
 function scheduleValue(full) {
-  const match = /^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?(?:\s*~\s*(?:(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?|(\d{2}:\d{2})))?(?:\s+(예정|이후|시작))?$/.exec(full);
+  const match = /^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?(?:\s*~\s*(?:(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?|(\d{2}:\d{2})))?(?:\s+(도착 마감|소인 기준|마감|예정|이후|시작))?$/.exec(full);
   if (!match) return `<span class="schedule-date">${esc(full==='별도 필기·면접 없음'?'별도 고사 없음':full)}</span>`;
   const [, , month, day, startTime, , endMonth, endDay, endTime, sameDayEnd, qualifier] = match;
   const date = month+'/'+day + (endDay ? '–'+endMonth+'/'+endDay : '');
@@ -153,20 +184,26 @@ function scheduleValue(full) {
     ? [startTime && startTime+' 시작', endTime && endTime+' 마감'].filter(Boolean).join(' · ')
     : [startTime,sameDayEnd].filter(Boolean).join('–');
   const note = qualifier === '예정' || !clock ? qualifier : '';
-  const clockNote = clock && qualifier && qualifier !== '예정' ? ' '+qualifier : '';
+  const clockNote = clock && qualifier && qualifier !== '예정' && !(endDay && endTime && qualifier === '마감') ? ' '+qualifier : '';
   return `<span class="schedule-primary"><span class="schedule-date">${date}</span>${note?` <span class="schedule-state">${note}</span>`:''}</span>`+
     (clock?`<span class="schedule-time">${clock}${clockNote}</span>`:'');
 }
-function schedulePreview(s) {
-  const {schedule} = scheduleFor(s);
-  const fields = [['원서접수','접수'],['필기고사','필기시험'],['면접','면접'],['시험','시험'],['합격자 발표','발표']]
-    .filter(([key]) => schedule?.[key]);
-  if (!fields.length) {
-    return '<p class="schedule-empty">'+(seat(s)===0?'일반편입 미선발':'시험·접수 일정 미확인')+'</p>';
+
+function renderSchedule(s, expanded=false) {
+  const entries = scheduleFor(s);
+  if (!entries.length) {
+    return '<p class="schedule-empty">'+(seat(s)===0?'일반편입 미선발':'전형 일정 미확인')+'</p>';
   }
-  return '<dl class="schedule-preview" aria-label="전형일정">'+fields.map(([key,label])=>{
-    const full = schedule[key];
-    return `<div><dt>${label}</dt><dd title="${esc(full)}">${scheduleValue(full)}</dd></div>`;
+  if (!entries.some(entry => entry.stage === documentStage)) {
+    const application = entries.findIndex(entry => entry.stage === '원서접수');
+    entries.splice(application + 1, 0, {stage:documentStage,value:'일정 미확인'});
+  }
+  return '<dl class="schedule-preview'+(expanded?' schedule-detail':'')+'" aria-label="전형 일정">'+entries.map(({stage,value,note,source,checked})=>{
+    const label = stage === documentStage ? '서류접수' : stage;
+    const meta = expanded && source
+      ? '<small class="schedule-source">'+a(source,'공식 출처')+(checked?' · '+esc(checked.slice(0,10))+' 확인':'')+'</small>'
+      : '';
+    return `<div><dt>${esc(label)}</dt><dd title="${esc(value)}">${expanded?esc(value):scheduleValue(value)}${note?`<small class="schedule-note">${esc(note)}</small>`:''}${meta}</dd></div>`;
   }).join('')+'</dl>';
 }
 function render(){renderPicked();selected=filter();const sort=$('#sort').value;const desc=(a,b)=>a===null?b===null?0:1:b===null?-1:b-a;selected.sort((a,b)=>({seats:()=>desc(seat(a),seat(b)),change:()=>desc(change(a),change(b)),last:()=>desc(seat(a,yr()-1),seat(b,yr()-1)),competition:()=>{let x=rec(a)?.competition??null,y=rec(b)?.competition??null;return x===null?(y===null?0:1):y===null?-1:x-y},name:()=>0,region:()=>a.region.localeCompare(b.region,'ko')}[sort]())||a.name.localeCompare(b.name,'ko'));
@@ -178,7 +215,7 @@ if(tab==='schools'){
  $('#priorYearCoverage').textContent = `${yr()-1}학년도 모집 확인 ${previous}/${selected.length}곳`;
  renderSeatChart($('#admissionPlot'),selected);
 }
-const shown=selected.slice(0,visible);$('#schools').innerHTML=!shown.length?'<div class="empty">해당 조건에 맞는 대학이 없습니다. 미확인 정보가 제외되었을 수 있습니다.</div>':tableMode?'<div class="table-wrap"><table><thead><tr><th>대학</th><th>지역</th><th>병원</th><th>모집인원</th><th>전년</th><th>전형</th><th>전형일정</th><th>상태</th><th>관심</th></tr></thead><tbody>'+shown.map(s=>`<tr><td><button data-open="${esc(s.id)}">${esc(s.name)}</button></td><td>${esc(s.region)}</td><td>${esc(s.hospital||s.hospitalType)}</td><td>${fmt(seat(s))}</td><td>${fmt(seat(s,yr()-1))}</td><td>${esc(methods(s).join(' · ')||'미확인')}</td><td class="table-schedule">${schedulePreview(s)}</td><td>${esc(admissionsStatus(s))}</td><td><button class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></td></tr>`).join('')+'</tbody></table></div>':shown.map(s=>{const v=seat(s),d=change(s),r=rec(s);return `<article class="school-card" tabindex="0" role="button" data-open="${esc(s.id)}" aria-label="${esc(s.name)} 상세"><div class="card-top"><span class="tag">${esc(s.region)} · ${s.type==='전문대학'?'전문대':'대학'}</span><button aria-label="관심 대학" class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></div>${schedulePreview(s)}<div><div class="seat">${v===null?'—':fmt(v)} <small>${v===null?'미확인':'명'}</small></div><span class="diff ${d>0?'up':d<0?'down':''}">${diff(d)}</span></div><div class="tags"><span class="tag ${r?.status==='공식 확인'?'confirmed':r?'ref':''}">${esc(admissionsStatus(s))}</span>${methods(s).slice(0,3).map(m=>`<span class="tag">${esc(m)}</span>`).join('')}</div><div class="school-mark">${logo(s)}<span class="school-name">${esc(s.name)}</span><span class="hospital-text">${esc(s.hospital||s.hospitalType)}</span></div></article>`}).join('');$('#more').hidden=selected.length<=visible;renderCampusMap();renderCompare()}
+const shown=selected.slice(0,visible);$('#schools').innerHTML=!shown.length?'<div class="empty">해당 조건에 맞는 대학이 없습니다. 미확인 정보가 제외되었을 수 있습니다.</div>':tableMode?'<div class="table-wrap"><table><thead><tr><th>대학</th><th>지역</th><th>병원</th><th>모집인원</th><th>전년</th><th>전형</th><th>전형일정</th><th>상태</th><th>관심</th></tr></thead><tbody>'+shown.map(s=>`<tr><td><button data-open="${esc(s.id)}">${esc(s.name)}</button></td><td>${esc(s.region)}</td><td>${esc(s.hospital||s.hospitalType)}</td><td>${fmt(seat(s))}</td><td>${fmt(seat(s,yr()-1))}</td><td>${esc(methods(s).join(' · ')||'미확인')}</td><td class="table-schedule">${renderSchedule(s)}</td><td>${esc(admissionsStatus(s))}</td><td><button class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></td></tr>`).join('')+'</tbody></table></div>':shown.map(s=>{const v=seat(s),d=change(s),r=rec(s);return `<article class="school-card" tabindex="0" role="button" data-open="${esc(s.id)}" aria-label="${esc(s.name)} 상세"><div class="card-top"><span class="tag">${esc(s.region)} · ${s.type==='전문대학'?'전문대':'대학'}</span><button aria-label="관심 대학" class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></div>${renderSchedule(s)}<div><div class="seat">${v===null?'—':fmt(v)} <small>${v===null?'미확인':'명'}</small></div><span class="diff ${d>0?'up':d<0?'down':''}">${diff(d)}</span></div><div class="tags"><span class="tag ${r?.status==='공식 확인'?'confirmed':r?'ref':''}">${esc(admissionsStatus(s))}</span>${methods(s).slice(0,3).map(m=>`<span class="tag">${esc(m)}</span>`).join('')}</div><div class="school-mark">${logo(s)}<span class="school-name">${esc(s.name)}</span><span class="hospital-text">${esc(s.hospital||s.hospitalType)}</span></div></article>`}).join('');$('#more').hidden=selected.length<=visible;renderCampusMap();renderCompare()}
 function renderSeatChart(container, list) {
   const year = yr();
   const missing = [
@@ -217,7 +254,7 @@ function renderCompare() {
   $('#comparePanel').hidden = tab !== 'saved' || !selected.length;
   if (tab === 'saved') renderSeatChart($('#comparison'), selected);
 }
-function detail(s){clearDetailCampusMap();detailSchool=s;const {schedule,source:scheduleSource,checked:scheduleChecked}=scheduleFor(s);const y=yr(),n=Number($('#period').value),years=Array.from({length:n},(_,i)=>y-n+1+i),max=Math.max(1,...years.map(v=>seat(s,v)||0));$('#detailContent').innerHTML=`<div class="detail-top">${logo(s)}<div><h2>${esc(s.name)}</h2><span class="muted">${esc(s.region)} · ${esc(s.type)} · ${esc(s.catalogStatus||'')}</span></div></div><div class="detail-block"><h3>${y}학년도 일반편입</h3><div class="seat">${fmt(seat(s))} <small>명</small></div><p>${esc(admissionsStatus(s))} · ${diff(change(s))}</p><p>${esc(rec(s)?.note||s.notes||'세부 지원자격과 일정은 모집요강 확인 필요')}</p>${a(rec(s)?.source,'모집인원 출처')} ${rec(s)?.checked?'<small>확인 '+esc(rec(s).checked)+'</small>':''} ${a(s.guideUrl,'공식 모집요강')} ${a(s.admissionUrl,'입학처')} ${a(s.noticeUrl,'입학처 공지')} ${a(searchLink(s,y),'공식 자료 검색')}</div><div class="detail-block"><h3>간호학과 주소</h3>${nursingAddress(s)}</div><div class="detail-block"><h3>병원 및 전형</h3><p>병원: ${esc(s.hospitalType)} ${esc(s.hospital||'')} ${a(s.hospitalSource,'병원 관계 출처')}</p><p>${esc(s.rosterNote||'')} ${a(s.rosterNoteSource,'학교·캠퍼스 출처')}</p><p>전형: ${esc(methods(s).join(' · ')||'해당 학년도 미확인')}<br>지원 자격: ${esc(rec(s)?.eligibility||'미확인')}<br>${esc(rec(s)?.eligibilityNote||'')}</p></div><div class="detail-block"><h3>전형일정</h3>${Object.entries(schedule||{}).map(([label,date])=>`<p>${esc(label)} · ${esc(date)} (한국시간)</p>`).join('')||'<p>미확인</p>'}${schedule?a(scheduleSource,'전형일정 출처'):''}${scheduleChecked?'<p class="muted">자동 확인 '+esc(scheduleChecked.replace('T',' ').replace('+09:00',' KST'))+'</p>':''}${data.scheduleMonitor?.[y]?.[s.id]&&data.scheduleMonitor[y][s.id]!=='공식 일정 확인'?'<p class="muted">'+esc(data.scheduleMonitor[y][s.id])+'</p>':''}</div><div class="detail-block"><h3>최근 ${n}년 모집인원</h3><div class="trend">${years.map(v=>`<div class="trend-col"><b>${fmt(seat(s,v))}</b><div class="bar ${seat(s,v)===null?'unknown':''}" style="height:${seat(s,v)===null?4:Math.max(3,90*seat(s,v)/max)}px"></div><span>${v}</span></div>`).join('')}</div><div class="table-wrap"><table><thead><tr><th>학년도</th><th>TO</th><th>지원자</th><th>경쟁률</th><th>출처</th></tr></thead><tbody>${years.reverse().map(v=>{let r=rec(s,v);return `<tr><td>${v}</td><td>${fmt(r?.seats)}</td><td>${fmt(r?.applicants)}</td><td>${r?.competition??'—'}</td><td>${a(r?.source,r?.status||'자료')||esc(admissionsStatus(s,v))}</td></tr>`}).join('')}</tbody></table></div></div><div class="detail-block"><h3>공개 합격성적 · 충원</h3><p class="muted">평균은 최저 합격점이 아닙니다. 원문 지표, 단위, 대상 집단을 따로 표시합니다.</p><div class="table-wrap"><table><thead><tr><th>학년도</th><th>지표</th><th>통계</th><th>성적</th><th>대상</th><th>출처</th></tr></thead><tbody>${years.map(v=>(s.results?.[v]||[]).map(r=>`<tr><td>${v}</td><td>${esc(r.metric)}</td><td>${esc(r.statistic)}</td><td>${fmt(r.value)} ${esc(r.unit)}</td><td>${esc(r.population)}</td><td>${a(r.source,r.status)}<br><small>${esc(r.evidence)} · 확인 ${esc(r.checked||'미확인')}</small></td></tr>`).join('')).join('')||'<tr><td colspan="6">공개 성적 미확인 (미공개와 구분)</td></tr>'}</tbody></table></div>${(s.resultUrls||[]).map(u=>a(u,'공식 입시결과')).join(' ')} ${a(searchLink(s,y)+'%20입시결과','입시결과 검색')}</div><div class="detail-block"><h3>수집된 관련 공지</h3>${(data.candidates||[]).filter(c=>c.school===s.id).slice(0,10).map(c=>`<p>${a(c.url,c.title)} <small>검토 대기</small></p>`).join('')||'<p>수집된 공지 없음</p>'}</div>`;if (!$('#detail').open) $('#detail').showModal();renderDetailCampusMap(s)}
+function detail(s){clearDetailCampusMap();detailSchool=s;const y=yr(),n=Number($('#period').value),years=Array.from({length:n},(_,i)=>y-n+1+i),max=Math.max(1,...years.map(v=>seat(s,v)||0));$('#detailContent').innerHTML=`<div class="detail-top">${logo(s)}<div><h2>${esc(s.name)}</h2><span class="muted">${esc(s.region)} · ${esc(s.type)} · ${esc(s.catalogStatus||'')}</span></div></div><div class="detail-block"><h3>${y}학년도 일반편입</h3><div class="seat">${fmt(seat(s))} <small>명</small></div><p>${esc(admissionsStatus(s))} · ${diff(change(s))}</p><p>${esc(rec(s)?.note||s.notes||'세부 지원자격과 일정은 모집요강 확인 필요')}</p>${a(rec(s)?.source,'모집인원 출처')} ${rec(s)?.checked?'<small>확인 '+esc(rec(s).checked)+'</small>':''} ${a(s.guideUrl,'공식 모집요강')} ${a(s.admissionUrl,'입학처')} ${a(s.noticeUrl,'입학처 공지')} ${a(searchLink(s,y),'공식 자료 검색')}</div><div class="detail-block"><h3>간호학과 주소</h3>${nursingAddress(s)}</div><div class="detail-block"><h3>병원 및 전형</h3><p>병원: ${esc(s.hospitalType)} ${esc(s.hospital||'')} ${a(s.hospitalSource,'병원 관계 출처')}</p><p>${esc(s.rosterNote||'')} ${a(s.rosterNoteSource,'학교·캠퍼스 출처')}</p><p>전형: ${esc(methods(s).join(' · ')||'해당 학년도 미확인')}<br>지원 자격: ${esc(rec(s)?.eligibility||'미확인')}<br>${esc(rec(s)?.eligibilityNote||'')}</p></div><div class="detail-block"><h3>전형일정</h3>${renderSchedule(s,true)}${data.scheduleMonitor?.[y]?.[s.id]&&data.scheduleMonitor[y][s.id]!=='공식 일정 확인'?'<p class="muted">'+esc(data.scheduleMonitor[y][s.id])+'</p>':''}</div><div class="detail-block"><h3>최근 ${n}년 모집인원</h3><div class="trend">${years.map(v=>`<div class="trend-col"><b>${fmt(seat(s,v))}</b><div class="bar ${seat(s,v)===null?'unknown':''}" style="height:${seat(s,v)===null?4:Math.max(3,90*seat(s,v)/max)}px"></div><span>${v}</span></div>`).join('')}</div><div class="table-wrap"><table><thead><tr><th>학년도</th><th>TO</th><th>지원자</th><th>경쟁률</th><th>출처</th></tr></thead><tbody>${years.reverse().map(v=>{let r=rec(s,v);return `<tr><td>${v}</td><td>${fmt(r?.seats)}</td><td>${fmt(r?.applicants)}</td><td>${r?.competition??'—'}</td><td>${a(r?.source,r?.status||'자료')||esc(admissionsStatus(s,v))}</td></tr>`}).join('')}</tbody></table></div></div><div class="detail-block"><h3>공개 합격성적 · 충원</h3><p class="muted">평균은 최저 합격점이 아닙니다. 원문 지표, 단위, 대상 집단을 따로 표시합니다.</p><div class="table-wrap"><table><thead><tr><th>학년도</th><th>지표</th><th>통계</th><th>성적</th><th>대상</th><th>출처</th></tr></thead><tbody>${years.map(v=>(s.results?.[v]||[]).map(r=>`<tr><td>${v}</td><td>${esc(r.metric)}</td><td>${esc(r.statistic)}</td><td>${fmt(r.value)} ${esc(r.unit)}</td><td>${esc(r.population)}</td><td>${a(r.source,r.status)}<br><small>${esc(r.evidence)} · 확인 ${esc(r.checked||'미확인')}</small></td></tr>`).join('')).join('')||'<tr><td colspan="6">공개 성적 미확인 (미공개와 구분)</td></tr>'}</tbody></table></div>${(s.resultUrls||[]).map(u=>a(u,'공식 입시결과')).join(' ')} ${a(searchLink(s,y)+'%20입시결과','입시결과 검색')}</div><div class="detail-block"><h3>수집된 관련 공지</h3>${(data.candidates||[]).filter(c=>c.school===s.id).slice(0,10).map(c=>`<p>${a(c.url,c.title)} <small>검토 대기</small></p>`).join('')||'<p>수집된 공지 없음</p>'}</div>`;if (!$('#detail').open) $('#detail').showModal();renderDetailCampusMap(s)}
 function renderNews(){const items=data.news||[],c=data.candidates||[];$('#news').innerHTML=items.length?items.map(n=>`<article class="news-item">${a(n.url,n.title)}<small>${esc(n.date||'날짜 미확인')} · ${esc(n.source||'기사')} · 자동 수집</small></article>`).join(''):'<div class="empty">아직 자동 수집 결과가 없습니다. 배포 후 업데이트됩니다.</div>';$('#candidates').innerHTML=c.length?c.slice(0,150).map(n=>`<article class="news-item">${a(n.url,n.title)}<small>${esc(n.school)} · ${esc(n.year||'학년도 미확인')} · ${esc(n.checked)} · 검토 대기</small>${n.snippet?`<p class="muted">${esc(n.snippet)}</p>`:''}</article>`).join(''):'<div class="empty">검토 대기 자료 없음</div>'}
 function save(id){saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('nursing-saved',JSON.stringify([...saved]))}catch{}render()}
 function reset(){picked.clear();persistPicked();for(const id of fields){if(['year','period','sort'].includes(id))continue;const x=$('#'+id);if(x.type==='checkbox')x.checked=false;else x.value=''}visible=48;render()}

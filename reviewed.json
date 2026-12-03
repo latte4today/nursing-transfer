@@ -91,7 +91,12 @@
     "schedule": {
       "원서접수": "2026-12-02 09:00 ~ 2026-12-04 18:00",
       "필기고사": "2026-12-28",
-      "합격자 발표": "2027-02-06"
+      "합격자 발표": "2027-02-06",
+      "서류 제출": "2026-12-02 ~ 2027-01-22 13:00",
+      "고사장 안내": "2026-12-18",
+      "등록금 납부": "2027-02-09 ~ 2027-02-11 16:00",
+      "충원합격 발표·등록": "2027-02-11 ~ 2027-02-19",
+      "최종 원본 서류": "2027-02-22 도착 마감"
     },
     "schoolName": "가천대학교",
     "campus": "메디컬캠퍼스",
@@ -99,7 +104,15 @@
     "sourceType": "대학 공식 모집요강 PDF",
     "sourcePage": 10,
     "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
-    "scheduleSource": "https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=5"
+    "scheduleSource": "https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=5",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "서류 제출": "원서접수 사이트에서 온라인 제출",
+      "최종 원본 서류": "수료·졸업예정 증빙을 제출한 최종 등록자"
+    },
+    "scheduleSources": {
+      "최종 원본 서류": "https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=26"
+    }
   },
   {
     "school": "가톨릭관동대",
@@ -191,9 +204,23 @@
     "schedule": {
       "원서접수": "2026-12-24 ~ 2026-12-30 17:00",
       "면접": "2027-01-11",
-      "합격자 발표": "2027-01-18 14:00 이후"
+      "합격자 발표": "2027-01-18 14:00 이후",
+      "서류 제출": "2026-12-24 ~ 2027-01-05 17:00",
+      "등록금 납부": "2027-01-19 ~ 2027-01-21 16:00",
+      "충원합격 발표": "2027-02-18 18:00 마감",
+      "충원합격 등록": "2027-02-19 22:00 마감"
     },
-    "scheduleSource": "https://entrance.gangseo.ac.kr/template/2027pyeonip.pdf#page=5"
+    "scheduleSource": "https://entrance.gangseo.ac.kr/template/2027pyeonip.pdf#page=5",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "서류 제출": "우편 또는 방문 도착 기준"
+    },
+    "scheduleSources": {
+      "서류 제출": "https://entrance.gangseo.ac.kr/kcui/boardView?boardNum=1562&menuCode=MC0800",
+      "등록금 납부": "https://entrance.gangseo.ac.kr/kcui/boardView?boardNum=1562&menuCode=MC0800",
+      "충원합격 발표": "https://entrance.gangseo.ac.kr/kcui/boardView?boardNum=1562&menuCode=MC0800",
+      "충원합격 등록": "https://entrance.gangseo.ac.kr/kcui/boardView?boardNum=1562&menuCode=MC0800"
+    }
   },
   {
     "school": "강원대(춘천)",
@@ -453,9 +480,20 @@
     "schedule": {
       "원서접수": "2026-12-08 10:00 ~ 2026-12-10 17:00",
       "면접": "2027-01-21",
-      "합격자 발표": "2027-02-05 16:00 예정"
+      "합격자 발표": "2027-02-05 16:00 예정",
+      "서류 제출": "2026-12-09 09:00 ~ 2026-12-14 18:00",
+      "면접 대상·고사장 안내": "2027-01-19 16:00 예정",
+      "등록금 고지서": "2027-02-10 10:00 시작",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12 16:00",
+      "충원합격 발표": "2027-02-16 17:00 마감",
+      "충원합격 등록": "2027-02-19 16:00 마감"
     },
-    "scheduleSource": "https://go.pusan.ac.kr/down/mojib/RF%280%29_261130162045.pdf#page=4"
+    "scheduleSource": "https://go.pusan.ac.kr/down/mojib/RF%280%29_261130162045.pdf#page=4",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "서류 제출": "등기우편 제출. 12/14 소인까지 유효",
+      "충원합격 발표": "개별 통보"
+    }
   },
   {
     "school": "아주대",
@@ -559,7 +597,18 @@
     "schedule": {
       "원서접수": "2026-12-01 10:00 ~ 2026-12-03 17:00",
       "필기고사": "2026-12-19 10:00 시작",
-      "합격자 발표": "2027-02-05 17:00"
+      "합격자 발표": "2027-02-05 17:00",
+      "고사장 안내": "2026-12-16 17:00 이후",
+      "1단계 합격 발표": "2027-01-06 17:00",
+      "서류 제출": "2027-01-06 ~ 2027-01-08 17:00",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12 16:00",
+      "최종 원본 서류": "2027-02-12 마감",
+      "1차 충원 발표": "2027-02-15 09:30",
+      "1차 충원 등록": "2027-02-15 12:00 ~ 16:00",
+      "2차 충원 발표": "2027-02-16 09:30",
+      "2차 충원 등록": "2027-02-16 12:00 ~ 16:00",
+      "3차 이후 충원 발표": "2027-02-18 09:00 ~ 14:30",
+      "3차 이후 충원 등록": "2027-02-18 11:00 ~ 17:00"
     },
     "logo": "https://www.yonsei.ac.kr/sites/sc/images/sub/img-cha7.png",
     "logoSource": "https://www.yonsei.ac.kr/sc/339/subview.do",
@@ -570,7 +619,15 @@
     "sourcePage": null,
     "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
     "sourcePrintedPage": 5,
-    "scheduleSource": "https://admission.yonsei.ac.kr/seoul/upload/guide/20261127110713ZQ7EE9.PDF#page=7"
+    "scheduleSource": "https://admission.yonsei.ac.kr/seoul/upload/guide/20261127110713ZQ7EE9.PDF#page=7",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "필기고사": "09:00까지 입실. 종료 시각은 모집단위별 공지 확인",
+      "서류 제출": "1단계 필기시험 합격자만 온라인 제출",
+      "최종 원본 서류": "합격자 발표일부터 제출",
+      "3차 이후 충원 발표": "전화 통보",
+      "3차 이후 충원 등록": "차수별 마감 시각은 개별 안내"
+    }
   },
   {
     "school": "연세대(미래)",
@@ -602,9 +659,17 @@
     "schedule": {
       "원서접수": "2026-12-08 10:00 ~ 2026-12-13 23:00",
       "면접": "2027-01-22 13:00",
-      "합격자 발표": "2027-01-29 17:00"
+      "합격자 발표": "2027-01-29 17:00",
+      "서류 제출": "2026-12-08 10:00 ~ 2026-12-13 23:00"
     },
-    "scheduleSource": "https://admission.yonsei.ac.kr/mirae/upload/guide/20261130094551W9LYAY.PDF#page=4"
+    "scheduleSource": "https://admission.yonsei.ac.kr/mirae/upload/guide/20261130094551W9LYAY.PDF#page=4",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "서류 제출": "원서접수 기간에 지원자격 서류와 기타 서류를 온라인 업로드"
+    },
+    "scheduleSources": {
+      "서류 제출": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3208&s_code=BBS_SUBJECT&s_data=&s_page=1"
+    }
   },
   {
     "school": "울산대",
@@ -705,10 +770,30 @@
     "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
     "schedule": {
       "원서접수": "2026-12-01 13:00 ~ 2026-12-03 17:00",
-      "필기고사": "2026-12-13",
-      "합격자 발표": "2027-02-04 17:00 예정"
+      "필기고사": "2026-12-13 08:30 ~ 12:30",
+      "합격자 발표": "2027-02-04 17:00 예정",
+      "고사장 안내": "2026-12-11 17:00 예정",
+      "1단계 합격 발표": "2026-12-18 17:00 예정",
+      "서류 제출": "2026-12-21 13:00 ~ 2026-12-23 13:00",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12",
+      "충원합격 발표": "2027-02-18 18:00 마감",
+      "최종 원본 서류 (국내)": "2027-02-19 소인 기준",
+      "최종 원본 서류 (해외)": "2027-02-22 도착 마감"
     },
-    "scheduleSource": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=5"
+    "scheduleSource": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=5",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "필기고사": "간호대학 고사 일정",
+      "서류 제출": "1단계 필답고사 합격자만 온라인 제출",
+      "등록금 납부": "납부 시간 09:00–16:00",
+      "최종 원본 서류 (국내)": "최종 등록자",
+      "최종 원본 서류 (해외)": "최종 등록자"
+    },
+    "scheduleSources": {
+      "필기고사": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=7",
+      "최종 원본 서류 (국내)": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=10",
+      "최종 원본 서류 (해외)": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=10"
+    }
   },
   {
     "school": "전남대",
@@ -783,14 +868,24 @@
     "schedule": {
       "원서접수": "2026-12-28 09:00 ~ 2026-12-31 18:00",
       "면접": "2027-01-23 10:00 ~ 18:00 예정",
-      "합격자 발표": "2027-02-05 11:00 예정"
+      "합격자 발표": "2027-02-05 11:00 예정",
+      "서류 제출": "2026-12-28 ~ 2027-01-07 18:00",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12"
     },
     "schoolName": "전주대학교",
     "campus": "전주",
     "track": "정원 내 일반편입",
     "sourceType": "대학 공식 모집요강 PDF",
     "sourcePage": 16,
-    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+    "scheduleSource": "https://free.jj.ac.kr/iphak/transfer/notice.do?article.offset=40&articleLimit=10&articleNo=536246&mode=view",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "면접": "경쟁률 1:1 초과 시 시행"
+    },
+    "scheduleSources": {
+      "등록금 납부": "https://football.jj.ac.kr/iphak/index.do"
+    }
   },
   {
     "school": "차의과학대",
@@ -917,13 +1012,25 @@
     "schedule": {
       "원서접수": "2026-12-24 ~ 2027-01-04 18:00",
       "면접": "2027-01-13 14:00 ~ 20:00",
-      "합격자 발표": "2027-01-20 17:00"
+      "합격자 발표": "2027-01-20 17:00",
+      "서류 제출": "2027-01-07 18:00 도착 마감",
+      "등록금 납부": "2027-01-21 ~ 2027-01-26 16:00",
+      "추가모집 안내": "2027-02-10 이후",
+      "추가모집 합격 통보": "2027-02-18 18:00 마감",
+      "추가모집 합격 등록": "2027-02-19 16:00 마감"
     },
     "schoolName": "호남대학교",
     "campus": "광주",
     "track": "정원 내 일반편입",
     "sourceType": "대학 공식 모집요강 PDF",
     "sourcePage": 2,
-    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+    "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입",
+    "scheduleSource": "https://enter.honam.ac.kr/transSchedule",
+    "scheduleChecked": "2026-12-03",
+    "scheduleNotes": {
+      "추가모집 안내": "미충원 발생 시",
+      "추가모집 합격 통보": "미충원 발생 시",
+      "추가모집 합격 등록": "미충원 발생 시"
+    }
   }
 ]
