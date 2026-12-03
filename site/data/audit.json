@@ -4,7 +4,7 @@
   "officialRosterReference": "2026-11-23 기준 공식 화면 225개 프로그램. 인증·운영·일반편입 모집 여부는 각각 별도 확인.",
   "candidateCount": 206,
   "officialCurrentSeatCount": 13,
-  "verifiedSeatRecords": 62,
+  "verifiedSeatRecords": 63,
   "officialNoticeConfigured": 16,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
@@ -151,6 +151,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": true,
       "verifiedSeatYears": [
+        2026,
         2027
       ],
       "referenceYears": [],
@@ -2574,9 +2575,9 @@
   ],
   "productionReady": false,
   "reviewCoverage": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "activeCandidates": 205,
-    "verifiedSeatRecords": 62,
+    "verifiedSeatRecords": 63,
     "verifiedSeatsByYear": {
       "2018": 0,
       "2019": 0,
@@ -2586,16 +2587,17 @@
       "2023": 5,
       "2024": 7,
       "2025": 8,
-      "2026": 26,
+      "2026": 27,
       "2027": 13
     },
-    "comparisonSchools": 12,
+    "comparisonSchools": 13,
     "comparisonSchoolIds": [
       "강서대",
       "경희대",
       "고려대",
       "연세대",
       "이화여대",
+      "중앙대",
       "가천대",
       "호남대",
       "연세대(미래)",
