@@ -8388,5 +8388,35 @@
       "coverageUrl": "/data/coverage-2026-2027.csv",
       "historicalCoverageUrl": "/data/coverage-2018-2025.csv"
     }
+  },
+  "automaticSchedules": {
+    "2027": {
+      "아주대": {
+        "schedule": {
+          "원서접수": "2026-12-09 09:00 ~ 2026-12-12 18:00",
+          "필기고사": "2027-01-11",
+          "면접": "2027-01-30",
+          "합격자 발표": "2027-02-05"
+        },
+        "source": "https://www.iajou.ac.kr/notice/view.php?bn=79047",
+        "checked": "2026-12-03T19:55+09:00"
+      },
+      "전주대": {
+        "schedule": {
+          "원서접수": "2026-12-28 09:00 ~ 2026-12-31 18:00",
+          "면접": "2027-01-23 10:00 ~ 18:00 예정",
+          "합격자 발표": "2027-02-05 11:00 예정"
+        },
+        "source": "https://free.jj.ac.kr/iphak/transfer/notice.do?article.offset=40&articleLimit=10&articleNo=536246&mode=view",
+        "checked": "2026-12-03T19:55+09:00"
+      }
+    }
+  },
+  "scheduleMonitor": {
+    "2027": {
+      "호남대": "공식 페이지 대조 실패",
+      "아주대": "공식 일정 확인",
+      "전주대": "공식 일정 확인"
+    }
   }
 }
