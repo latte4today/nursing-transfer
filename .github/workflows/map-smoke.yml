@@ -22,6 +22,30 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm install --no-save playwright@1.51.1
       - run: npx playwright install chromium
+      - name: Check whether production signup is configured
+        run: |
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          const origin = 'https://nursing-transfer.pages.dev';
+          (async () => {
+            for (let attempt = 0; attempt < 8; attempt++) {
+              const response = await fetch(origin + '/api/subscribe', {
+                method:'POST',
+                headers:{Origin:origin,'Content-Type':'application/json'},
+                body:'null',
+                signal:AbortSignal.timeout(10000)
+              });
+              const result = await response.json();
+              if (response.status === 400 && result.error === '잘못된 요청 형식') {
+                console.log('Production email signup configuration is active. No email was sent.');
+                return;
+              }
+              assert.equal(response.status,503);
+              if (attempt < 7) await new Promise(resolve => setTimeout(resolve,6000));
+              else console.log('Production email signup is unavailable: ' + result.error);
+            }
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          JS
       - name: Check desktop and mobile maps on Cloudflare Pages
         run: |
           node <<'JS'
