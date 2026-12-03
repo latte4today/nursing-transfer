@@ -112,3 +112,34 @@ jobs:
       - name: Surface issue if all official sources fail
         if: steps.schedule_refresh.outcome == 'failure'
         run: exit 1
+      - name: Verify public schedule and map release
+        if: github.event_name == 'push'
+        run: |
+          python - <<'PY'
+          import json, time
+          import requests
+          from pathlib import Path
+          expected = json.loads(Path('site/data/catalog.json').read_text(encoding='utf-8'))
+          year = str(expected['year'])
+          expected_schedules = expected.get('automaticSchedules', {}).get(year, {})
+          base = 'https://nursing-transfer.pages.dev'
+          for attempt in range(12):
+              try:
+                  params = {'verify': f'{time.time_ns()}'}
+                  page = requests.get(base+'/', params=params, timeout=10)
+                  page.raise_for_status()
+                  data = requests.get(base+'/data/catalog.json', params=params, timeout=10)
+                  data.raise_for_status()
+                  public = data.json()
+                  schedules = public.get('automaticSchedules', {}).get(year, {})
+                  location_count = sum(bool(s.get('nursingLocation')) for s in public['schools'])
+                  if ('id="campusMapPanel"' in page.text and location_count == sum(bool(s.get('nursingLocation')) for s in expected['schools'])
+                      and all(schedules.get(school, {}).get('schedule') == record['schedule'] for school, record in expected_schedules.items())):
+                      print('Public site verified:', location_count, 'campus locations and sources for', ', '.join(schedules))
+                      break
+              except (requests.RequestException, ValueError):
+                  pass
+              time.sleep(6)
+          else:
+              raise SystemExit('The expected catalog and map did not appear on the public URL within the verification window')
+          PY

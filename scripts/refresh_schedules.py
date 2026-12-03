@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from update import DATA, NOW, get, official, write
 
+HONAM_NOTICE = 'https://nursing.honam.ac.kr/AdmissionNotice/1/read/328'
 SOURCES = {
     '호남대': ('honam.ac.kr', 'https://enter.honam.ac.kr/transSchedule'),
     '아주대': ('iajou.ac.kr', 'https://www.iajou.ac.kr/notice/view.php?bn=79047'),
@@ -110,7 +111,14 @@ def document(school, html, year):
                 ('원서접수','원서접수',True), ('면접','면접전형',True), ('합격자 발표','합격자발표',False))}
             if all(result.values()) and ' ~ ' in result['원서접수']:
                 return result
-        return None
+        body = re.search(r'편입\s*전형일정(.{0,1100}?)(?=등록기간|$)', text)
+        if not body or not re.search(r'면\s*접\s*:.{0,220}?' + NURSING, body[1]):
+            return None
+        return fields(body[1], [
+            ('원서접수', r'원서접수\s*:\s*(.{1,100}?)(?=\s*서류제출|\s*-)', True),
+            ('면접', r'면\s*접\s*:\s*([^()]{1,80}?(?:\([월화수목금토일]\)[^(]{1,80})?)(?=\(대면)', True),
+            ('합격자 발표', r'합격자\s*발표\s*:\s*(.{1,60})', False),
+        ], year)
     if school == '아주대':
         body = re.search(r'주요\s*일정(.{0,1600}?)(?=※\s*점심시간|$)', text)
         if not body or not re.search(r'면접전형\s*:.{0,160}?' + NURSING, body[1]):
@@ -146,18 +154,23 @@ def scan(school, year, candidates):
         recent.append(url)
     latest = list(dict.fromkeys(recent))[:3]
     found = []
-    for url in latest or [seed]:
+    seeds = [seed, HONAM_NOTICE] if school == '호남대' else [seed]
+    for url in latest or seeds:
         try:
             html, final, content_type = get(url, 2 * 1024 * 1024)
             schedule = document(school, html, year) if official(final, domain) and 'html' in content_type.lower() else None
         except (ValueError, OSError):
             schedule = None
-        except Exception as exc:
-            return school, None, type(exc).__name__
+        except Exception:
+            schedule = None
         if schedule and ' ~ ' in schedule['원서접수']:
             found.append((schedule, final))
-        else:
-            return school, None, '정정 공지 확인 필요' if latest else '공식 페이지 대조 실패'
+            if not latest:
+                break
+        elif latest:
+            return school, None, '정정 공지 확인 필요'
+    if not found:
+        return school, None, '공식 페이지 대조 실패'
     if any(sch != found[0][0] for sch, _ in found[1:]):
         return school, None, '공식 일정 충돌'
     schedule, final = found[0]
