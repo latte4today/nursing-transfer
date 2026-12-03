@@ -9,6 +9,7 @@ from update import DATA, NOW, get, official, write
 HONAM_NOTICES = (
     'https://nursing.honam.ac.kr/AdmissionNotice/1/read/328',
     'https://enter.honam.ac.kr/notice/category28/1/read/328',
+    'https://com.honam.ac.kr/AdmissionNotice/category0/1/read/328',
 )
 SOURCES = {
     '호남대': ('honam.ac.kr', 'https://enter.honam.ac.kr/transSchedule'),

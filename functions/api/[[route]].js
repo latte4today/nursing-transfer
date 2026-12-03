@@ -1,5 +1,5 @@
 // Cloudflare Pages Function. No email addresses are committed to GitHub.
-const json=(o,status=200)=>new Response(JSON.stringify(o),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','Referrer-Policy':'no-referrer'}});
+const json=(o,status=200,headers={})=>new Response(JSON.stringify(o),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff',...headers}});
 const now=()=>Math.floor(Date.now()/1000);
 const token=()=>crypto.randomUUID()+crypto.randomUUID();
 const hash=async s=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),x=>x.toString(16).padStart(2,'0')).join('');
@@ -14,23 +14,58 @@ async function mail(e,to,subject,body,key){
  const r=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:`Bearer ${e.RESEND_API_KEY}`,'Content-Type':'application/json','Idempotency-Key':key},body:JSON.stringify({from:e.MAIL_FROM,to:[to],subject,text:body})});
  if(!r.ok)throw Error('mail provider '+r.status);
 }
-export async function onRequest({request,env:e}){
+function allowedBrowserOrigin(request,e){
+ const caller=request.headers.get('Origin');
+ const permitted=[origin(e),...String(e.ALLOWED_ORIGINS||'').split(',').map(value=>value.trim())];
+ return caller===new URL(request.url).origin&&permitted.some(value=>validURL(value)&&new URL(value).origin===caller);
+}
+const subscribeWindow=300;
+const subscribeAttempts=8;
+async function allowSubscribe(request,e,t){
+ const client=request.headers.get('CF-Connecting-IP')||'unknown';
+ const period=Math.floor(t/subscribeWindow);
+ const key=await hash(e.INGEST_SECRET+':subscribe:'+period+':'+client);
+ // Existing Pages deployments provision this table on the first subscription request.
+ await run(e,'CREATE TABLE IF NOT EXISTS subscribe_limits (id TEXT PRIMARY KEY, period INTEGER NOT NULL, hits INTEGER NOT NULL)');
+ await run(e,'DELETE FROM subscribe_limits WHERE period < ?',period);
+ const row=await first(e,`INSERT INTO subscribe_limits(id,period,hits) VALUES(?,?,1)
+   ON CONFLICT(id) DO UPDATE SET hits=subscribe_limits.hits+1 WHERE subscribe_limits.hits<?
+   RETURNING hits`,key,period,subscribeAttempts);
+ return Boolean(row);
+}
+async function noticeFeed(request,e,context){
+ const cache=globalThis.caches?.default;
+ const key=new URL('/api/notices',request.url).href;
+ if(cache){
+  const hit=await cache.match(key);
+  if(hit)return hit;
+ }
+ const result=json({notices:await all(e,'SELECT school,title,url,seen FROM notices WHERE notify=1 ORDER BY seen DESC LIMIT 100'),coverage:await all(e,'SELECT school,checked FROM baselines ORDER BY school')},200,{'Cache-Control':'public, max-age=60'});
+ if(cache&&context?.waitUntil)context.waitUntil(cache.put(key,result.clone()).catch(error=>console.warn('Notice cache:',error.message)));
+ return result;
+}
+export async function onRequest(context){
+ const {request,env:e}=context;
  const path=new URL(request.url).pathname.replace(/\/$/,'');
  if(!e.DB)return json({error:'공지 데이터베이스 미설정'},503);
  const mailReady=Boolean(e.RESEND_API_KEY&&e.MAIL_FROM&&validURL(origin(e))&&e.INGEST_SECRET&&e.INVITE_CODE);
  try{
  if(request.method==='GET'&&path==='/api/notices'){
-  return json({notices:await all(e,'SELECT school,title,url,seen FROM notices WHERE notify=1 ORDER BY seen DESC LIMIT 100'),coverage:await all(e,'SELECT school,checked FROM baselines ORDER BY school')});
+  return await noticeFeed(request,e,context);
  }
  if(request.method!=='POST')return json({error:'허용되지 않는 요청'},405);
  if(path!=='/api/ingest'&&!mailReady)return json({error:'메일 서비스 미설정'},503);
  // Server-to-server ingestion is authenticated; browser writes are same-origin only.
- if(path!=='/api/ingest'&&request.headers.get('Origin')!==new URL(origin(e)).origin)return json({error:'잘못된 요청 출처'},403);
+ if(path!=='/api/ingest'&&!allowedBrowserOrigin(request,e))return json({error:'잘못된 요청 출처'},403);
  if(Number(request.headers.get('Content-Length')||0)>500000)return json({error:'요청 크기 초과'},413);
  const raw=await request.text();if(raw.length>500000)return json({error:'요청 크기 초과'},413);
- const b=JSON.parse(raw),t=now();
+ let b;
+ try{b=JSON.parse(raw)}catch{return json({error:'잘못된 요청 형식'},400)}
+ if(!b||typeof b!=='object'||Array.isArray(b))return json({error:'잘못된 요청 형식'},400);
+ const t=now();
  if(path==='/api/subscribe'){
-  if(!await eq(b.invite,e.INVITE_CODE))return json({error:'초대 코드가 올바르지 않습니다.'},403);
+  if(!await allowSubscribe(request,e,t))return json({error:'요청이 너무 많습니다. 잠시 뒤 다시 시도하세요.'},429,{'Retry-After':String(subscribeWindow-t%subscribeWindow)});
+  if(typeof b.invite!=='string'||!await eq(b.invite,e.INVITE_CODE))return json({error:'초대 코드가 올바르지 않습니다.'},403);
   const email=String(b.email||'').trim().toLowerCase(),scope=Array.isArray(b.schools)?[...new Set(b.schools.filter(x=>typeof x==='string'&&x.length<100))].slice(0,250):[];
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254||b.consent!==true||(!scope.length&&b.all!==true))return json({error:'이메일, 범위 및 동의를 확인하세요.'},400);
   const old=await first(e,'SELECT * FROM subscriptions WHERE email=?',email);
@@ -54,8 +89,8 @@ export async function onRequest({request,env:e}){
   return json({message:'구독이 활성화되었습니다.',unsubscribe:`${origin(e)}/subscription.html#unsubscribe=${await hash(e.INGEST_SECRET+':unsub:'+s.id)}`});
  }
  if(path==='/api/unsubscribe'){
-  const subs=await all(e,'SELECT id FROM subscriptions WHERE state=?','active');let id=null;
-  for(const s of subs)if(await eq(String(b.token||''),await hash(e.INGEST_SECRET+':unsub:'+s.id))){id=s.id;break}
+  const active=await first(e,'SELECT id FROM subscriptions WHERE state=? AND unsub_hash=?','active',String(b.token||''));
+  const id=active?.id;
   if(!id)return json({message:'이미 해지되었거나 유효하지 않은 링크입니다.'});
   await e.DB.batch([q(e,'DELETE FROM deliveries WHERE subscription=?',id),q(e,'DELETE FROM subscriptions WHERE id=?',id)]);return json({message:'구독 해지 및 이메일 삭제가 완료되었습니다.'});
  }
@@ -64,10 +99,10 @@ export async function onRequest({request,env:e}){
   if(!Array.isArray(b.checks)||b.checks.length>300)return json({error:'잘못된 수집 데이터'},400);
   let added=0,sent=0,failed=0;
   for(const c of b.checks){
-   if(typeof c.school!=='string'||c.school.length>100||!Array.isArray(c.items)||c.items.length>150)continue;
+   if(!c||typeof c.school!=='string'||c.school.length>100||!Array.isArray(c.items)||c.items.length>150)continue;
    const prior=await first(e,'SELECT school FROM baselines WHERE school=?',c.school);
    // First successful crawl is baseline, never send old announcements as new.
-   const rows=[];for(const x of c.items){if(typeof x.title!=='string'||x.title.length>350||typeof x.url!=='string'||x.url.length>2000||!validURL(x.url))continue;
+   const rows=[];for(const x of c.items){if(!x||typeof x.title!=='string'||x.title.length>350||typeof x.url!=='string'||x.url.length>2000||!validURL(x.url))continue;
     const id=await hash(c.school+'\n'+x.url+'\n'+x.title+'\n'+(x.revision||''));
     rows.push([id,c.school,x.title,x.url,t,prior?1:0]);
    }

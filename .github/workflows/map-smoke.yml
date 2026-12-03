@@ -6,6 +6,9 @@ on:
       - site/index.html
       - site/app.js
       - site/style.css
+      - site/_headers
+      - site/privacy.html
+      - functions/api/**
       - .github/workflows/map-smoke.yml
   workflow_dispatch:
 permissions:
@@ -15,12 +18,14 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
+      - uses: actions/checkout@v4
       - run: npm install --no-save playwright@1.51.1
       - run: npx playwright install chromium
       - name: Check desktop and mobile maps on Cloudflare Pages
         run: |
           node <<'JS'
           const assert = require('node:assert/strict');
+          const { readFileSync } = require('node:fs');
           const { chromium, devices } = require('playwright');
           const url = 'https://nursing-transfer.pages.dev/';
           const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -28,7 +33,30 @@ jobs:
             const context = await browser.newContext(options);
             try {
               const page = await context.newPage();
-              await page.goto(url + '?map-check=' + Date.now(), {waitUntil:'domcontentloaded'});
+              const response = await page.goto(url + '?map-check=' + Date.now(), {waitUntil:'domcontentloaded'});
+              assert.match(response.headers()['content-security-policy'], /frame-ancestors 'none'/);
+              assert.equal(response.headers()['x-content-type-options'], 'nosniff');
+              await page.waitForFunction(() => document.querySelector('#coverageSummary').textContent.includes('모집인원 공식 확인'));
+              const example = await page.evaluate(() => {
+                const {schools,year} = window.CATALOG;
+                return schools.find(s => {
+                  const schedule = s.history?.[year]?.schedule;
+                  return s.nursingLocation && schedule?.['서류 제출'] && schedule['원서접수'] &&
+                    schedule['등록금 납부'] && schedule['충원합격 발표'] &&
+                    schools.filter(other => other.name.toLowerCase().includes(s.name.toLowerCase())).length === 1;
+                });
+              });
+              assert.ok(example, 'No verified schedule example with campus data');
+              const verifiedSchedule = example.history[await page.locator('#year').inputValue()].schedule;
+              const icon = await page.request.get(new URL('/assets/favicon.svg',url).href);
+              assert.equal(icon.status(),200);
+              const share = await page.request.get(new URL('/assets/share-card.png',url).href);
+              assert.match(share.headers()['content-type'], /image\/png/);
+              const privacy = await page.request.get(new URL('/privacy.html',url).href);
+              assert.equal(privacy.status(),200);
+              const feed = await page.request.get(new URL('/api/notices',url).href);
+              assert.equal(feed.status(),200);
+              assert.equal(feed.headers()['cache-control'],'public, max-age=60');
               const home = page.locator('#campusMap');
               await home.locator('.campus-pin').first().waitFor();
               assert.ok(await home.isVisible());
@@ -44,7 +72,7 @@ jobs:
               await detail.locator('.campus-pin').waitFor();
               await detail.locator('.leaflet-tile-loaded').first().waitFor({timeout:25000});
               await page.locator('#closeDetail').click();
-              await page.locator('#search').fill('이화여대');
+              await page.locator('#search').fill(example.name);
               const filtered = await picker.locator('option').count();
               assert.equal(filtered, 2);
               assert.equal(await home.locator('.campus-pin').count(), 1);
@@ -54,12 +82,10 @@ jobs:
               const stage = (container, label) => container.locator('dl[aria-label="전형 일정"] > div').filter({
                 has:page.locator('dt').filter({hasText:new RegExp('^' + label + '$')})
               });
-              assert.match(await stage(schoolCard, '원서접수').locator('dd').getAttribute('title'), /2026-12-01/);
-              assert.match(await stage(schoolCard, '서류접수').locator('dd').getAttribute('title'), /2026-12-21/);
+              assert.equal(await stage(schoolCard, '원서접수').locator('dd').getAttribute('title'), verifiedSchedule['원서접수']);
+              assert.equal(await stage(schoolCard, '서류접수').locator('dd').getAttribute('title'), verifiedSchedule['서류 제출']);
               assert.equal(await stage(schoolCard, '등록금 납부').count(), 0);
               assert.equal(await stage(schoolCard, '고사장 안내').count(), 0);
-              assert.equal(await stage(schoolCard, '필기고사').count(), 1);
-              assert.equal(await stage(schoolCard, '1단계 합격 발표').count(), 1);
               assert.equal(await stage(schoolCard, '합격자 발표').count(), 1);
               for (const width of [options.viewport.width, 520, 390, 320]) {
                 await page.setViewportSize({width,height:options.viewport.height});
@@ -80,14 +106,13 @@ jobs:
                 assert.equal(layout.columns, width >= 520 ? (width === 520 ? 2 : 5) : 1);
               }
               await page.setViewportSize(options.viewport);
-              await schoolCard.click();
+              await schoolCard.getByRole('button', {name:example.name, exact:true}).press('Enter');
               await detail.locator('.campus-pin').waitFor();
-              assert.match(await stage(page.locator('#detail'), '서류접수').innerText(), /1단계 필답고사 합격자/);
               assert.equal(await stage(page.locator('#detail'), '서류접수').getByRole('link', {name:'공식 출처'}).count(), 1);
-              assert.match(await stage(page.locator('#detail'), '등록금 납부').locator('dd').getAttribute('title'), /2027-02-10/);
+              assert.equal(await stage(page.locator('#detail'), '등록금 납부').locator('dd').getAttribute('title'), verifiedSchedule['등록금 납부']);
               assert.equal(await stage(page.locator('#detail'), '충원합격 발표').count(), 1);
               await page.locator('#closeDetail').click();
-              const schoolPopup = popup.filter({hasText:'이화여대'});
+              const schoolPopup = popup.filter({hasText:example.name});
               await home.locator('.campus-pin').click();
               await schoolPopup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
               console.log(label + ': map tiles, ' + count + ' pins, campus detail, and compact schedules with full detail verified');
@@ -96,10 +121,17 @@ jobs:
             }
           }
           (async () => {
+            const expectedHtml = readFileSync('site/index.html','utf8');
+            const expectedApp = readFileSync('site/app.js','utf8');
+            const deployedApp = new URL(expectedHtml.match(/src="(app\.js[^"]*)"/)[1], url);
             for (let attempt = 0; attempt < 24; attempt++) {
               try {
                 const response = await fetch(url + '?map-check=' + Date.now(), {signal:AbortSignal.timeout(10000)});
-                if (response.ok && (await response.text()).includes('app.js?v=key-schedules-1')) break;
+                if (response.ok && (await response.text()).trim() === expectedHtml.trim()) {
+                  deployedApp.searchParams.set('verify', Date.now());
+                  const app = await fetch(deployedApp, {signal:AbortSignal.timeout(10000)});
+                  if (app.ok && (await app.text()).trim() === expectedApp.trim()) break;
+                }
               } catch (error) {
                 console.log(error.message);
               }

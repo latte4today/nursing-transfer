@@ -1,0 +1,16 @@
+name: Test nursing transfer
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm test
+      - run: python3 -m compileall -q scripts
+      - run: node --check site/app.js
+      - run: node --check site/alerts.js

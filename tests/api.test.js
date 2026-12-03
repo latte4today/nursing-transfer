@@ -43,3 +43,45 @@ test('public notice ingestion runs without a configured mail provider',async()=>
  });
  assert.equal(unauthenticated.status,401);
 });
+
+test('malformed JSON and non-object payloads return 400',async()=>{
+ for(const body of ['{','null','[]']){
+  const response=await onRequest({request:new Request(env.SITE_URL+'/api/subscribe',{
+   method:'POST',headers:{Origin:env.SITE_URL},body
+  }),env});
+  assert.equal(response.status,400);
+  assert.equal(response.headers.get('Cache-Control'),'no-store');
+ }
+});
+test('subscriptions are limited before invalid codes are checked',async()=>{
+ const headers={'CF-Connecting-IP':'192.0.2.20'};
+ for(let n=0;n<8;n++)assert.equal((await call('subscribe',{invite:'invalid'},headers)).status,403);
+ const rejected=await call('subscribe',{invite:'invalid'},headers);
+ assert.equal(rejected.status,429);
+ assert.equal((await call('subscribe',{invite:'invalid'},{'CF-Connecting-IP':'192.0.2.21'})).status,403);
+});
+test('additional configured origins must still be same-origin',async()=>{
+ const alternate='https://preview.example';
+ const config={...env,ALLOWED_ORIGINS:alternate};
+ const post=(target,origin)=>onRequest({request:new Request(target+'/api/subscribe',{
+  method:'POST',headers:{Origin:origin,'CF-Connecting-IP':'192.0.2.22'},body:'{}'
+ }),env:config});
+ const allowed=await post(alternate,alternate);
+ assert.equal((await allowed.json()).error,'초대 코드가 올바르지 않습니다.');
+ assert.equal(allowed.headers.get('Cache-Control'),'no-store');
+ const mismatch=await post(env.SITE_URL,alternate);
+ assert.equal((await mismatch.json()).error,'잘못된 요청 출처');
+ const withoutConfig=await onRequest({request:new Request(alternate+'/api/subscribe',{
+  method:'POST',headers:{Origin:alternate},body:'{}'
+ }),env});
+ assert.equal((await withoutConfig.json()).error,'잘못된 요청 출처');
+});
+test('expired confirmations are rejected and public notice responses are cacheable',async()=>{
+ const status=await call('subscribe',{email:'expired@example.com',invite:'invite',consent:true,all:true},{'CF-Connecting-IP':'192.0.2.23'});
+ assert.equal(status.status,200);
+ const expiredToken=mail.at(-1).text.match(/#confirm=([^\n]+)/)[1];
+ db.prepare('UPDATE subscriptions SET confirm_until=0 WHERE email=?').run('expired@example.com');
+ assert.equal((await call('confirm',{token:expiredToken})).status,400);
+ const response=await onRequest({request:new Request(env.SITE_URL+'/api/notices'),env});
+ assert.equal(response.headers.get('Cache-Control'),'public, max-age=60');
+});

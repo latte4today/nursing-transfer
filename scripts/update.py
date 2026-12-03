@@ -9,7 +9,18 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]; DATA=ROOT/'site/data'; NOW=dt.
 
 def get(url,limit=LIMIT):
  import requests
- with requests.get(url,headers={'User-Agent':UA},timeout=(8,18),stream=True) as r:
+ from requests.adapters import HTTPAdapter
+ from urllib3.util.retry import Retry
+ if official(url,'gachon.ac.kr'):
+  adapter=HTTPAdapter(max_retries=Retry(total=2,connect=2,read=0,status=1,backoff_factor=1,
+                                      allowed_methods={'GET'},status_forcelist=(502,503,504)))
+  with requests.Session() as session:
+   session.mount('https://',adapter)
+   return fetch_bytes(session,url,limit,(15,22))
+ return fetch_bytes(requests,url,limit,(8,18))
+
+def fetch_bytes(client,url,limit,timeout):
+ with client.get(url,headers={'User-Agent':UA},timeout=timeout,stream=True) as r:
   r.raise_for_status(); buf=bytearray()
   for chunk in r.iter_content(65536):
    buf.extend(chunk)
