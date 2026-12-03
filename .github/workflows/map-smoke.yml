@@ -86,6 +86,11 @@ jobs:
               const feed = await page.request.get(new URL('/api/notices',url).href);
               assert.equal(feed.status(),200);
               assert.equal(feed.headers()['cache-control'],'public, max-age=60');
+              await page.locator('#subscribeOpen').click();
+              const signup = page.locator('#subscribeDialog');
+              assert.equal(await signup.locator('input[type="password"]').count(),0);
+              assert.ok(await signup.getByLabel('이메일',{exact:true}).isVisible());
+              await signup.locator('#closeSubscribe').click();
               const home = page.locator('#campusMap');
               await home.locator('.campus-pin').first().waitFor();
               assert.ok(await home.isVisible());

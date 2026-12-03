@@ -12,7 +12,11 @@ const validURL=s=>{try{return new URL(s).protocol==='https:'}catch{return false}
 const origin=e=>String(e.SITE_URL||'').replace(/\/$/,'');
 async function mail(e,to,subject,body,key){
  const r=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:`Bearer ${e.RESEND_API_KEY}`,'Content-Type':'application/json','Idempotency-Key':key},body:JSON.stringify({from:e.MAIL_FROM,to:[to],subject,text:body})});
- if(!r.ok)throw Error('mail provider '+r.status);
+ if(!r.ok){
+  const error=new Error('mail provider '+r.status);
+  error.providerStatus=r.status;
+  throw error;
+ }
 }
 function allowedBrowserOrigin(request,e){
  const caller=request.headers.get('Origin');
@@ -48,7 +52,7 @@ export async function onRequest(context){
  const {request,env:e}=context;
  const path=new URL(request.url).pathname.replace(/\/$/,'');
  if(!e.DB)return json({error:'공지 데이터베이스 미설정'},503);
- const mailReady=Boolean(e.RESEND_API_KEY&&e.MAIL_FROM&&validURL(origin(e))&&e.INGEST_SECRET&&e.INVITE_CODE);
+ const mailReady=Boolean(e.RESEND_API_KEY&&e.MAIL_FROM&&validURL(origin(e))&&e.INGEST_SECRET);
  try{
  if(request.method==='GET'&&path==='/api/notices'){
   return await noticeFeed(request,e,context);
@@ -65,18 +69,26 @@ export async function onRequest(context){
  const t=now();
  if(path==='/api/subscribe'){
   if(!await allowSubscribe(request,e,t))return json({error:'요청이 너무 많습니다. 잠시 뒤 다시 시도하세요.'},429,{'Retry-After':String(subscribeWindow-t%subscribeWindow)});
-  if(typeof b.invite!=='string'||!await eq(b.invite,e.INVITE_CODE))return json({error:'초대 코드가 올바르지 않습니다.'},403);
   const email=String(b.email||'').trim().toLowerCase(),scope=Array.isArray(b.schools)?[...new Set(b.schools.filter(x=>typeof x==='string'&&x.length<100))].slice(0,250):[];
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254||b.consent!==true||(!scope.length&&b.all!==true))return json({error:'이메일, 범위 및 동의를 확인하세요.'},400);
   const old=await first(e,'SELECT * FROM subscriptions WHERE email=?',email);
-  if(old&&t-old.last_request<300)return json({message:'최근 요청이 있습니다. 5분 뒤 다시 시도하세요.'});
+  const accepted={message:'요청을 확인했습니다. 인증이 필요한 경우 가입 이메일의 메일함을 확인해 주세요.'};
+  if(old?.state==='active'||(old&&t-old.last_request<300))return json(accepted);
   if(!old&&(await first(e,'SELECT count(*) AS n FROM subscriptions')).n>=20)return json({error:'등록 한도 초과'},429);
   const code=token(),id=old?.id||crypto.randomUUID(),ch=await hash(code);
-  // Existing active subscription is not changed until new confirmation; pending scope in state is kept separate.
-  if(old?.state==='active')return json({message:'이미 등록된 주소입니다. 해지 후 다시 등록하세요.'});
-  await run(e,'INSERT INTO subscriptions(id,email,scope,state,confirm_hash,confirm_until,created,last_request) VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(email) DO UPDATE SET scope=excluded.scope,state=excluded.state,confirm_hash=excluded.confirm_hash,confirm_until=excluded.confirm_until,last_request=excluded.last_request',id,email,JSON.stringify(b.all===true?[]:scope),'pending',ch,t+86400,t,t);
-  try{await mail(e,email,'간호편입 공지 알림 구독 확인',`아래 주소를 열어 구독을 확인하세요 (24시간 이내).\n${origin(e)}/subscription.html#confirm=${code}\n요청하지 않았다면 무시하세요.`,`confirm-${ch}`)}catch(err){await run(e,'UPDATE subscriptions SET last_request=0 WHERE id=? AND state=?',id,'pending');throw err}
-  return json({message:'인증 메일을 요청했습니다. 메일함에서 구독을 확인하세요.'});
+  const saved=await run(e,`INSERT INTO subscriptions(id,email,scope,state,confirm_hash,confirm_until,created,last_request)
+   VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(email) DO UPDATE SET scope=excluded.scope,state=excluded.state,
+   confirm_hash=excluded.confirm_hash,confirm_until=excluded.confirm_until,last_request=excluded.last_request
+   WHERE subscriptions.state='pending' AND subscriptions.last_request<=excluded.last_request-300`,id,email,JSON.stringify(b.all===true?[]:scope),'pending',ch,t+86400,t,t);
+  if(!saved.meta.changes)return json(accepted);
+  try{await mail(e,email,'간호편입 공지 알림 구독 확인',`아래 주소를 열어 구독을 확인하세요 (24시간 이내).\n${origin(e)}/subscription.html#confirm=${code}\n요청하지 않았다면 무시하세요.`,`confirm-${ch}`)}catch(err){
+   if([400,401,403,422].includes(err.providerStatus)){
+    await run(e,'DELETE FROM subscriptions WHERE id=? AND state=? AND confirm_hash=?',id,'pending',ch);
+    if(err.providerStatus===403||err.providerStatus===422)return json({error:'현재 발신 서비스에서 이 주소로 인증 메일을 보낼 수 없습니다.'},422);
+   }
+   throw err;
+  }
+  return json(accepted);
  }
  if(path==='/api/confirm'){
   const ch=await hash(String(b.token||'')),s=await first(e,'SELECT * FROM subscriptions WHERE confirm_hash=? AND state=? AND confirm_until>=?',ch,'pending',t);
