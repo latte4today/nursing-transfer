@@ -53,10 +53,10 @@ jobs:
           const { readFileSync } = require('node:fs');
           const { chromium, devices } = require('playwright');
           const url = 'https://nursing-transfer.pages.dev/';
-          const officialSeats = ({schools}) => Object.fromEntries(schools.flatMap(s =>
+          const officialRecords = ({schools}) => Object.fromEntries(schools.flatMap(s =>
             Object.entries(s.history || {}).filter(([, record]) => record.status === '공식 확인')
-              .map(([year, record]) => [s.id + '/' + year, record.seats])));
-          const expectedSeats = officialSeats(JSON.parse(readFileSync('site/data/catalog.json','utf8')));
+              .map(([year, record]) => [s.id + '/' + year, [record.seats, record.source, record.sourcePage ?? null]])));
+          const expectedRecords = officialRecords(JSON.parse(readFileSync('site/data/catalog.json','utf8')));
           const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
           async function check(browser, options, label) {
             const context = await browser.newContext(options);
@@ -168,8 +168,8 @@ jobs:
                   catalogAsset.search = deployedApp.search;
                   const siteData = await fetch(catalogAsset, {signal:AbortSignal.timeout(10000)});
                   if (app.ok && (await app.text()).trim() === expectedApp.trim() && siteData.ok) {
-                    const actual = officialSeats(JSON.parse((await siteData.text()).trim().replace(/^window\.CATALOG=/,'').replace(/;$/,'')));
-                    if (Object.entries(expectedSeats).every(([key,value]) => actual[key] === value)) break;
+                    const actual = officialRecords(JSON.parse((await siteData.text()).trim().replace(/^window\.CATALOG=/,'').replace(/;$/,'')));
+                    if (Object.entries(expectedRecords).every(([key,value]) => JSON.stringify(actual[key]) === JSON.stringify(value))) break;
                   }
                 }
               } catch (error) {
