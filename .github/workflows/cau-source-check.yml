@@ -10,21 +10,45 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:
-      - run: pip install beautifulsoup4
-      - run: |
-          python - <<'PY'
-          import urllib.request
+      - uses: actions/checkout@v4
+      - run: pip install -r requirements.txt
+      - name: Verify official notice links and locate the historical quota
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
           from bs4 import BeautifulSoup
-          url='https://admission.cau.ac.kr/submenu.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D'
-          with urllib.request.urlopen(url,timeout=20) as response:
-              doc=BeautifulSoup(response.read(),'html.parser')
-          for match in doc.find_all(string=lambda s:s and '편입학 모집요강' in s and '공지' in s):
-              node=match.parent
-              for _ in range(5):
-                  print(node.name,node.attrs)
-                  node=node.parent
-          for script in doc.find_all('script'):
-              for line in script.get_text().splitlines():
-                  if any(word in line for word in ('detail.do','board_seq','fn_detail')):
-                      print(line.strip()[:250])
+          from update import get, official
+          from watch import parse
+          import urllib.parse
+          import fitz
+          source='https://admission.cau.ac.kr/submenu.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D'
+          html, final, _=get(source)
+          items=parse(html,final,'cau.ac.kr')
+          verified=set()
+          for item in items:
+              id=urllib.parse.parse_qs(urllib.parse.urlsplit(item['url']).query).get('board_seq',[''])[0]
+              if id not in {'3139','3360'}:
+                  continue
+              doc, final, _=get(item['url'])
+              detail=BeautifulSoup(doc,'html.parser')
+              assert '모집요강 공지' in ' '.join(detail.stripped_strings)
+              print('Verified public notice:',item)
+              verified.add(id)
+              if id!='3139':
+                  continue
+              for anchor in detail.select('a[href]'):
+                  name=' '.join(anchor.stripped_strings)
+                  url=urllib.parse.urljoin(final,anchor['href'])
+                  if not name.lower().endswith('.pdf') or not official(url,'cau.ac.kr'):
+                      continue
+                  raw,_,_=get(url)
+                  pdf=fitz.open(stream=raw,filetype='pdf')
+                  print('Historical PDF:',url)
+                  for page in pdf:
+                      if page.number>18:
+                          break
+                      for table in page.find_tables().tables:
+                          for row in table.extract():
+                              if '간호학과' in ''.join(str(cell) for cell in row):
+                                  print('Historical table, PDF page',page.number+1,repr(row))
+          assert verified=={'3139','3360'}, verified
           PY

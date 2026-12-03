@@ -134,6 +134,20 @@ def pdf_quota(url,expected_year):
  return results[0] if len(results)==1 else None
 
 
+def notice_links(soup,base):
+ """Yield public notice links from both standard anchors and the Chung-Ang board."""
+ parsed=up.urlsplit(base)
+ menu=up.parse_qs(parsed.query).get('menuurl', [''])[0]
+ for anchor in soup.select('a[href]'):
+  title=' '.join(' '.join(anchor.stripped_strings).split()) or anchor.get('title','')
+  href=anchor['href']
+  if parsed.hostname=='admission.cau.ac.kr' and parsed.path=='/submenu.do' and menu and href=='javascript:':
+   public=re.fullmatch(r"pop_pass_open\('([0-9]+)'\s*,\s*'N'\);?", anchor.get('onclick','').strip())
+   if public:
+    href='/detail.do?'+up.urlencode({'board_seq':public[1],'menuurl':menu,'pageNo':1})
+  yield title,up.urljoin(base,href)
+
+
 def collect_school(s,year,deep=False):
  from bs4 import BeautifulSoup
  candidates=[]; errors=[]; start=s.get('noticeUrl',''); domain=s.get('domain',''); sid=s['id']
@@ -147,8 +161,8 @@ def collect_school(s,year,deep=False):
   try:
    b,final,_=get(start); soup=BeautifulSoup(b,'html.parser',from_encoding=None)
    if not official(final,domain):raise ValueError('unexpected redirect')
-   for tag in soup.select('a[href]'):
-    title=' '.join(tag.stripped_strings) or tag.get('title',''); href=up.urljoin(final,tag['href']); y=year_of(title)
+   for title,href in notice_links(soup,final):
+    y=year_of(title)
     if not official(href,domain) or not useful(title) or len(title)>300:continue
     c={'school':sid,'title':title,'url':href,'year':y,'checked':CHECK,'kind':'공식 공지','official':True}
     if deep and re.search(r'\.(?:pdf|xlsx?)(?:$|[?#])',href,re.I):

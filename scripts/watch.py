@@ -1,13 +1,13 @@
 """Fast direct official notice scan. No RSS (index delay), no git commits per poll."""
 import concurrent.futures as cf, json, os, re, sys, urllib.parse as up
 from bs4 import BeautifulSoup
-from update import DATA, get, official
+from update import DATA, get, notice_links, official
 PAT=re.compile(r'편입\s*(?:학|생)?')
 TOPIC=re.compile(r'모집|변경|정정|경쟁률|지원|일정|공지|요강|결과|합격|성적|충원|마감|안내')
 def parse(html,base,domain):
  soup=BeautifulSoup(html,'html.parser');items={}
- for a in soup.select('a[href]'):
-  title=' '.join(' '.join(a.stripped_strings).split()) or a.get('title','');url=up.urljoin(base,a['href']);p=up.urlsplit(url)
+ for title,url in notice_links(soup,base):
+  p=up.urlsplit(url)
   if p.scheme!='https' or not official(url,domain) or not PAT.search(title) or not TOPIC.search(title) or len(title)>350:continue
   if p.path==up.urlsplit(base).path and p.query==up.urlsplit(base).query:continue
   if p.fragment and not p.query and p.path==up.urlsplit(base).path:continue
