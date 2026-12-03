@@ -1,0 +1,30 @@
+name: Inspect the public Chung-Ang notice listing
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/cau-source-check.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - run: pip install beautifulsoup4
+      - run: |
+          python - <<'PY'
+          import urllib.request
+          from bs4 import BeautifulSoup
+          url='https://admission.cau.ac.kr/submenu.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D'
+          with urllib.request.urlopen(url,timeout=20) as response:
+              doc=BeautifulSoup(response.read(),'html.parser')
+          for match in doc.find_all(string=lambda s:s and '편입학 모집요강' in s and '공지' in s):
+              node=match.parent
+              for _ in range(5):
+                  print(node.name,node.attrs)
+                  node=node.parent
+          for script in doc.find_all('script'):
+              for line in script.get_text().splitlines():
+                  if any(word in line for word in ('detail.do','board_seq','fn_detail')):
+                      print(line.strip()[:250])
+          PY
