@@ -1,0 +1,30 @@
+name: Audit live nursing transfer data and official sources
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/verify_production.py
+      - .github/workflows/verify-production.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  live-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Compare reviewed data, public results, and official sources
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/verify_production.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nursing-production-verification
+          path: production-verification.json
