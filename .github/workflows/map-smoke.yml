@@ -56,7 +56,8 @@ jobs:
           const officialRecords = ({schools}) => Object.fromEntries(schools.flatMap(s =>
             Object.entries(s.history || {}).filter(([, record]) => record.status === '공식 확인')
               .map(([year, record]) => [s.id + '/' + year, [record.seats, record.source, record.sourcePage ?? null]])));
-          const expectedRecords = officialRecords(JSON.parse(readFileSync('site/data/catalog.json','utf8')));
+          const expectedRecords = Object.fromEntries(JSON.parse(readFileSync('reviewed.json','utf8'))
+            .map(record => [record.school + '/' + record.year, [record.seats, record.source, record.sourcePage ?? null]]));
           const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
           async function check(browser, options, label) {
             const context = await browser.newContext(options);
@@ -149,6 +150,40 @@ jobs:
               const schoolPopup = popup.filter({hasText:example.name});
               await home.locator('.campus-pin').click();
               await schoolPopup.getByRole('button', {name:'학교 상세 보기'}).waitFor();
+              await page.locator('#reset').click();
+              await page.locator('#region').selectOption('서울');
+              await page.locator('#type').selectOption('대학교');
+              await page.locator('#status').selectOption('positive');
+              await page.locator('#sort').selectOption('seats');
+              const filteredSchools = await page.locator('#schools [data-save]').evaluateAll(buttons => {
+                const {schools, year} = window.CATALOG;
+                return buttons.map(button => {
+                  const school = schools.find(item => item.id === button.dataset.save);
+                  return {id:school.id, region:school.region, type:school.type, seats:school.history[year].seats};
+                });
+              });
+              assert.ok(filteredSchools.length >= 2);
+              assert.ok(filteredSchools.every(s => s.region === '서울' && s.type === '대학교' && s.seats > 0));
+              assert.deepEqual(filteredSchools.map(s => s.seats), filteredSchools.map(s => s.seats).sort((a,b) => b-a));
+              const pair = filteredSchools.slice(0,2);
+              await page.locator('#schoolPickerOpen').click();
+              for (const school of pair) await page.locator('#schoolPicker [data-pick]').filter({ visible: true }).evaluateAll((inputs, id) => {
+                inputs.find(input => input.dataset.pick === id).click();
+              }, school.id);
+              await page.locator('#pickApply').click();
+              assert.equal(await schoolCard.count(), 2);
+              for (const school of pair) {
+                await page.locator('#schools [data-save]').filter({ visible: true }).evaluateAll((buttons, id) => {
+                  buttons.find(button => button.dataset.save === id).click();
+                }, school.id);
+              }
+              await page.locator('nav [data-tab="saved"]').click();
+              assert.ok(await page.locator('#comparePanel').isVisible());
+              const chart = page.locator('#comparison .seat-chart-row');
+              assert.equal(await chart.count(), 2);
+              assert.deepEqual(await chart.locator('.seat-series.current .series-number').allTextContents(),
+                pair.map(school => String(school.seats)));
+              console.log(label + ': school search, combined filters, sort, two-school selection and saved comparison verified');
               console.log(label + ': map tiles, ' + count + ' pins, campus detail, and compact schedules with full detail verified');
             } finally {
               await context.close();
@@ -158,7 +193,7 @@ jobs:
             const expectedHtml = readFileSync('site/index.html','utf8');
             const expectedApp = readFileSync('site/app.js','utf8');
             const deployedApp = new URL(expectedHtml.match(/src="(app\.js[^"]*)"/)[1], url);
-            for (let attempt = 0; attempt < 24; attempt++) {
+            for (let attempt = 0; attempt < 48; attempt++) {
               try {
                 const response = await fetch(url + '?map-check=' + Date.now(), {signal:AbortSignal.timeout(10000)});
                 if (response.ok && (await response.text()).trim() === expectedHtml.trim()) {
@@ -175,7 +210,7 @@ jobs:
               } catch (error) {
                 console.log(error.message);
               }
-              if (attempt === 23) throw new Error('The new map did not appear on the production URL');
+              if (attempt === 47) throw new Error('The new map did not appear on the production URL');
               await pause(5000);
             }
             const browser = await chromium.launch();
