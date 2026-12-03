@@ -25,10 +25,56 @@ function logo(s) {
 }
 const searchLink=(s,y)=>`https://www.google.com/search?q=${encodeURIComponent(`${s.name} ${y}학년도 편입학 모집요강 간호학과${s.domain?' site:'+s.domain:''}`)}`;
 const fmt=n=>n===null||n===undefined?'—':n.toLocaleString('ko-KR');const diff=n=>n===null?'전년 비교 불가':n===0?'전년과 동일':`전년 대비 ${n>0?'+':''}${n}명`;
-function filter(){let q=$('#search').value.toLowerCase().replace(/\s/g,''),r=$('#region').value,t=$('#type').value,h=$('#hospital').value,m=$('#method').value,z=$('#status').value,e=$('#eligibility').value;return schools.filter(s=>{let v=seat(s),me=methods(s);return (!picked.size||picked.has(s.id))&&(!q||[s.name,s.hospital,s.region].join(' ').toLowerCase().replace(/\s/g,'').includes(q))&&(!r||(r==='capital'?['서울','경기','인천'].includes(s.region):s.region===r))&&(!t||s.type===t)&&(!h||(h==='any'?['대학병원·의료원','동일재단·관계'].includes(s.hospitalType):h===s.hospitalType))&&(!m||(m==='noessay'?(me.length>0&&!me.includes('논술'))||(!me.length&&$('#includeUnknown').checked):m==='unknown'?!me.length:me.includes(m)))&&(!e||(e==='nursingStudent'?rec(s)?.nursingStudent===true:(rec(s)?.eligibility||'확인 필요')===e))&&(!z||(z==='positive'?v>0:z==='zero'?v===0:z==='unknown'?admissionsStatus(s)==='미확인':z==='unpublished'?admissionsStatus(s)==='미발표':z==='private'?admissionsStatus(s)==='미공개':z==='failed'?admissionsStatus(s)==='수집 실패':z==='results'?(s.results?.[yr()]||[]).length>0:rec(s)?.status==='공식 확인'))&&(tab!=='saved'||saved.has(s.id))})}
+function filter(){let q=$('#search').value.toLowerCase().replace(/\s/g,''),r=$('#region').value,t=$('#type').value,h=$('#hospital').value,m=$('#method').value,z=$('#status').value,e=$('#eligibility').value;return schools.filter(s=>{let v=seat(s),me=methods(s);return (!picked.size||picked.has(s.id))&&(!q||[s.name,s.hospital,s.region,s.nursingLocation?.address].join(' ').toLowerCase().replace(/\s/g,'').includes(q))&&(!r||(r==='capital'?['서울','경기','인천'].includes(s.region):s.region===r))&&(!t||s.type===t)&&(!h||(h==='any'?['대학병원·의료원','동일재단·관계'].includes(s.hospitalType):h===s.hospitalType))&&(!m||(m==='noessay'?(me.length>0&&!me.includes('논술'))||(!me.length&&$('#includeUnknown').checked):m==='unknown'?!me.length:me.includes(m)))&&(!e||(e==='nursingStudent'?rec(s)?.nursingStudent===true:(rec(s)?.eligibility||'확인 필요')===e))&&(!z||(z==='positive'?v>0:z==='zero'?v===0:z==='unknown'?admissionsStatus(s)==='미확인':z==='unpublished'?admissionsStatus(s)==='미발표':z==='private'?admissionsStatus(s)==='미공개':z==='failed'?admissionsStatus(s)==='수집 실패':z==='results'?(s.results?.[yr()]||[]).length>0:rec(s)?.status==='공식 확인'))&&(tab!=='saved'||saved.has(s.id))})}
+let campusMap, campusPins;
+function renderCampusMap() {
+  if (!$('#campusMapPanel').open) return;
+  const rows = selected.filter(s => Number.isFinite(s.nursingLocation?.lat) && Number.isFinite(s.nursingLocation?.lon));
+  const meta = $('#campusMapStatus');
+  meta.textContent = `선택 결과 ${selected.length}곳 중 간호학과 위치 확인 ${rows.length}곳 · 핀은 캠퍼스 인근`;
+  if (!window.L) {
+    meta.textContent += ' · 지도를 불러오지 못했습니다. 상세 화면의 주소를 확인할 수 있습니다.';
+    return;
+  }
+  if (!campusMap) {
+    campusMap = L.map('campusMap', {scrollWheelZoom:false}).setView([36.35,127.8],7);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(campusMap);
+    campusPins = L.layerGroup().addTo(campusMap);
+  }
+  campusPins.clearLayers();
+  const points = rows.map(s => {
+    const {lat,lon,address,campus} = s.nursingLocation;
+    const label = document.createElement('div');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'secondary';
+    button.textContent = s.name+' 상세';
+    button.addEventListener('click', () => detail(s));
+    const location = document.createElement('p');
+    location.textContent = campus+' · '+address;
+    label.append(button, location);
+    L.circleMarker([lat,lon], {radius:8,weight:2,color:'#fff',fillColor:'#17665e',fillOpacity:1})
+      .bindPopup(label).addTo(campusPins);
+    return [lat,lon];
+  });
+  campusMap.invalidateSize();
+  if (points.length) campusMap.fitBounds(points, {padding:[25,25],maxZoom:13});
+  else campusMap.setView([36.35,127.8],7);
+}
+function nursingAddress(s) {
+  const location = s.nursingLocation;
+  if (!location) return '<p class="muted">간호학과 도로명주소 미확인</p>';
+  const map = 'https://map.kakao.com/?q='+encodeURIComponent(location.address+' '+s.name+' 간호학과');
+  return `<p><strong>${esc(location.campus)}</strong><br>${esc(location.address)}</p>${a(location.source,'대학 주소 안내')} ${a(map,'지도에서 보기')}`;
+}
+
 function scheduleFor(s, year=yr()) {
   const reviewed = rec(s, year);
-  return s.scheduleByYear?.[year] ?? {schedule:reviewed?.schedule, source:reviewed?.scheduleSource || reviewed?.source};
+  const saved = s.scheduleByYear?.[year] ?? {schedule:reviewed?.schedule, source:reviewed?.scheduleSource || reviewed?.source, reviewedDate:reviewed?.checked};
+  const automatic = data.automaticSchedules?.[year]?.[s.id];
+  return automatic && !(saved.reviewedDate && saved.reviewedDate > automatic.checked.slice(0,10)) ? automatic : saved;
 }
 function scheduleValue(full) {
   const match = /^(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?(?:\s*~\s*(?:(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2}))?|(\d{2}:\d{2})))?(?:\s+(예정|이후|시작))?$/.exec(full);
@@ -43,10 +89,10 @@ function scheduleValue(full) {
 }
 function schedulePreview(s) {
   const {schedule} = scheduleFor(s);
-  const fields = [['원서접수','접수'],['필기고사','필기'],['면접','면접'],['시험','시험'],['합격자 발표','발표']]
+  const fields = [['원서접수','접수'],['필기고사','필기시험'],['면접','면접'],['시험','시험'],['합격자 발표','발표']]
     .filter(([key]) => schedule?.[key]);
   if (!fields.length) {
-    return '<p class="schedule-empty">'+(seat(s)===0?'일반편입 미선발':'전형일정 미확인')+'</p>';
+    return '<p class="schedule-empty">'+(seat(s)===0?'일반편입 미선발':'시험·접수 일정 미확인')+'</p>';
   }
   return '<dl class="schedule-preview" aria-label="전형일정">'+fields.map(([key,label])=>{
     const full = schedule[key];
@@ -57,8 +103,12 @@ function render(){renderPicked();selected=filter();const sort=$('#sort').value;c
 $('#count').textContent=selected.length;
 $('#savedCount').textContent=saved.size;
 $('#admissionChart').hidden=tab!=='schools';
-if(tab==='schools')renderSeatChart($('#admissionPlot'),selected);
-const shown=selected.slice(0,visible);$('#schools').innerHTML=!shown.length?'<div class="empty">해당 조건에 맞는 대학이 없습니다. 미확인 정보가 제외되었을 수 있습니다.</div>':tableMode?'<div class="table-wrap"><table><thead><tr><th>대학</th><th>지역</th><th>병원</th><th>모집인원</th><th>전년</th><th>전형</th><th>전형일정</th><th>상태</th><th>관심</th></tr></thead><tbody>'+shown.map(s=>`<tr><td><button data-open="${esc(s.id)}">${esc(s.name)}</button></td><td>${esc(s.region)}</td><td>${esc(s.hospital||s.hospitalType)}</td><td>${fmt(seat(s))}</td><td>${fmt(seat(s,yr()-1))}</td><td>${esc(methods(s).join(' · ')||'미확인')}</td><td class="table-schedule">${schedulePreview(s)}</td><td>${esc(admissionsStatus(s))}</td><td><button class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></td></tr>`).join('')+'</tbody></table></div>':shown.map(s=>{const v=seat(s),d=change(s),r=rec(s);return `<article class="school-card" tabindex="0" role="button" data-open="${esc(s.id)}" aria-label="${esc(s.name)} 상세"><div class="card-top"><span class="tag">${esc(s.region)} · ${s.type==='전문대학'?'전문대':'대학'}</span><button aria-label="관심 대학" class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></div>${schedulePreview(s)}<div><div class="seat">${v===null?'—':fmt(v)} <small>${v===null?'미확인':'명'}</small></div><span class="diff ${d>0?'up':d<0?'down':''}">${diff(d)}</span></div><div class="tags"><span class="tag ${r?.status==='공식 확인'?'confirmed':r?'ref':''}">${esc(admissionsStatus(s))}</span>${methods(s).slice(0,3).map(m=>`<span class="tag">${esc(m)}</span>`).join('')}</div><div class="school-mark">${logo(s)}<span class="school-name">${esc(s.name)}</span><span class="hospital-text">${esc(s.hospital||s.hospitalType)}</span></div></article>`}).join('');$('#more').hidden=selected.length<=visible;renderCompare()}
+if(tab==='schools'){
+ const previous = selected.filter(s=>seat(s,yr()-1)!==null).length;
+ $('#priorYearCoverage').textContent = `${yr()-1}학년도 모집 확인 ${previous}/${selected.length}곳`;
+ renderSeatChart($('#admissionPlot'),selected);
+}
+const shown=selected.slice(0,visible);$('#schools').innerHTML=!shown.length?'<div class="empty">해당 조건에 맞는 대학이 없습니다. 미확인 정보가 제외되었을 수 있습니다.</div>':tableMode?'<div class="table-wrap"><table><thead><tr><th>대학</th><th>지역</th><th>병원</th><th>모집인원</th><th>전년</th><th>전형</th><th>전형일정</th><th>상태</th><th>관심</th></tr></thead><tbody>'+shown.map(s=>`<tr><td><button data-open="${esc(s.id)}">${esc(s.name)}</button></td><td>${esc(s.region)}</td><td>${esc(s.hospital||s.hospitalType)}</td><td>${fmt(seat(s))}</td><td>${fmt(seat(s,yr()-1))}</td><td>${esc(methods(s).join(' · ')||'미확인')}</td><td class="table-schedule">${schedulePreview(s)}</td><td>${esc(admissionsStatus(s))}</td><td><button class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></td></tr>`).join('')+'</tbody></table></div>':shown.map(s=>{const v=seat(s),d=change(s),r=rec(s);return `<article class="school-card" tabindex="0" role="button" data-open="${esc(s.id)}" aria-label="${esc(s.name)} 상세"><div class="card-top"><span class="tag">${esc(s.region)} · ${s.type==='전문대학'?'전문대':'대학'}</span><button aria-label="관심 대학" class="star ${saved.has(s.id)?'on':''}" data-save="${esc(s.id)}">${saved.has(s.id)?'★':'☆'}</button></div>${schedulePreview(s)}<div><div class="seat">${v===null?'—':fmt(v)} <small>${v===null?'미확인':'명'}</small></div><span class="diff ${d>0?'up':d<0?'down':''}">${diff(d)}</span></div><div class="tags"><span class="tag ${r?.status==='공식 확인'?'confirmed':r?'ref':''}">${esc(admissionsStatus(s))}</span>${methods(s).slice(0,3).map(m=>`<span class="tag">${esc(m)}</span>`).join('')}</div><div class="school-mark">${logo(s)}<span class="school-name">${esc(s.name)}</span><span class="hospital-text">${esc(s.hospital||s.hospitalType)}</span></div></article>`}).join('');$('#more').hidden=selected.length<=visible;renderCampusMap();renderCompare()}
 function renderSeatChart(container, list) {
   const year = yr();
   const missing = [
@@ -97,13 +147,14 @@ function renderCompare() {
   $('#comparePanel').hidden = tab !== 'saved' || !selected.length;
   if (tab === 'saved') renderSeatChart($('#comparison'), selected);
 }
-function detail(s){const {schedule,source:scheduleSource}=scheduleFor(s);const y=yr(),n=Number($('#period').value),years=Array.from({length:n},(_,i)=>y-n+1+i),max=Math.max(1,...years.map(v=>seat(s,v)||0));$('#detailContent').innerHTML=`<div class="detail-top">${logo(s)}<div><h2>${esc(s.name)}</h2><span class="muted">${esc(s.region)} · ${esc(s.type)} · ${esc(s.catalogStatus||'')}</span></div></div><div class="detail-block"><h3>${y}학년도 일반편입</h3><div class="seat">${fmt(seat(s))} <small>명</small></div><p>${esc(admissionsStatus(s))} · ${diff(change(s))}</p><p>${esc(rec(s)?.note||s.notes||'세부 지원자격과 일정은 모집요강 확인 필요')}</p>${a(rec(s)?.source,'모집인원 출처')} ${rec(s)?.checked?'<small>확인 '+esc(rec(s).checked)+'</small>':''} ${a(s.guideUrl,'공식 모집요강')} ${a(s.admissionUrl,'입학처')} ${a(s.noticeUrl,'입학처 공지')} ${a(searchLink(s,y),'공식 자료 검색')}</div><div class="detail-block"><h3>병원 및 전형</h3><p>병원: ${esc(s.hospitalType)} ${esc(s.hospital||'')} ${a(s.hospitalSource,'병원 관계 출처')}</p><p>${esc(s.rosterNote||'')} ${a(s.rosterNoteSource,'학교·캠퍼스 출처')}</p><p>전형: ${esc(methods(s).join(' · ')||'해당 학년도 미확인')}<br>지원 자격: ${esc(rec(s)?.eligibility||'미확인')}<br>${esc(rec(s)?.eligibilityNote||'')}</p></div><div class="detail-block"><h3>전형일정</h3>${Object.entries(schedule||{}).map(([label,date])=>`<p>${esc(label)} · ${esc(date)} (한국시간)</p>`).join('')||'<p>미확인</p>'}${schedule?a(scheduleSource,'전형일정 출처'):''}</div><div class="detail-block"><h3>최근 ${n}년 모집인원</h3><div class="trend">${years.map(v=>`<div class="trend-col"><b>${fmt(seat(s,v))}</b><div class="bar ${seat(s,v)===null?'unknown':''}" style="height:${seat(s,v)===null?4:Math.max(3,90*seat(s,v)/max)}px"></div><span>${v}</span></div>`).join('')}</div><div class="table-wrap"><table><thead><tr><th>학년도</th><th>TO</th><th>지원자</th><th>경쟁률</th><th>출처</th></tr></thead><tbody>${years.reverse().map(v=>{let r=rec(s,v);return `<tr><td>${v}</td><td>${fmt(r?.seats)}</td><td>${fmt(r?.applicants)}</td><td>${r?.competition??'—'}</td><td>${a(r?.source,r?.status||'자료')||esc(admissionsStatus(s,v))}</td></tr>`}).join('')}</tbody></table></div></div><div class="detail-block"><h3>공개 합격성적 · 충원</h3><p class="muted">평균은 최저 합격점이 아닙니다. 원문 지표, 단위, 대상 집단을 따로 표시합니다.</p><div class="table-wrap"><table><thead><tr><th>학년도</th><th>지표</th><th>통계</th><th>성적</th><th>대상</th><th>출처</th></tr></thead><tbody>${years.map(v=>(s.results?.[v]||[]).map(r=>`<tr><td>${v}</td><td>${esc(r.metric)}</td><td>${esc(r.statistic)}</td><td>${fmt(r.value)} ${esc(r.unit)}</td><td>${esc(r.population)}</td><td>${a(r.source,r.status)}<br><small>${esc(r.evidence)} · 확인 ${esc(r.checked||'미확인')}</small></td></tr>`).join('')).join('')||'<tr><td colspan="6">공개 성적 미확인 (미공개와 구분)</td></tr>'}</tbody></table></div>${(s.resultUrls||[]).map(u=>a(u,'공식 입시결과')).join(' ')} ${a(searchLink(s,y)+'%20입시결과','입시결과 검색')}</div><div class="detail-block"><h3>수집된 관련 공지</h3>${(data.candidates||[]).filter(c=>c.school===s.id).slice(0,10).map(c=>`<p>${a(c.url,c.title)} <small>검토 대기</small></p>`).join('')||'<p>수집된 공지 없음</p>'}</div>`;$('#detail').showModal()}
+function detail(s){const {schedule,source:scheduleSource,checked:scheduleChecked}=scheduleFor(s);const y=yr(),n=Number($('#period').value),years=Array.from({length:n},(_,i)=>y-n+1+i),max=Math.max(1,...years.map(v=>seat(s,v)||0));$('#detailContent').innerHTML=`<div class="detail-top">${logo(s)}<div><h2>${esc(s.name)}</h2><span class="muted">${esc(s.region)} · ${esc(s.type)} · ${esc(s.catalogStatus||'')}</span></div></div><div class="detail-block"><h3>${y}학년도 일반편입</h3><div class="seat">${fmt(seat(s))} <small>명</small></div><p>${esc(admissionsStatus(s))} · ${diff(change(s))}</p><p>${esc(rec(s)?.note||s.notes||'세부 지원자격과 일정은 모집요강 확인 필요')}</p>${a(rec(s)?.source,'모집인원 출처')} ${rec(s)?.checked?'<small>확인 '+esc(rec(s).checked)+'</small>':''} ${a(s.guideUrl,'공식 모집요강')} ${a(s.admissionUrl,'입학처')} ${a(s.noticeUrl,'입학처 공지')} ${a(searchLink(s,y),'공식 자료 검색')}</div><div class="detail-block"><h3>간호학과 주소</h3>${nursingAddress(s)}</div><div class="detail-block"><h3>병원 및 전형</h3><p>병원: ${esc(s.hospitalType)} ${esc(s.hospital||'')} ${a(s.hospitalSource,'병원 관계 출처')}</p><p>${esc(s.rosterNote||'')} ${a(s.rosterNoteSource,'학교·캠퍼스 출처')}</p><p>전형: ${esc(methods(s).join(' · ')||'해당 학년도 미확인')}<br>지원 자격: ${esc(rec(s)?.eligibility||'미확인')}<br>${esc(rec(s)?.eligibilityNote||'')}</p></div><div class="detail-block"><h3>전형일정</h3>${Object.entries(schedule||{}).map(([label,date])=>`<p>${esc(label)} · ${esc(date)} (한국시간)</p>`).join('')||'<p>미확인</p>'}${schedule?a(scheduleSource,'전형일정 출처'):''}${scheduleChecked?'<p class="muted">자동 확인 '+esc(scheduleChecked.replace('T',' ').replace('+09:00',' KST'))+'</p>':''}${data.scheduleMonitor?.[y]?.[s.id]&&data.scheduleMonitor[y][s.id]!=='공식 일정 확인'?'<p class="muted">'+esc(data.scheduleMonitor[y][s.id])+'</p>':''}</div><div class="detail-block"><h3>최근 ${n}년 모집인원</h3><div class="trend">${years.map(v=>`<div class="trend-col"><b>${fmt(seat(s,v))}</b><div class="bar ${seat(s,v)===null?'unknown':''}" style="height:${seat(s,v)===null?4:Math.max(3,90*seat(s,v)/max)}px"></div><span>${v}</span></div>`).join('')}</div><div class="table-wrap"><table><thead><tr><th>학년도</th><th>TO</th><th>지원자</th><th>경쟁률</th><th>출처</th></tr></thead><tbody>${years.reverse().map(v=>{let r=rec(s,v);return `<tr><td>${v}</td><td>${fmt(r?.seats)}</td><td>${fmt(r?.applicants)}</td><td>${r?.competition??'—'}</td><td>${a(r?.source,r?.status||'자료')||esc(admissionsStatus(s,v))}</td></tr>`}).join('')}</tbody></table></div></div><div class="detail-block"><h3>공개 합격성적 · 충원</h3><p class="muted">평균은 최저 합격점이 아닙니다. 원문 지표, 단위, 대상 집단을 따로 표시합니다.</p><div class="table-wrap"><table><thead><tr><th>학년도</th><th>지표</th><th>통계</th><th>성적</th><th>대상</th><th>출처</th></tr></thead><tbody>${years.map(v=>(s.results?.[v]||[]).map(r=>`<tr><td>${v}</td><td>${esc(r.metric)}</td><td>${esc(r.statistic)}</td><td>${fmt(r.value)} ${esc(r.unit)}</td><td>${esc(r.population)}</td><td>${a(r.source,r.status)}<br><small>${esc(r.evidence)} · 확인 ${esc(r.checked||'미확인')}</small></td></tr>`).join('')).join('')||'<tr><td colspan="6">공개 성적 미확인 (미공개와 구분)</td></tr>'}</tbody></table></div>${(s.resultUrls||[]).map(u=>a(u,'공식 입시결과')).join(' ')} ${a(searchLink(s,y)+'%20입시결과','입시결과 검색')}</div><div class="detail-block"><h3>수집된 관련 공지</h3>${(data.candidates||[]).filter(c=>c.school===s.id).slice(0,10).map(c=>`<p>${a(c.url,c.title)} <small>검토 대기</small></p>`).join('')||'<p>수집된 공지 없음</p>'}</div>`;$('#detail').showModal()}
 function renderNews(){const items=data.news||[],c=data.candidates||[];$('#news').innerHTML=items.length?items.map(n=>`<article class="news-item">${a(n.url,n.title)}<small>${esc(n.date||'날짜 미확인')} · ${esc(n.source||'기사')} · 자동 수집</small></article>`).join(''):'<div class="empty">아직 자동 수집 결과가 없습니다. 배포 후 업데이트됩니다.</div>';$('#candidates').innerHTML=c.length?c.slice(0,150).map(n=>`<article class="news-item">${a(n.url,n.title)}<small>${esc(n.school)} · ${esc(n.year||'학년도 미확인')} · ${esc(n.checked)} · 검토 대기</small>${n.snippet?`<p class="muted">${esc(n.snippet)}</p>`:''}</article>`).join(''):'<div class="empty">검토 대기 자료 없음</div>'}
 function save(id){saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('nursing-saved',JSON.stringify([...saved]))}catch{}render()}
 function reset(){picked.clear();persistPicked();for(const id of fields){if(['year','period','sort'].includes(id))continue;const x=$('#'+id);if(x.type==='checkbox')x.checked=false;else x.value=''}visible=48;render()}
 function selectTab(t){tab=t;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));$('#schoolView').hidden=t==='news';$('#newsView').hidden=t!=='news';visible=48;render();if(t==='news')renderNews()}
 function exportCsv(){let rows=[['대학','지역','학교유형','병원','학년도','일반편입','전년','증감','전형','검증 상태','출처'],...selected.map(s=>[s.name,s.region,s.type,s.hospital||s.hospitalType,yr(),seat(s)??'',seat(s,yr()-1)??'',change(s)??'',methods(s).join(' / '),admissionsStatus(s),rec(s)?.source||''])];let csv='\ufeff'+rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n');const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));l.download=`간호편입-${yr()}.csv`;l.click();setTimeout(()=>URL.revokeObjectURL(l.href),1000)}
 $('#year').innerHTML=Array.from({length:12},(_,i)=>`<option value="${maxYear-i}">${maxYear-i}학년도</option>`).join('');for(const r of [...new Set(schools.map(s=>s.region))].sort())$('#region').add(new Option(r,r));$('#headlineYear').textContent=`${maxYear}학년도`;$('#dataStatus').textContent=data.catalogStatus;$('#lastCheck').textContent=data.crawl?.checked?`최종 수집 ${data.crawl.checked} · ${data.crawl.state}`:'자동 수집 미실행';
+$('#campusMapPanel').addEventListener('toggle', renderCampusMap);
 fields.forEach(id=>$('#'+id).addEventListener(id==='search'?'input':'change',()=>{visible=48;render()}));$('#reset').onclick=reset;$('#more').onclick=()=>{visible+=48;render()};$('#viewToggle').onclick=()=>{tableMode=!tableMode;$('#viewToggle').textContent=tableMode?'카드 보기':'표 보기';render()};$('#export').onclick=exportCsv;$('#closeDetail').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});$('#clearSaved').onclick=()=>{saved.clear();try{localStorage.removeItem('nursing-saved')}catch{}render()};document.querySelectorAll('nav button[data-tab]').forEach(b=>b.onclick=()=>selectTab(b.dataset.tab));document.addEventListener('click',e=>{let b=e.target.closest('[data-save]');if(b){e.stopPropagation();save(b.dataset.save);return}let o=e.target.closest('[data-open]');if(o)detail(schools.find(s=>s.id===o.dataset.open))});document.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)&&e.target.matches('article[data-open]')){e.preventDefault();detail(schools.find(s=>s.id===e.target.dataset.open))}});document.addEventListener('error', event => {
   const image = event.target;
   if (!image.matches?.('img[data-school-emblem]')) return;

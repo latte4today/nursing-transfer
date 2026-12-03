@@ -1,5 +1,8 @@
 name: Collect official admissions data
 on:
+  push:
+    branches: [main]
+    paths: [scripts/refresh_schedules.py]
   workflow_dispatch:
     inputs:
       task:
@@ -8,6 +11,7 @@ on:
         options:
           - notices
           - catalog
+          - schedules
         default: notices
   schedule:
     - cron: '7,22,37,52 * * * *'
@@ -77,4 +81,34 @@ jobs:
           fi
       - name: Surface collection failure
         if: steps.collection.outcome == 'failure'
+        run: exit 1
+  schedules:
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.task == 'schedules') || github.event.schedule == '7,22,37,52 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: nursing-transfer-catalog
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Verify and refresh nursing schedules
+        id: schedule_refresh
+        continue-on-error: true
+        run: python scripts/refresh_schedules.py
+      - name: Publish verified changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data/catalog.json site/data/catalog.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh verified nursing admission schedules'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Surface issue if all official sources fail
+        if: steps.schedule_refresh.outcome == 'failure'
         run: exit 1

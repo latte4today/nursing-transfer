@@ -56,7 +56,7 @@
 /* Card and table schedules */
 .schedule-preview,.schedule-empty{margin:0;border-radius:9px;padding:7px 9px;background:#eff6f5;font-size:.79rem;line-height:1.45}
 .schedule-preview{container-type:inline-size}
-.schedule-preview>div{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px}
+.schedule-preview>div{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:4px}
 .schedule-preview>div+div{margin-top:3px}
 .schedule-preview dt{font-weight:700;color:var(--accent)}
 .schedule-preview dd{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;column-gap:4px;font-variant-numeric:tabular-nums}
@@ -65,3 +65,5 @@
 @container (max-width:140px){.schedule-time{display:none}}
 .schedule-empty{color:var(--muted);background:#f4f6f8}
 .table-schedule{min-width:12rem}
+
+.campus-map-panel{margin:14px 0}.campus-map-panel summary{font-weight:750;cursor:pointer}#campusMap{height:clamp(280px,45vh,470px);border-radius:12px;isolation:isolate;background:#edf4f2}#campusMapStatus{margin:8px 0;font-size:.86rem}.schedule-preview dd{min-width:0}.schedule-preview .schedule-date{font-size:.94em}

@@ -196,6 +196,20 @@
     "scheduleSource": "https://entrance.gangseo.ac.kr/template/2027pyeonip.pdf#page=5"
   },
   {
+    "school": "강원대(춘천)",
+    "year": 2026,
+    "seats": 5,
+    "source": "https://admission.kangwon.ac.kr/DATA/download/admission/2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B0%95%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%20%ED%8E%B8%EC%9E%85%ED%95%99%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EC%B6%98%EC%B2%9C_251211.pdf",
+    "evidence": "춘천캠퍼스 모집인원 표의 간호학과 일반편입 5명.",
+    "checked": "2026-12-03",
+    "schoolName": "강원대학교",
+    "campus": "춘천캠퍼스",
+    "track": "정원 내 일반편입",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": null,
+    "sourceSection": "전형별 모집단위 및 모집인원 → 간호학과 일반편입"
+  },
+  {
     "school": "경운대",
     "year": 2026,
     "seats": 13,
@@ -591,6 +605,20 @@
       "합격자 발표": "2027-01-29 17:00"
     },
     "scheduleSource": "https://admission.yonsei.ac.kr/mirae/upload/guide/20261130094551W9LYAY.PDF#page=4"
+  },
+  {
+    "school": "울산대",
+    "year": 2026,
+    "seats": 11,
+    "source": "https://iphak.ulsan.ac.kr/upload/board/2025/12/04/2b679982-c106-4ee3-966a-610324673d8f.pdf",
+    "evidence": "공식 모집요강 의과대학 간호학전공 정원 내 일반편입 11명. 학사편입 3명은 별도.",
+    "checked": "2026-12-03",
+    "schoolName": "울산대학교",
+    "campus": "간호학전공",
+    "track": "정원 내 일반편입",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": null,
+    "sourceSection": "전형별 모집단위 및 모집인원 → 간호학과 일반편입"
   },
   {
     "school": "이화여대",

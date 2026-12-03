@@ -4,7 +4,7 @@
   "officialRosterReference": "2026-11-23 기준 공식 화면 225개 프로그램. 인증·운영·일반편입 모집 여부는 각각 별도 확인.",
   "candidateCount": 206,
   "officialCurrentSeatCount": 10,
-  "verifiedSeatRecords": 54,
+  "verifiedSeatRecords": 56,
   "officialNoticeConfigured": 12,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
@@ -1008,7 +1008,9 @@
       "region": "울산",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": false,
-      "verifiedSeatYears": [],
+      "verifiedSeatYears": [
+        2026
+      ],
       "referenceYears": [],
       "officialResultCount": 0,
       "hospitalStatus": "확인 필요",
@@ -1211,7 +1213,9 @@
       "region": "강원",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": false,
-      "verifiedSeatYears": [],
+      "verifiedSeatYears": [
+        2026
+      ],
       "referenceYears": [],
       "officialResultCount": 0,
       "hospitalStatus": "확인 필요",
@@ -2563,7 +2567,7 @@
   "reviewCoverage": {
     "checked": "2026-12-03",
     "activeCandidates": 205,
-    "verifiedSeatRecords": 54,
+    "verifiedSeatRecords": 56,
     "verifiedSeatsByYear": {
       "2018": 0,
       "2019": 0,
@@ -2573,7 +2577,7 @@
       "2023": 5,
       "2024": 7,
       "2025": 7,
-      "2026": 22,
+      "2026": 24,
       "2027": 10
     },
     "comparisonSchools": 10,

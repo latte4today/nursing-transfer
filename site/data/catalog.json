@@ -57,6 +57,14 @@
       "legacyHospital": {
         "type": "대학병원·의료원",
         "name": "서울성모병원"
+      },
+      "nursingLocation": {
+        "campus": "성의교정 간호대학",
+        "address": "서울특별시 서초구 반포대로 222",
+        "source": "https://nursing.catholic.ac.kr/nursing/campus/location_songeui.do",
+        "lat": 37.5,
+        "lon": 127.004,
+        "precision": "캠퍼스 인근"
       }
     },
     {
@@ -154,7 +162,15 @@
         220
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "nursingLocation": {
+        "campus": "간호학과 캠퍼스",
+        "address": "서울특별시 강서구 까치산로24길 47",
+        "source": "https://www.gangseo.ac.kr/kcua/boardView?boardNum=15099&menuCode=MC0513",
+        "lat": 37.549,
+        "lon": 126.854,
+        "precision": "캠퍼스 인근"
+      }
     },
     {
       "id": "경희대",
@@ -276,6 +292,14 @@
       "legacyHospital": {
         "type": "대학병원·의료원",
         "name": "고려대학교 안암병원"
+      },
+      "nursingLocation": {
+        "campus": "서울 녹지캠퍼스 · 우정간호학관",
+        "address": "서울특별시 성북구 안암로 145",
+        "source": "https://nursing.korea.ac.kr/nursing/intro/location.do",
+        "lat": 37.59,
+        "lon": 127.032,
+        "precision": "캠퍼스 인근"
       }
     },
     {
@@ -543,7 +567,15 @@
       "hospitalChecked": "2026-12-02",
       "logoType": "공식 교표",
       "logoSource": "https://www.yonsei.ac.kr/sc/339/subview.do",
-      "logoChecked": "2026-12-02"
+      "logoChecked": "2026-12-02",
+      "nursingLocation": {
+        "campus": "신촌캠퍼스 간호대학",
+        "address": "서울특별시 서대문구 연세로 50-1",
+        "source": "https://nursingcollege.yonsei.ac.kr/nursing/about/introduction/map.do",
+        "lat": 37.562,
+        "lon": 126.941,
+        "precision": "캠퍼스 인근"
+      }
     },
     {
       "id": "이화여대",
@@ -727,7 +759,15 @@
       },
       "hospitalSource": "https://www.eumc.ac.kr/affiliation/agency.do",
       "hospitalChecked": "2026-12-02",
-      "logoType": "공식 홈페이지 아이콘"
+      "logoType": "공식 홈페이지 아이콘",
+      "nursingLocation": {
+        "campus": "간호대학 · 헬렌관",
+        "address": "서울특별시 서대문구 이화여대길 52",
+        "source": "https://nursing.ewha.ac.kr/nursing/intro/location.do",
+        "lat": 37.559,
+        "lon": 126.946,
+        "precision": "캠퍼스 인근"
+      }
     },
     {
       "id": "중앙대",
@@ -1176,6 +1216,14 @@
           },
           "source": "https://www.iajou.ac.kr/notice/view.php?bn=79047&f=&m_type=&nPage=-21090&s="
         }
+      },
+      "nursingLocation": {
+        "campus": "수원캠퍼스 간호대학",
+        "address": "경기도 수원시 영통구 월드컵로 206",
+        "source": "https://www.ajou.ac.kr/en/admission/college-of-nursing.do",
+        "lat": 37.28,
+        "lon": 127.044,
+        "precision": "캠퍼스 인근"
       }
     },
     {
@@ -2001,7 +2049,15 @@
         }
       },
       "hospitalSource": "https://www.gachon.ac.kr/kor/786/subview.do",
-      "hospitalChecked": "2026-12-02"
+      "hospitalChecked": "2026-12-02",
+      "nursingLocation": {
+        "campus": "메디컬캠퍼스 간호대학",
+        "address": "인천광역시 연수구 함박뫼로 191",
+        "source": "https://www.gachon.ac.kr/sites/nursing/index.do",
+        "lat": 37.422,
+        "lon": 126.687,
+        "precision": "캠퍼스 인근"
+      }
     },
     {
       "id": "인천가톨릭대",
@@ -3241,7 +3297,23 @@
       "domain": "ulsan.ac.kr",
       "noticeUrl": "",
       "logo": "",
-      "history": {},
+      "history": {
+        "2026": {
+          "seats": 11,
+          "status": "공식 확인",
+          "source": "https://iphak.ulsan.ac.kr/upload/board/2025/12/04/2b679982-c106-4ee3-966a-610324673d8f.pdf",
+          "checked": "2026-12-03",
+          "note": "공식 모집요강 의과대학 간호학전공 정원 내 일반편입 11명. 학사편입 3명은 별도.",
+          "schoolName": "울산대학교",
+          "campus": "간호학전공",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "전형별 모집단위 및 모집인원 → 간호학과 일반편입",
+          "applicants": null,
+          "competition": null
+        }
+      },
       "methods": [],
       "methodYear": null,
       "eligibility": "확인 필요",
@@ -3762,6 +3834,14 @@
             "checked": "2026-12-02"
           }
         ]
+      },
+      "nursingLocation": {
+        "campus": "간호학과 · 건학관 2호관",
+        "address": "전남광주통합특별시 광산구 호남대길 100",
+        "source": "https://nursing.honam.ac.kr/",
+        "lat": 35.15,
+        "lon": 126.765,
+        "precision": "캠퍼스 인근"
       }
     },
     {
@@ -3960,7 +4040,23 @@
       "domain": "kangwon.ac.kr",
       "noticeUrl": "",
       "logo": "",
-      "history": {},
+      "history": {
+        "2026": {
+          "seats": 5,
+          "status": "공식 확인",
+          "source": "https://admission.kangwon.ac.kr/DATA/download/admission/2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B0%95%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%20%ED%8E%B8%EC%9E%85%ED%95%99%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EC%B6%98%EC%B2%9C_251211.pdf",
+          "checked": "2026-12-03",
+          "note": "춘천캠퍼스 모집인원 표의 간호학과 일반편입 5명.",
+          "schoolName": "강원대학교",
+          "campus": "춘천캠퍼스",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": null,
+          "sourceSection": "전형별 모집단위 및 모집인원 → 간호학과 일반편입",
+          "applicants": null,
+          "competition": null
+        }
+      },
       "methods": [],
       "methodYear": null,
       "eligibility": "확인 필요",
@@ -4182,7 +4278,15 @@
         "type": "대학병원·의료원",
         "name": "원주세브란스기독병원"
       },
-      "logoType": "공식 홈페이지 아이콘"
+      "logoType": "공식 홈페이지 아이콘",
+      "nursingLocation": {
+        "campus": "원주간호대학 · 진리관 4층",
+        "address": "강원특별자치도 원주시 일산로 20",
+        "source": "https://nursing.yonsei.ac.kr/page/location",
+        "lat": 37.349,
+        "lon": 127.947,
+        "precision": "캠퍼스 인근"
+      }
     },
     {
       "id": "한림대",
@@ -4983,6 +5087,14 @@
       "legacyHospital": {
         "type": "대학병원·의료원",
         "name": "단국대학교병원"
+      },
+      "nursingLocation": {
+        "campus": "천안캠퍼스 간호대학",
+        "address": "충청남도 천안시 동남구 단대로 119",
+        "source": "https://cms.dankook.ac.kr/web/nursing/%EC%B0%BE%EC%95%84%EC%98%A4%EC%8B%9C%EB%8A%94-%EA%B8%B8",
+        "lat": 36.833,
+        "lon": 127.167,
+        "precision": "캠퍼스 인근"
       }
     },
     {
@@ -5584,7 +5696,15 @@
       "admissionUrl": "https://www.jj.ac.kr/iphak/index.do",
       "guideUrl": "https://www.jj.ac.kr/iphak/transfer/guidelines.do?articleNo=536242&attachNo=265984&mode=download",
       "legacyHistory": {},
-      "logoType": "공식 홈페이지 아이콘"
+      "logoType": "공식 홈페이지 아이콘",
+      "nursingLocation": {
+        "campus": "간호학과 · 스타누리 216A호",
+        "address": "전북특별자치도 전주시 완산구 천잠로 303",
+        "source": "https://rehab.jj.ac.kr/nursing/index.do",
+        "lat": 35.816,
+        "lon": 127.089,
+        "precision": "캠퍼스 인근"
+      }
     },
     {
       "id": "한일장신대",
@@ -6984,6 +7104,14 @@
       "legacyHospital": {
         "type": "대학병원·의료원",
         "name": "부산대학교병원"
+      },
+      "nursingLocation": {
+        "campus": "양산캠퍼스 간호대학",
+        "address": "경상남도 양산시 물금읍 부산대학로 49",
+        "source": "https://nursing.pusan.ac.kr/nursing/10405/subview.do",
+        "lat": 35.325,
+        "lon": 129.006,
+        "precision": "캠퍼스 인근"
       }
     },
     {
@@ -8231,7 +8359,7 @@
     "reviewCoverage": {
       "checked": "2026-12-03",
       "activeCandidates": 205,
-      "verifiedSeatRecords": 54,
+      "verifiedSeatRecords": 56,
       "verifiedSeatsByYear": {
         "2018": 0,
         "2019": 0,
@@ -8241,7 +8369,7 @@
         "2023": 5,
         "2024": 7,
         "2025": 7,
-        "2026": 22,
+        "2026": 24,
         "2027": 10
       },
       "comparisonSchools": 10,
