@@ -9,6 +9,12 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]; DATA=ROOT/'site/data'; NOW=dt.
 
 def get(url,limit=LIMIT):
  import requests
+ parts=up.urlsplit(url)
+ if limit==LIMIT and parts.hostname=='admission.cau.ac.kr' and (
+  parts.path=='/file/pdfDown.pdf' or
+  (parts.path=='/file/download.do' and up.parse_qs(parts.query).get('sfn',[''])[0].lower().endswith('.pdf'))
+ ):
+  limit=40*1024*1024
  from requests.adapters import HTTPAdapter
  from urllib3.util.retry import Retry
  if official(url,'gachon.ac.kr'):
@@ -53,7 +59,10 @@ def rss(q):
 def official(url,domain):
  host=(up.urlsplit(url).hostname or '').lower(); return bool(domain) and (host==domain or host.endswith('.'+domain)) and up.urlsplit(url).scheme in ('https','http')
 def year_of(text):
- m=re.search(r'(20\d{2})\s*학년도',text);return int(m.group(1)) if m else None
+ m=re.search(r'(20\d{2})\s*학년도',text)
+ if m:return int(m.group(1))
+ short=re.match(r"['’](\d{2})\s*학년도",text)
+ return 2000+int(short.group(1)) if short else None
 def useful(text):return bool(re.search(r'편입\s*학|편입학|편입생',text)) and bool(re.search(r'모집|변경|정정|경쟁률|지원|일정|공지|요강|입시결과|입학결과|합격|성적|충원',text))
 def extract_pdf(url):
  import fitz

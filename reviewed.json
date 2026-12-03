@@ -1152,5 +1152,19 @@
     "campus": "서울",
     "sourceType": "대학 공식 모집요강 PDF",
     "explicitZero": true
+  },
+  {
+    "school": "중앙대",
+    "year": 2026,
+    "seats": 14,
+    "source": "https://admission.cau.ac.kr/file/download.do?sfn=20251209013158844_8dc0e3e23a33410caae60e833112b549.pdf&ofn=26%ed%95%99%eb%85%84%eb%8f%84+%ec%a4%91%ec%95%99%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf#page=6",
+    "evidence": "중앙대학교 2026학년도 편입학 모집요강 PDF 6쪽 적십자간호대학 간호학과 일반편입 열 14명. 학사편입 열은 대시.",
+    "checked": "2026-12-04",
+    "schoolName": "중앙대학교",
+    "campus": "서울",
+    "track": "정원 내 일반편입",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 6,
+    "sourceSection": "편입학 모집인원 총괄표 → 간호학과 일반편입"
   }
 ]
