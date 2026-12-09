@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/collect.yml
+      - scripts/refresh_guidelines.py
       - scripts/refresh_schedules.py
       - scripts/update.py
       - scripts/watch.py
@@ -17,15 +18,17 @@ on:
           - notices
           - catalog
           - schedules
+          - refresh
         default: notices
   schedule:
     - cron: '7,22,37,52 * * * *'
     - cron: '17 */6 * * *'
+    - cron: '43 1-23/2 * * *'
 permissions:
   contents: read
 jobs:
   notices:
-    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'notices') || ((github.event_name == 'push' || github.event.schedule == '7,22,37,52 * * * *') && vars.SITE_URL != '')
+    if: (github.event_name == 'workflow_dispatch' && (inputs.task == 'notices' || inputs.task == 'refresh')) || ((github.event_name == 'push' || github.event_name == 'schedule') && vars.SITE_URL != '')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency: nursing-transfer-notices
@@ -58,7 +61,7 @@ jobs:
           PY
           fi
   admissions-data:
-    if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.task == 'catalog' || inputs.task == 'schedules'
+    if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.task == 'catalog' || inputs.task == 'schedules' || inputs.task == 'refresh'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     concurrency: nursing-transfer-catalog
@@ -100,8 +103,15 @@ jobs:
               print(f'due={str(due).lower()}', file=output)
           PY
       - run: pip install -r requirements.txt
+      - name: Apply reviewed admissions records
+        run: python scripts/update.py --offline
+      - name: Verify and refresh published nursing guidelines
+        id: guidelines
+        timeout-minutes: 3
+        continue-on-error: true
+        run: python scripts/refresh_guidelines.py
       - name: Verify and refresh nursing schedules
-        if: github.event_name == 'push' || inputs.task == 'schedules' || github.event.schedule == '7,22,37,52 * * * *'
+        if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.task == 'schedules' || inputs.task == 'refresh'
         id: schedule_refresh
         timeout-minutes: 4
         continue-on-error: true
@@ -113,23 +123,22 @@ jobs:
         continue-on-error: true
         run: python scripts/update.py --deep
       - name: Verify catalog consistency
-        if: github.event_name == 'push' || steps.catalog.outputs.due == 'true'
         run: python scripts/audit.py
       - name: Publish verified changes and collection status
+        id: publication
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/data
+          echo 'changed=false' >> "$GITHUB_OUTPUT"
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh verified admissions data and record collection status'
             git pull --rebase origin main
             git push origin HEAD:main
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
-      - name: Surface collection failures
-        if: steps.schedule_refresh.outcome == 'failure' || steps.collection.outcome == 'failure'
-        run: exit 1
       - name: Verify the latest collection on the public site
-        if: github.event_name == 'push' || steps.catalog.outputs.due == 'true'
+        if: github.event_name == 'push' || steps.publication.outputs.changed == 'true'
         run: |
           python - <<'PY'
           import json, time
@@ -157,6 +166,7 @@ jobs:
                   if ('id="campusMapPanel"' in page.text
                       and reviewed_seats(public) == reviewed_seats(browser_catalog) == reviewed_seats(expected) and location_count == sum(bool(s.get('nursingLocation')) for s in expected['schools'])
                       and public.get('crawl') == browser_catalog.get('crawl') == expected.get('crawl')
+                      and public.get('guidelineMonitor') == browser_catalog.get('guidelineMonitor') == expected.get('guidelineMonitor')
                       and all(schedules.get(school, {}).get('schedule') == record['schedule'] for school, record in expected_schedules.items())):
                       print('Public site verified:', location_count, 'campus locations and sources for', ', '.join(schedules), 'catalog checked', public.get('crawl', {}).get('checked'))
                       break
@@ -166,3 +176,6 @@ jobs:
           else:
               raise SystemExit('The expected catalog and map did not appear on the public URL within the verification window')
           PY
+      - name: Surface collection failures
+        if: always() && (steps.guidelines.outcome == 'failure' || steps.schedule_refresh.outcome == 'failure' || steps.collection.outcome == 'failure')
+        run: exit 1

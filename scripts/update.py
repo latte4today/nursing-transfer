@@ -99,9 +99,22 @@ def spreadsheet_evidence(b,legacy=False):
  return out
 
 
+def attachment_extension(url):
+ parts=up.urlsplit(url)
+ filenames=[parts.path]
+ if parts.path.endswith('/download.do'):
+  params=up.parse_qs(parts.query)
+  filenames.extend(params.get(key,[''])[0] for key in ('ofn','sfn'))
+ for filename in filenames:
+  match=re.search(r'\.(pdf|xlsx?)$',filename,re.I)
+  if match:return match[1].lower()
+ return None
+
+
 def extract_attachment(url):
- if re.search(r'\.xls[x]?(?:$|[?#])',url,re.I):
-  b,_,_=get(url);return spreadsheet_evidence(b,bool(re.search(r'\.xls(?:$|[?#])',url,re.I)))
+ extension=attachment_extension(url)
+ if extension in ('xls','xlsx'):
+  b,_,_=get(url);return spreadsheet_evidence(b,extension=='xls')
  return extract_pdf(url)
 
 
@@ -144,16 +157,24 @@ def pdf_quota(url,expected_year):
 
 
 def notice_links(soup,base):
- """Yield public notice links from both standard anchors and the Chung-Ang board."""
+ """Resolve direct links and public posts opened by supported admissions boards."""
  parsed=up.urlsplit(base)
  menu=up.parse_qs(parsed.query).get('menuurl', [''])[0]
+ catholic=parsed.hostname=='ipsi.catholic.ac.kr' and parsed.path=='/submenu.do'
+ detail=soup.select_one('form[action="/detail.do"]') if catholic else None
+ category=detail.select_one('input[name="categoryid"]') if detail else None
+ page=detail.select_one('input[name="pageNo"]') if detail else None
  for anchor in soup.select('a[href]'):
   title=' '.join(' '.join(anchor.stripped_strings).split()) or anchor.get('title','')
   href=anchor['href']
-  if parsed.hostname=='admission.cau.ac.kr' and parsed.path=='/submenu.do' and menu and href=='javascript:':
+  if parsed.hostname in ('admission.cau.ac.kr','ipsi.catholic.ac.kr') and parsed.path=='/submenu.do' and menu and href=='javascript:':
    public=re.fullmatch(r"pop_pass_open\('([0-9]+)'\s*,\s*'N'\);?", anchor.get('onclick','').strip())
    if public:
-    href='/detail.do?'+up.urlencode({'board_seq':public[1],'menuurl':menu,'pageNo':1})
+    query={'board_seq':public[1],'menuurl':menu,'pageNo':page.get('value','1') if page else 1}
+    if catholic:
+     if not category or not category.get('value','').isdigit():continue
+     query.update(categoryid=category['value'],userpwd='')
+    href='/detail.do?'+up.urlencode(query)
   yield title,up.urljoin(base,href)
 
 
@@ -170,29 +191,35 @@ def collect_school(s,year,deep=False):
   try:
    b,final,_=get(start); soup=BeautifulSoup(b,'html.parser',from_encoding=None)
    if not official(final,domain):raise ValueError('unexpected redirect')
+   found=False
    for title,href in notice_links(soup,final):
     y=year_of(title)
     if not official(href,domain) or not useful(title) or len(title)>300:continue
+    found=True
     c={'school':sid,'title':title,'url':href,'year':y,'checked':CHECK,'kind':'공식 공지','official':True}
-    if deep and re.search(r'\.(?:pdf|xlsx?)(?:$|[?#])',href,re.I):
+    if deep and attachment_extension(href):
      try:
       c['evidence']=extract_attachment(href);c['snippet']=evidence_summary(c['evidence'])
      except Exception as e:c['snippet']='PDF 추출 실패: '+type(e).__name__
     candidates.append(c)
+   if not found:errors.append(f'{sid} 공식 공지: 편입 공지 링크 미인식')
    if deep:
-    for c in [x for x in candidates if x.get('official') and re.search(r'모집요강|입시결과|입학결과|성적|커트라인',x['title'])][:5]:
-     if re.search(r'\.(?:pdf|xlsx?)(?:$|[?#])',c['url'],re.I):continue
+    details=[x for x in candidates if x.get('official') and not attachment_extension(x['url']) and re.search(r'모집\s*요강|입시결과|입학결과|성적|커트라인',x['title'])]
+    for c in sorted(details,key=lambda x:x.get('year')==year,reverse=True)[:5]:
      try:
       bb,fu,_=get(c['url']);
       if not official(fu,domain):continue
       page=BeautifulSoup(bb,'html.parser')
       for a in page.select('a[href]'):
        href=up.urljoin(fu,a['href']);title=' '.join(a.stripped_strings)
-       if not official(href,domain) or not re.search(r'\.(?:pdf|xlsx?)(?:$|[?#])',href,re.I):continue
+       if not official(href,domain) or not attachment_extension(href):continue
        if not re.search('편입|모집요강|입시결과|입학결과|성적|결과|다운로드|첨부',title+' '+href):continue
-       evidence=extract_attachment(href)
+       try:evidence=extract_attachment(href)
+       except Exception as e:
+        errors.append(f'{sid} 첨부 자료: {type(e).__name__}')
+        continue
        candidates.append(dict(c,title=c['title']+' · 첨부 자료',url=href,evidence=evidence,snippet=evidence_summary(evidence)))
-     except Exception:pass
+     except Exception as e:errors.append(f'{sid} 공지 상세: {type(e).__name__}')
   except Exception as e:errors.append(f'{sid} 공식 공지: {type(e).__name__}')
  # Official website icon (not necessarily the university emblem).
  if domain and not s.get('logo'):
@@ -206,7 +233,7 @@ def collect_school(s,year,deep=False):
   except Exception:pass
  # Only simple, unambiguous official PDF tables are eligible for a provisional count.
  if deep and '(' not in s['name']:
-  for c in [x for x in candidates if x.get('official') and x.get('year') and re.search(r'\.pdf(?:$|[?#])',x['url'],re.I) and '모집요강' in x['title'] and not re.search('예정|계획|추가|변경|정정',x['title'])][:3]:
+  for c in [x for x in candidates if x.get('official') and x.get('year') and attachment_extension(x['url'])=='pdf' and re.search(r'모집\s*요강',x['title']) and not re.search('예정|계획|추가|변경|정정',x['title'])][:3]:
    try:
     q=pdf_quota(c['url'],c['year'])
     if q is not None:c['provisionalSeats']=q[0];c['provisionalPage']=q[1]

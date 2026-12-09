@@ -143,6 +143,39 @@
     "sourceSection": "2026학년도 편입학"
   },
   {
+    "school": "가톨릭대",
+    "year": 2027,
+    "seats": 4,
+    "source": "https://ipsi.catholic.ac.kr/file/download.do?sfn=20261201091631216_2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EA%B2%8C%EC%8B%9C%EC%9A%A9(%EC%B5%9C%EC%A2%85).pdf&ofn=2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EA%B2%8C%EC%8B%9C%EC%9A%A9(%EC%B5%9C%EC%A2%85).pdf#page=5",
+    "officialListing": "https://ipsi.catholic.ac.kr/detail.do?board_seq=39115&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
+    "sourcePage": 5,
+    "sourcePrintedPage": 3,
+    "sourceSection": "Ⅲ. 전형별 모집인원",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "evidence": "성의교정 간호학과 정원 내 일반편입 4명. 영어 필답고사 50%, 전적대학 성적 50%를 일괄 합산.",
+    "checked": "2026-12-09",
+    "schoolName": "가톨릭대학교",
+    "campus": "성의교정",
+    "track": "정원 내 일반편입",
+    "methods": ["편입영어", "학점"],
+    "eligibility": "동일전공",
+    "eligibilityNote": "기본 간호학 이론·실습 학점 이수 필수. 국내외 4년제 또는 지정 국내 4년제 전문대학 간호학과에서 2학년(정규 4학기) 이상 수료 및 65학점 이상 취득(예정) 등의 요건을 충족해야 합니다. 3년제 전문대학 간호학과 졸업(예정)자는 지원할 수 없습니다.",
+    "nursingStudent": true,
+    "scheduleSource": "https://ipsi.catholic.ac.kr/detail.do?board_seq=39115&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
+    "scheduleChecked": "2026-12-09",
+    "schedule": {
+      "원서접수": "2026-12-08 10:00 ~ 2026-12-10 18:00",
+      "필기고사": "2027-01-10 10:00 ~ 11:30",
+      "서류 제출": "2027-01-15 ~ 2027-01-19",
+      "합격자 발표": "2027-02-05 16:00",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12 16:00"
+    },
+    "scheduleNotes": {
+      "필기고사": "성의교정 지정고사장, 시작 30분 전 입실 완료",
+      "서류 제출": "지원자 전원 등기우편 제출. 국내 우편은 1월 19일 소인까지, 국외 발송은 1월 22일 도착까지 인정."
+    }
+  },
+  {
     "school": "강서대",
     "year": 2024,
     "seats": 2,
