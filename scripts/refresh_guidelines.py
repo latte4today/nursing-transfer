@@ -128,7 +128,7 @@ def refresh_catholic(data):
 
 
 EXCLUDED = re.compile('외국인|재외국민|수시|정시|연계교육|반도체|군위탁|재직자|기본계획|시행계획|사전|예정|추가모집|지원자격변경')
-GUIDE = re.compile(r'편입(?:학|생)?(?:전형|모집)?모집요강')
+GUIDE = re.compile(r'편입(?:학|생)?(?:\(일반[·/ㆍ]학사\))?(?:전형|모집)?모집요강')
 PDF_LIMIT = 40 * 1024 * 1024
 
 
@@ -172,13 +172,15 @@ def pdf_links(page, final, domain):
                 href = match[1]
         url = up.urljoin(final, href)
         parts = up.urlsplit(url)
+        daegu_attachment = parts.hostname == 'ipsi.daegu.ac.kr' and parts.path.startswith('/attach/') and '모집요강' in title
         if parts.path.endswith('/pdfjs-dist/web/viewer.html') and public_url(url, domain):
             files = up.parse_qs(parts.query).get('file', [])
             if len(files) == 1:
                 url = up.urljoin(final, files[0])
         pdf_label = re.search(r'\.pdf(?:\s|\(|$)', title, re.I)
         if not href or not public_url(url, domain) or not (
-                attachment_extension(url) == 'pdf' or (pdf_label and 'download' in url.lower())):
+                attachment_extension(url) == 'pdf' or daegu_attachment or
+                (pdf_label and re.search(r'filedown|download', url, re.I))):
             continue
         label = compact(title + up.unquote_plus(url))
         if EXCLUDED.search(label) or re.search('서식|견본|샘플|작성예시|장학금|scholarship', label, re.I):
@@ -350,7 +352,8 @@ def collect_generic(school, year):
             pdf, source = fetch_guide(item['url'], domain, year)
             if not pdf:
                 continue
-            if 'kboard-file-download-nonce' in up.parse_qs(up.urlsplit(source).query):
+            params = up.parse_qs(up.urlsplit(source).query)
+            if 'kboard-file-download-nonce' in params or 'nonce' in params:
                 continue
             item['attachment'] = source
             if identity := QUOTA_DOCUMENTS.get(school['id']):
@@ -372,6 +375,9 @@ def collect_generic(school, year):
                 if not pdf:
                     continue
                 item = {'title': f'{year}학년도 편입학 모집요강', 'url':url, 'attachment':source}
+                params = up.parse_qs(up.urlsplit(source).query)
+                if 'kboard-file-download-nonce' in params or 'nonce' in params:
+                    item.pop('attachment')
                 if items:
                     # A guide page may lag behind a newer correction on the board.
                     items[0]['reference'] = url

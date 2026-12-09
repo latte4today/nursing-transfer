@@ -1,5 +1,62 @@
 [
   {
+    "school": "대구대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자 원칙",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "period": "2026-12-08 ~ 2026-12-11 17:00",
+        "source": "https://ipsi.daegu.ac.kr/attach/f5f0e06fdde97ab2fb3ee7a14bd1cebf/587774e0d60cd1d61991b32e4b6ad2d4#page=22"
+      },
+      {
+        "stage": "온라인 제출이 어려운 지원자",
+        "method": "등기우편 또는 방문",
+        "period": "2026-12-08 ~ 2026-12-18 17:00",
+        "source": "https://ipsi.daegu.ac.kr/attach/f5f0e06fdde97ab2fb3ee7a14bd1cebf/587774e0d60cd1d61991b32e4b6ad2d4#page=22"
+      }
+    ]
+  },
+  {
+    "school": "전남대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "등기우편·택배 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "12월 17일 18시까지 전남대학교 입학과에 도착해야 합니다.",
+        "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=download&fileCode=2593856#page=4"
+      }
+    ]
+  },
+  {
+    "school": "예수대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "등기우편 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "우편은 1월 15일 17시 도착 기준입니다. 방문은 토요일·일요일·공휴일을 제외합니다.",
+        "source": "https://jesus.ac.kr/enter/filedown.php?menu=190&no=12960#page=3"
+      }
+    ]
+  },
+  {
+    "school": "위덕대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "온라인 원서 접수자",
+        "method": "등기우편",
+        "scheduleKey": "서류 제출",
+        "note": "12월 17일 우편 소인까지 인정합니다. 우편으로 원서 자체를 접수하는 경우는 같은 날 도착 기준입니다.",
+        "source": "https://ipsi.uu.ac.kr/bbs/board.php?bo_table=notice_2024&wr_id=550"
+      }
+    ]
+  },
+  {
     "school": "경성대",
     "year": 2027,
     "instructions": [
