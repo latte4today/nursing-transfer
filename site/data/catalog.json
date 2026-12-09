@@ -1141,7 +1141,7 @@
       "catalogStatus": "인증 명단 미대조 · 운영 여부 확인 필요",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "knou.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1161,7 +1161,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.knou.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "삼육보건대",
@@ -1171,7 +1173,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "shu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1193,7 +1195,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.shu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "서울여자간호대",
@@ -1203,7 +1207,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "snjc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1225,7 +1229,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.snjc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "서일대",
@@ -1235,7 +1241,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "seoil.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1258,7 +1264,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.seoil.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대진대",
@@ -1661,7 +1669,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hsmu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1683,7 +1691,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hsmu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경민대",
@@ -1693,7 +1703,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kyungmin.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1715,7 +1725,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kyungmin.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경복대",
@@ -1725,7 +1737,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kbu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1738,7 +1750,9 @@
         98
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kbu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "국제대",
@@ -1748,7 +1762,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kookje.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1762,7 +1776,9 @@
         12
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kookje.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동남보건대",
@@ -1816,7 +1832,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "doowon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1829,7 +1845,9 @@
         73
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.doowon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "두원공과대(파주)",
@@ -1839,7 +1857,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "doowon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1852,7 +1870,9 @@
         72
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.doowon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "부천대",
@@ -1862,7 +1882,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "bc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1884,7 +1904,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.bc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "서영대(파주)",
@@ -1926,7 +1948,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "seojeong.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1948,7 +1970,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.seojeong.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "수원과학대",
@@ -1958,7 +1982,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ssc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -1980,7 +2004,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ssc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "수원여대",
@@ -1990,7 +2016,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "swc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2012,7 +2038,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.swc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "안산대",
@@ -2022,7 +2050,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ansan.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2044,7 +2072,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ansan.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "여주대",
@@ -2054,7 +2084,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "yit.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2076,7 +2106,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.yit.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "용인예술과학대",
@@ -2086,7 +2118,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ysc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2108,7 +2140,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ysc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "가천대",
@@ -2294,8 +2328,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "iccu.ac.kr",
+      "noticeUrl": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "logo": "",
       "history": {},
       "methods": [],
@@ -2316,7 +2350,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.iccu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "인하대",
@@ -2429,7 +2465,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "jeiu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2451,7 +2487,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.jeiu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경성대",
@@ -2461,7 +2499,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ks.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2474,7 +2512,9 @@
         209
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ks.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "고신대",
@@ -2511,7 +2551,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "pknu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2524,7 +2564,9 @@
         194
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.pknu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동명대",
@@ -2534,8 +2576,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "tu.ac.kr",
+      "noticeUrl": "https://www.tu.ac.kr/iphak/sub02_03.do?mode=list&srCategoryId=26&srSearchVal=&articleLimit=10",
       "logo": "",
       "history": {},
       "methods": [],
@@ -2556,7 +2598,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.tu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동서대",
@@ -2566,7 +2610,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dongseo.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2588,7 +2632,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dongseo.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동아대",
@@ -2667,7 +2713,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "deu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2680,7 +2726,9 @@
         172
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.deu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "부산가톨릭대",
@@ -2690,7 +2738,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "cup.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2703,7 +2751,9 @@
         168
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.cup.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "신라대",
@@ -2713,7 +2763,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "silla.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2743,7 +2793,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.silla.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "인제대(부산)",
@@ -2797,7 +2849,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kit.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2810,7 +2862,9 @@
         100
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kit.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대동대",
@@ -2820,7 +2874,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "daedong.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2842,7 +2896,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.daedong.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동의과학대",
@@ -2852,7 +2908,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dit.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2865,7 +2921,9 @@
         74
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dit.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "부산과학기술대",
@@ -2875,7 +2933,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "bist.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2888,7 +2946,9 @@
         67
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://bist.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "부산여대",
@@ -2898,7 +2958,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "bwc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2920,7 +2980,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.bwc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "부산보건대",
@@ -2930,7 +2992,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "bhu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -2952,7 +3014,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.bhu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경북대",
@@ -3088,7 +3152,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kmcu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3101,7 +3165,9 @@
         93
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kmcu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대구과학대",
@@ -3111,7 +3177,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "tsu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3124,7 +3190,9 @@
         84
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.tsu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대구보건대",
@@ -3134,7 +3202,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dhc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3156,7 +3224,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dhc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "수성대",
@@ -3166,7 +3236,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "sc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3188,7 +3258,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.sc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "영남이공대",
@@ -3198,7 +3270,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ync.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3220,7 +3292,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ync.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "영진전문대",
@@ -3230,7 +3304,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "yju.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3252,7 +3326,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.yju.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "건양대",
@@ -3290,7 +3366,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dju.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3303,7 +3379,9 @@
         180
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dju.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "배재대",
@@ -3313,7 +3391,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "pcu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3326,7 +3404,9 @@
         170
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.pcu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "우송대",
@@ -3336,7 +3416,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "wsu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3366,7 +3446,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.wsu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "충남대",
@@ -3412,7 +3494,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hannam.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3434,7 +3516,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hannam.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대전과학기술대",
@@ -3444,7 +3528,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dst.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3457,7 +3541,9 @@
         80
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dst.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대전보건대",
@@ -3467,7 +3553,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hit.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3480,7 +3566,9 @@
         79
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hit.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "우송정보대",
@@ -3490,7 +3578,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "wsi.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3513,7 +3601,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.wsi.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "울산대",
@@ -3584,7 +3674,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "uc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3606,7 +3696,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.uc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "춘해보건대",
@@ -3616,7 +3708,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ch.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3638,7 +3730,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ch.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "광주대",
@@ -3648,8 +3742,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "gwangju.ac.kr",
+      "noticeUrl": "https://iphak.gwangju.ac.kr/?d=transfer02&src_category=12",
       "logo": "",
       "history": {},
       "methods": [],
@@ -3661,7 +3755,9 @@
         201
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gwangju.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "광주여대",
@@ -3671,7 +3767,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kwu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3684,7 +3780,9 @@
         200
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kwu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "남부대",
@@ -3694,7 +3792,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "nambu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3707,7 +3805,9 @@
         186
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.nambu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "송원대",
@@ -3717,7 +3817,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "songwon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -3747,7 +3847,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.songwon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "전남대",
@@ -4094,7 +4196,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ghu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4107,7 +4209,9 @@
         92
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ghu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "기독간호대",
@@ -4117,7 +4221,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ccn.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4130,7 +4234,9 @@
         87
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://ccn.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동강대",
@@ -4140,7 +4246,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dkc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4153,7 +4259,9 @@
         78
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dkc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "서영대(광주)",
@@ -4163,7 +4271,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "seoyeong.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4185,7 +4293,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.seoyeong.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "조선간호대",
@@ -4195,7 +4305,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "cnc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4217,7 +4327,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.cnc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "가톨릭관동대",
@@ -4379,7 +4491,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kduniv.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4392,7 +4504,9 @@
         212
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kduniv.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "상지대",
@@ -4402,7 +4516,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "sangji.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4432,7 +4546,9 @@
           "학과상태명": "폐과"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.sangji.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "연세대(미래)",
@@ -4602,7 +4718,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "gyu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4615,7 +4731,9 @@
         103
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gyu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "세경대",
@@ -4625,7 +4743,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "saekyung.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4648,7 +4766,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.saekyung.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "송곡대",
@@ -4658,7 +4778,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "songgok.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4681,7 +4801,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.songgok.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "송호대",
@@ -4691,7 +4813,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "songho.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4714,7 +4836,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.songho.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "한림성심대",
@@ -4724,7 +4848,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hsc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4746,7 +4870,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hsc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "가톨릭꽃동네대",
@@ -4756,7 +4882,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kkot.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4769,7 +4895,9 @@
         222
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kkot.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "건국대(글로컬)",
@@ -4908,7 +5036,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ut.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4921,7 +5049,9 @@
         190
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ut.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "극동대",
@@ -4931,7 +5061,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kdu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4944,7 +5074,9 @@
         189
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kdu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "세명대",
@@ -4954,7 +5086,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "semyung.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -4976,7 +5108,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.semyung.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "유원대",
@@ -4986,8 +5120,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "u1.ac.kr",
+      "noticeUrl": "https://www.u1.ac.kr/ipsi/main.do#tab01",
       "logo": "",
       "history": {},
       "methods": [],
@@ -5008,7 +5142,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.u1.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "중원대",
@@ -5018,7 +5154,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "jwu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5048,7 +5184,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.jwu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "청주대",
@@ -5058,7 +5196,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "cju.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5088,7 +5226,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.cju.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "충북대",
@@ -5159,7 +5299,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "gangdong.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5173,7 +5313,9 @@
         16
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gangdong.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대원대",
@@ -5183,7 +5325,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "daewon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5196,7 +5338,9 @@
         81
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.daewon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "충북보건과학대",
@@ -5206,7 +5350,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "chsu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5228,7 +5372,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.chsu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "충청대",
@@ -5238,7 +5384,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ok.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5260,7 +5406,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ok.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "공주대",
@@ -5309,7 +5457,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kornu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5322,7 +5470,9 @@
         187
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kornu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "남서울대",
@@ -5332,7 +5482,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "nsu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5345,7 +5495,9 @@
         185
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.nsu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "단국대(천안)",
@@ -5435,7 +5587,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "bu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5457,7 +5609,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.bu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "선문대",
@@ -5467,7 +5621,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "sunmoon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5489,7 +5643,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.sunmoon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "순천향대",
@@ -5535,7 +5691,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "joongbu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5557,7 +5713,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.joongbu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "청운대",
@@ -5567,7 +5725,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "chungwoon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5589,7 +5747,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.chungwoon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "한서대",
@@ -5599,7 +5759,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hanseo.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5621,7 +5781,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hanseo.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "호서대",
@@ -5631,7 +5793,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hoseo.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5661,7 +5823,9 @@
           "학과상태명": "변경"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hoseo.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "백석문화대",
@@ -5671,7 +5835,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "bscu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5693,7 +5857,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.bscu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "신성대",
@@ -5703,7 +5869,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "shinsung.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5725,7 +5891,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.shinsung.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "혜전대",
@@ -5735,7 +5903,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hj.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5757,7 +5925,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hj.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "국립군산대",
@@ -5767,7 +5937,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kunsan.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5780,7 +5950,9 @@
         196
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kunsan.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "우석대",
@@ -5790,7 +5962,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "woosuk.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -5812,7 +5984,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.woosuk.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "원광대",
@@ -5858,8 +6032,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "jesus.ac.kr",
+      "noticeUrl": "https://jesus.ac.kr/enter/?menu=190",
       "logo": "",
       "history": {},
       "methods": [],
@@ -5880,7 +6054,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.jesus.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "전북대",
@@ -6054,7 +6230,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hanil.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6076,7 +6252,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hanil.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "호원대",
@@ -6086,7 +6264,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "howon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6116,7 +6294,9 @@
           "학과상태명": "폐과"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.howon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "군산간호대",
@@ -6126,7 +6306,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kcn.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6139,7 +6319,9 @@
         89
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kcn.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "군장대",
@@ -6149,7 +6331,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kunjang.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6163,7 +6345,9 @@
         11
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kunjang.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "전북과학대",
@@ -6215,7 +6399,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "jvision.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6245,7 +6429,9 @@
           "학과상태명": "폐과"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.jvision.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "국립목포대",
@@ -6255,7 +6441,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "mokpo.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6268,7 +6454,9 @@
         195
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.mokpo.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "국립순천대",
@@ -6278,7 +6466,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "scnu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6291,7 +6479,9 @@
         193
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.scnu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동신대",
@@ -6301,7 +6491,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dsu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6323,7 +6513,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dsu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "목포가톨릭대",
@@ -6333,8 +6525,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "mcu.ac.kr",
+      "noticeUrl": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
       "logo": "",
       "history": {},
       "methods": [],
@@ -6355,7 +6547,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.mcu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "세한대",
@@ -6365,7 +6559,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "sehan.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6387,7 +6581,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.sehan.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "초당대",
@@ -6397,7 +6593,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "cdu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6427,7 +6623,9 @@
           "학과상태명": "폐과"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.cdu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "광양보건대",
@@ -6437,7 +6635,7 @@
       "catalogStatus": "인증 명단 과거 항목 · 운영 여부 확인 필요",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "gy.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6450,7 +6648,9 @@
         13
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gy.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동아보건대",
@@ -6460,7 +6660,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "duh.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6473,7 +6673,9 @@
         76
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.duh.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "목포과학대",
@@ -6483,7 +6685,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "msu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6505,7 +6707,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.msu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "순천제일대",
@@ -6515,7 +6719,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "suncheon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6537,7 +6741,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.suncheon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "전남과학대",
@@ -6547,7 +6753,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "cntu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6569,7 +6775,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.cntu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "청암대",
@@ -6579,8 +6787,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "ca.ac.kr",
+      "noticeUrl": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56",
       "logo": "",
       "history": {},
       "methods": [],
@@ -6601,7 +6809,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://ca.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "한영대",
@@ -6611,7 +6821,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hanyeong.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6634,7 +6844,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hanyeong.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경운대",
@@ -6684,7 +6896,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kiu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6697,7 +6909,9 @@
         207
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kiu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "국립경국대",
@@ -6707,7 +6921,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "andong.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6720,7 +6934,9 @@
         198
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.andong.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "김천대",
@@ -6730,7 +6946,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "gimcheon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6743,7 +6959,9 @@
         188
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gimcheon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대구한의대",
@@ -6753,7 +6971,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dhu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6775,7 +6993,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dhu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동국대(WISE)",
@@ -6812,7 +7032,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dyu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6825,7 +7045,9 @@
         173
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dyu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "신경주대",
@@ -6835,7 +7057,7 @@
       "catalogStatus": "인증 명단 미대조 · 운영 여부 확인 필요",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "sgu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6863,7 +7085,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://sgu.ac.kr/ko/main.php",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "위덕대",
@@ -6873,7 +7097,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "uu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6895,7 +7119,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.uu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "영남대",
@@ -6931,7 +7157,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "csj.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6944,7 +7170,9 @@
         105
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.csj.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경북과학대",
@@ -6954,7 +7182,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kbsu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6967,7 +7195,9 @@
         97
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kbsu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경북보건대",
@@ -6977,7 +7207,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "gch.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -6990,7 +7220,9 @@
         96
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gch.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경북전문대",
@@ -7000,7 +7232,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kbc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7013,7 +7245,9 @@
         95
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kbc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "구미대",
@@ -7023,7 +7257,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "gumi.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7036,7 +7270,9 @@
         91
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gumi.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "문경대",
@@ -7046,7 +7282,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "mkc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7059,7 +7295,9 @@
         69
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.mkc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "선린대",
@@ -7069,7 +7307,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "sunlin.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7091,7 +7329,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.sunlin.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "안동과학대",
@@ -7101,7 +7341,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "asc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7123,7 +7363,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.asc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "영남외국어대",
@@ -7133,7 +7375,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "yflc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7156,7 +7398,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.yflc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "포항대",
@@ -7166,7 +7410,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "pohang.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7189,7 +7433,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.pohang.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "호산대",
@@ -7199,7 +7445,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "hosan.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7221,7 +7467,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.hosan.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "가야대",
@@ -7231,7 +7479,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "kaya.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7253,7 +7501,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kaya.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경남대",
@@ -7263,8 +7513,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "kyungnam.ac.kr",
+      "noticeUrl": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2",
       "logo": "",
       "history": {},
       "methods": [],
@@ -7276,7 +7526,9 @@
         213
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.kyungnam.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경상국립대",
@@ -7313,7 +7565,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "changwon.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7326,7 +7578,9 @@
         191
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.changwon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "부산대",
@@ -7484,7 +7738,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "ysu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7514,7 +7768,9 @@
           "학과상태명": "폐과"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.ysu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "인제대(김해)",
@@ -7560,7 +7816,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "koje.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7582,7 +7838,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.koje.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "경남도립거창대",
@@ -7618,7 +7876,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "gimhae.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7631,7 +7889,9 @@
         86
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.gimhae.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "동원과학기술대",
@@ -7641,7 +7901,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "dist.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7654,7 +7914,9 @@
         75
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.dist.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "마산대",
@@ -7664,8 +7926,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
-      "noticeUrl": "",
+      "domain": "masan.ac.kr",
+      "noticeUrl": "https://www.masan.ac.kr/info/CMS/Board/Board.do?mCode=MN058",
       "logo": "",
       "history": {},
       "methods": [],
@@ -7686,7 +7948,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.masan.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "진주보건대",
@@ -7696,7 +7960,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "jhc.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7718,7 +7982,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.jhc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "창원문성대",
@@ -7728,7 +7994,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "cmu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7751,7 +8017,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.cmu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "제주대",
@@ -7797,7 +8065,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "jtu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7819,7 +8087,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.jtu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "제주한라대",
@@ -7829,7 +8099,7 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "chu.ac.kr",
       "noticeUrl": "",
       "logo": "",
       "history": {},
@@ -7851,7 +8121,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.chu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "국군간호사관학교",
@@ -7884,7 +8156,7 @@
       "type": "대학교",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "changwon.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -7901,7 +8173,9 @@
       "departmentEvidence": [],
       "legacyHistory": {},
       "rosterNote": "통합 전 기관명. 현재 국립창원대 거창캠퍼스로 확인.",
-      "rosterNoteSource": "https://www.changwon.ac.kr/ipsi/na/ntt/selectNttInfo.do?mi=4245&nttSn=1370128"
+      "rosterNoteSource": "https://www.changwon.ac.kr/ipsi/na/ntt/selectNttInfo.do?mi=4245&nttSn=1370128",
+      "universityHomepage": "https://www.changwon.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "상명대(천안)",
@@ -7910,7 +8184,7 @@
       "type": "대학교",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "smuc.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -7934,7 +8208,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.smuc.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "창신대",
@@ -7943,7 +8219,7 @@
       "type": "대학교",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "cs.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -7975,7 +8251,9 @@
           "학과상태명": "기존"
         }
       ],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.cs.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "대경대(경산)",
@@ -7984,7 +8262,7 @@
       "type": "전문대학",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "tk.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -7999,7 +8277,9 @@
         85
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.tk.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "신구대",
@@ -8008,7 +8288,7 @@
       "type": "전문대학",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "shingu.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -8023,7 +8303,9 @@
         48
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.shingu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "연성대",
@@ -8032,7 +8314,7 @@
       "type": "전문대학",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "yeonsung.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -8047,7 +8329,9 @@
         43
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.yeonsung.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "원광보건대",
@@ -8056,7 +8340,7 @@
       "type": "전문대학",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "wu.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -8071,7 +8355,9 @@
         36
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.wu.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     },
     {
       "id": "유한대",
@@ -8080,7 +8366,7 @@
       "type": "전문대학",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "",
+      "domain": "yuhan.ac.kr",
       "logo": "",
       "noticeUrl": "",
       "history": {},
@@ -8095,7 +8381,9 @@
         35
       ],
       "departmentEvidence": [],
-      "legacyHistory": {}
+      "legacyHistory": {},
+      "universityHomepage": "https://www.yuhan.ac.kr/",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
     }
   ],
   "news": [
@@ -11892,7 +12180,16 @@
       "건국대(글로컬)": "모집인원 확인 필요",
       "단국대(천안)": "모집인원 확인 필요",
       "전주대": "모집인원 확인 필요",
-      "전북과학대": "공지 링크 미인식"
+      "전북과학대": "공지 링크 미인식",
+      "인천가톨릭대": "모집인원 확인 필요",
+      "동명대": "새 모집요강 미감지",
+      "광주대": "모집인원 확인 필요",
+      "유원대": "입학처 접속 실패",
+      "예수대": "입학처 접속 실패",
+      "목포가톨릭대": "새 모집요강 미감지",
+      "청암대": "입학처 접속 실패",
+      "경남대": "새 모집요강 미감지",
+      "마산대": "새 모집요강 미감지"
     }
   },
   "officialGuidelines": {
@@ -11932,7 +12229,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2175",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2176",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -11974,6 +12271,16 @@
       "전주대": {
         "title": "2027학년도 편입 모집요강 공지",
         "url": "https://www.jj.ac.kr/iphak/assistant/notice.do?mode=view&articleNo=536246&article.offset=0&articleLimit=10",
+        "status": "모집인원 확인 필요"
+      },
+      "인천가톨릭대": {
+        "title": "2027학년도 편입학 모집요강 안내",
+        "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=458&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
+        "status": "모집인원 확인 필요"
+      },
+      "광주대": {
+        "title": "[공지] 2027학년도 편입학 모집요강 안내",
+        "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=3005",
         "status": "모집인원 확인 필요"
       }
     }
