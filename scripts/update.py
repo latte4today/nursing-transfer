@@ -375,10 +375,30 @@ def apply_results(d):
   records[:]=[a for a in records if key(a)!=key(row)]+[row]
 
 
+def apply_submissions(data):
+ """Publish verified submission instructions independently of the seat count."""
+ path=ROOT/'reviewed_submissions.json'
+ if not path.exists():return
+ schools={school['id']:school for school in data['schools']}
+ by_year={}
+ for row in json.loads(path.read_text(encoding='utf-8')):
+  sid,year=row['school'],str(row['year'])
+  school=schools[sid]
+  entries=by_year.setdefault(year,{})
+  if sid in entries:raise ValueError(f'Duplicate submission review: {sid} {year}')
+  instructions=row['instructions']
+  if not instructions or any(not item.get('stage') or not item.get('method') or
+                             not item.get('source','').startswith('https://') or
+                             not official(item['source'],school.get('domain','')) for item in instructions):
+   raise ValueError(f'Invalid submission review: {sid} {year}')
+  entries[sid]=instructions
+ data['documentSubmissions']=by_year
+
+
 def main():
  p=argparse.ArgumentParser();p.add_argument('--catalog-csv');p.add_argument('--school-csv');p.add_argument('--deep',action='store_true');p.add_argument('--all',action='store_true');p.add_argument('--offline',action='store_true');args=p.parse_args()
  if args.catalog_csv:import_catalog(args.catalog_csv,args.school_csv)
- d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));apply_school_directory(d);apply_review(d);apply_results(d)
+ d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));apply_school_directory(d);apply_review(d);apply_results(d);apply_submissions(d)
  if args.offline:write(d);return
  # Keep the next shard in the catalog so a delayed scheduler does not skip schools.
  year=NOW.year+(NOW.month>=7);d['year']=max(d.get('year',year),year)

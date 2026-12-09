@@ -238,15 +238,15 @@
       "원서접수": "2026-12-24 ~ 2026-12-30 17:00",
       "면접": "2027-01-11",
       "합격자 발표": "2027-01-18 14:00 이후",
-      "서류 제출": "2026-12-24 ~ 2027-01-05 17:00",
-      "등록금 납부": "2027-01-19 ~ 2027-01-21 16:00",
+      "서류 제출": "2027-01-06 18:00 마감",
+      "등록금 납부": "2027-01-19 ~ 2027-01-21 14:00",
       "충원합격 발표": "2027-02-18 18:00 마감",
-      "충원합격 등록": "2027-02-19 22:00 마감"
+      "충원합격 등록": "2027-02-19"
     },
     "scheduleSource": "https://entrance.gangseo.ac.kr/template/2027pyeonip.pdf#page=5",
-    "scheduleChecked": "2026-12-03",
+    "scheduleChecked": "2026-12-10",
     "scheduleNotes": {
-      "서류 제출": "우편 또는 방문 도착 기준"
+      "서류 제출": "1차 일반편입 서류는 우편으로만 제출. 마감일 우편 소인까지 인정."
     },
     "scheduleSources": {
       "서류 제출": "https://entrance.gangseo.ac.kr/kcui/boardView?boardNum=1562&menuCode=MC0800",
@@ -693,15 +693,15 @@
       "원서접수": "2026-12-08 10:00 ~ 2026-12-13 23:00",
       "면접": "2027-01-22 13:00",
       "합격자 발표": "2027-01-29 17:00",
-      "서류 제출": "2026-12-08 10:00 ~ 2026-12-13 23:00"
+      "서류 제출": "2026-12-08 10:00 ~ 2026-12-14 17:00"
     },
     "scheduleSource": "https://admission.yonsei.ac.kr/mirae/upload/guide/20261130094551W9LYAY.PDF#page=4",
-    "scheduleChecked": "2026-12-03",
+    "scheduleChecked": "2026-12-10",
     "scheduleNotes": {
-      "서류 제출": "원서접수 기간에 지원자격 서류와 기타 서류를 온라인 업로드"
+      "서류 제출": "지원자격서류와 기타서류는 12월 14일 17시까지 업로드. 학업계획서는 12월 13일 23시까지 입력."
     },
     "scheduleSources": {
-      "서류 제출": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3208&s_code=BBS_SUBJECT&s_data=&s_page=1"
+      "서류 제출": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3213"
     }
   },
   {

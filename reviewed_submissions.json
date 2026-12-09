@@ -1,0 +1,185 @@
+[
+  {
+    "school": "가톨릭대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자 전원",
+        "method": "등기우편",
+        "scheduleKey": "서류 제출",
+        "note": "성의교정 교무팀에 보냅니다. 국내 발송은 1월 19일 소인까지, 국외 발송은 1월 22일 도착분까지 인정합니다.",
+        "source": "https://ipsi.catholic.ac.kr/detail.do?board_seq=39115&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd="
+      }
+    ]
+  },
+  {
+    "school": "강서대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "1차 일반편입 지원자",
+        "method": "우편 제출",
+        "scheduleKey": "서류 제출",
+        "note": "1월 6일 우편 소인까지 인정합니다.",
+        "source": "https://entrance.gangseo.ac.kr/template/2027pyeonip.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "school": "연세대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "1단계 필기시험 합격자",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "서류 원본을 스캔해 PDF로 올립니다. 학업계획서와 기타서류 목록표는 사이트에 직접 입력합니다.",
+        "source": "https://admission.yonsei.ac.kr/seoul/upload/guide/20261127110713ZQ7EE9.PDF#page=8"
+      },
+      {
+        "stage": "최종합격자",
+        "method": "입학처에 원본 제출",
+        "scheduleKey": "최종 원본 서류",
+        "note": "제출처는 서울캠퍼스 백주년기념관 3층 입학전형실입니다. 충원합격자는 별도 안내를 확인합니다.",
+        "source": "https://admission.yonsei.ac.kr/seoul/upload/guide/20261127110713ZQ7EE9.PDF#page=9"
+      }
+    ]
+  },
+  {
+    "school": "이화여대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "1단계 필답고사 합격자",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "증빙서류를 순서대로 스캔해 PDF 한 파일로 제출합니다. 별도 인터넷 입력 항목은 원문을 확인합니다.",
+        "source": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=10"
+      },
+      {
+        "stage": "최종 등록자",
+        "method": "원본 우편 제출",
+        "note": "국내 발송은 2월 19일 소인까지, 해외 발송은 2월 22일 도착분까지 인정합니다.",
+        "source": "https://admission.ewha.ac.kr/upload/GUIDES/20261125164435DWJL58.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "school": "중앙대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "1단계 합격자",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "필수서류와 선택서류를 구분해 각각 50MB 이내의 PDF 한 파일로 올립니다.",
+        "source": "https://admission.cau.ac.kr/file/pdfDown.pdf?ofn=%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%28%EB%94%94%EC%9E%90%EC%9D%B8%29_1130_VF.pdf&sfn=20261203024812477_1265875424a9472ebc41b53b796065f7.pdf#page=26"
+      },
+      {
+        "stage": "최종합격자",
+        "method": "원본 등기우편 제출",
+        "period": "2027-02-28 우편 접수일 기준",
+        "note": "온라인으로 제출한 서류의 원본과 합격자 유의사항에서 요구하는 원본을 보냅니다.",
+        "source": "https://admission.cau.ac.kr/file/pdfDown.pdf?ofn=%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%28%EB%94%94%EC%9E%90%EC%9D%B8%29_1130_VF.pdf&sfn=20261203024812477_1265875424a9472ebc41b53b796065f7.pdf#page=14"
+      }
+    ]
+  },
+  {
+    "school": "가천대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "모든 제출서류를 저용량 PDF 한 파일로 합쳐 올립니다.",
+        "source": "https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=25"
+      },
+      {
+        "stage": "최종 등록자 중 예정 증명서 제출자",
+        "method": "우편 또는 방문",
+        "scheduleKey": "최종 원본 서류",
+        "note": "수료·졸업·학위 취득 예정 증명서를 냈다면 확정 증명서를 입학처에 제출합니다.",
+        "source": "https://admission.gachon.ac.kr/upload/BBS0021/20261123093522349J3D.PDF#page=26"
+      }
+    ]
+  },
+  {
+    "school": "연세대(미래)",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "원서접수 사이트에 온라인 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "지원자격서류와 기타서류를 온라인으로 올립니다.",
+        "source": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3213"
+      },
+      {
+        "stage": "학업계획서",
+        "method": "원서접수 사이트에 직접 입력",
+        "period": "2026-12-08 10:00 ~ 2026-12-13 23:00",
+        "source": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3213"
+      },
+      {
+        "stage": "최종 등록자",
+        "method": "원본 등기우편 제출",
+        "period": "2027-02-19 도착 마감",
+        "note": "원서접수 사이트에서 제출서류 표지를 출력해 원본 서류와 함께 미래입학처에 보냅니다.",
+        "source": "https://admission.yonsei.ac.kr/mirae/upload/guide/20261130094551W9LYAY.PDF#page=8"
+      }
+    ]
+  },
+  {
+    "school": "건국대(글로컬)",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "이미지 파일 대신 PDF를 올립니다.",
+        "source": "https://enter.kku.ac.kr/upload_data/mojib/20261201171519_6.pdf#page=4"
+      },
+      {
+        "stage": "최종 등록자",
+        "method": "원본 등기우편 제출",
+        "scheduleKey": "최종 원본 서류",
+        "note": "원서접수 사이트의 발송용 봉투표지를 출력해 붙입니다. 마감일 우체국 소인까지 인정합니다.",
+        "source": "https://enter.kku.ac.kr/upload_data/mojib/20261201171519_6.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "school": "단국대(천안)",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자 공통서류",
+        "method": "진학사 원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "source": "https://ipsi.dankook.ac.kr/bbs/fileview.php?bbsid=juk_paper&file_seq=6967#page=53"
+      },
+      {
+        "stage": "지원자 공인영어 성적",
+        "method": "진학사 원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "공인영어 제출",
+        "note": "간호학과는 보건 유형에 해당합니다. 공인영어 성적은 공통서류보다 먼저 마감합니다.",
+        "source": "https://ipsi.dankook.ac.kr/bbs/fileview.php?bbsid=juk_paper&file_seq=6967#page=53"
+      }
+    ]
+  },
+  {
+    "school": "부산대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "등기우편",
+        "scheduleKey": "서류 제출",
+        "note": "12월 14일 소인까지 인정합니다. 장전동 부산대 입학처 편입학 담당 앞으로 보냅니다.",
+        "source": "https://go.pusan.ac.kr/down/mojib/RF%280%29_261130162045.pdf#page=4"
+      }
+    ]
+  }
+]

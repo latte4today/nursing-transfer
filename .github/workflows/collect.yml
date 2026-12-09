@@ -13,6 +13,7 @@ on:
       - scripts/update.py
       - scripts/watch.py
       - reviewed.json
+      - reviewed_submissions.json
   workflow_dispatch:
     inputs:
       task:
@@ -167,11 +168,18 @@ jobs:
                   location_count = sum(bool(s.get('nursingLocation')) for s in public['schools'])
                   def reviewed_seats(catalog):
                       return {(s['id'], year): h['seats'] for s in catalog['schools'] for year,h in s.get('history', {}).items() if h.get('status') == '공식 확인'}
+                  def submissions(catalog):
+                      return (
+                          catalog.get('documentSubmissions'),
+                          {s['id']: s['history'][year]['documentSubmissions'] for s in catalog['schools']
+                           if s.get('history', {}).get(year, {}).get('documentSubmissions')},
+                      )
                   if ('id="campusMapPanel"' in page.text
                       and reviewed_seats(public) == reviewed_seats(browser_catalog) == reviewed_seats(expected) and location_count == sum(bool(s.get('nursingLocation')) for s in expected['schools'])
                       and public.get('crawl') == browser_catalog.get('crawl') == expected.get('crawl')
                       and public.get('guidelineMonitor') == browser_catalog.get('guidelineMonitor') == expected.get('guidelineMonitor')
                       and public.get('officialGuidelines') == browser_catalog.get('officialGuidelines') == expected.get('officialGuidelines')
+                      and submissions(public) == submissions(browser_catalog) == submissions(expected)
                       and all(schedules.get(school, {}).get('schedule') == record['schedule'] for school, record in expected_schedules.items())):
                       print('Public site verified:', location_count, 'campus locations and sources for', ', '.join(schedules), 'catalog checked', public.get('crawl', {}).get('checked'))
                       break

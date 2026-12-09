@@ -206,8 +206,21 @@ def syu_schedule(pdf, year):
                     if value and (' ~ ' in value or name == '합격자 발표'):
                         result[name] = value
             if len(result) == len(labels):
-                return result, index + 1
-    return {}, None
+                submission_start = next(i for i, line in enumerate(lines) if compact(line) == '서류제출기간')
+                submission_end = next((i for i, line in enumerate(lines) if i > submission_start
+                                       and compact(line) == '목회자추천서입력기간'), None)
+                instructions = []
+                if submission_end is not None:
+                    section = compact(' '.join(lines[submission_start:submission_end]))
+                    visit = re.search(r'방문제출※입학처.+?까지', section)
+                    post = re.search(r'등기우편제출※우체국.+?날짜도장까지인정', section)
+                    if visit and post:
+                        instructions = [{'stage':'지원자', 'method':'등기우편 또는 방문',
+                                         'period':result['서류 제출'],
+                                         'note':'우편은 마감일 소인까지 인정합니다. 방문은 오후 5시까지 입학처에 제출합니다.'
+                                         if result['서류 제출'].endswith('17:00') else '등기우편은 마감일 소인까지 인정합니다.'}]
+                return result, index + 1, instructions
+    return {}, None, []
 
 
 def pdf_quota(pdf, year, identity):
@@ -297,7 +310,9 @@ def collect_generic(school, year):
                 if quota is not None:
                     item['quota'] = quota
                     if school['id'] == '삼육대':
-                        item['schedule'], item['schedulePage'] = syu_schedule(pdf, year)
+                        item['schedule'], item['schedulePage'], item['documentSubmissions'] = syu_schedule(pdf, year)
+                        for instruction in item['documentSubmissions']:
+                            instruction['source'] = f'{source}#page={item["schedulePage"]}'
         except Exception as error:
             errors.append(type(error).__name__)
     # Some sites display a generic current-year link even before releasing the file.
@@ -334,7 +349,9 @@ def publish_guidelines(data, school, year, items, state):
     if quota is not None and (not is_verified or current.get('automaticQuota') or current['seats'] == quota[0]):
         state = '모집인원 확인'
         schedule_changed = primary.get('schedule') and primary['schedule'] != current.get('schedule')
-        if not is_verified or (current.get('automaticQuota') and (not same_document or current['seats'] != quota[0] or schedule_changed)):
+        submission_changed = primary.get('documentSubmissions', []) != current.get('documentSubmissions', [])
+        if not is_verified or (current.get('automaticQuota') and (not same_document or current['seats'] != quota[0]
+                                                                  or schedule_changed or submission_changed)):
             seats, page = quota
             record = {'seats': seats, 'status': '공식 확인', 'source': f'{primary["attachment"]}#page={page}',
                       'officialListing': primary['url'], 'checked': NOW.date().isoformat(), 'automaticQuota': True,
@@ -345,6 +362,8 @@ def publish_guidelines(data, school, year, items, state):
                 record.update(schedule=primary['schedule'],
                               scheduleSource=f'{primary["attachment"]}#page={primary["schedulePage"]}',
                               scheduleChecked=record['checked'])
+            if primary.get('documentSubmissions'):
+                record['documentSubmissions'] = primary['documentSubmissions']
             if is_verified:
                 school.setdefault('revisions', []).append({'year': str(year), 'previous': current, 'current': record,
                                                            'replaced': NOW.isoformat(timespec='minutes')})

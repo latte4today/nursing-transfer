@@ -71,6 +71,16 @@ class GuidelineTests(unittest.TestCase):
         self.assertEqual(school['history']['2027']['seats'], 5)
         self.assertEqual(data['officialGuidelines']['2027']['학교']['status'], '모집인원 확인 필요')
 
+    def test_existing_automatic_quota_can_gain_verified_submission_method(self):
+        attachment = 'https://example.ac.kr/guide.pdf'
+        school = {'id': '학교', 'history': {'2027': {'seats': 6, 'status': '공식 확인',
+                                                    'automaticQuota': True, 'source': attachment+'#page=11'}}}
+        instructions = [{'stage': '지원자', 'method': '등기우편 또는 방문', 'source': attachment+'#page=12'}]
+        item = {'title': '2027학년도 편입학 모집요강', 'url': 'https://example.ac.kr/notice/1',
+                'attachment': attachment, 'quota': (6, 11), 'documentSubmissions': instructions}
+        guidelines.publish_guidelines({}, school, 2027, [item], '공식 모집요강 감지')
+        self.assertEqual(school['history']['2027']['documentSubmissions'], instructions)
+
     def test_excludes_earlier_year_and_special_programs(self):
         self.assertTrue(guidelines.is_guide('2027학년도 편입학 전형 모집요강(정정)', 2027))
         self.assertFalse(guidelines.is_guide('2026학년도 편입학 모집요강', 2027))
