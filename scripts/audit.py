@@ -9,8 +9,8 @@ def audit(d):
  for year,notices in d.get('officialGuidelines',{}).items():
   for sid,notice in notices.items():
    domain=by_id.get(sid,{}).get('domain','')
-   for key in ('url','attachment'):
-    if key=='attachment' and key not in notice:continue
+   for key in ('url','attachment','reference'):
+    if key!='url' and key not in notice:continue
     url=urlsplit(notice.get(key,''))
     host=url.hostname or ''
     if url.scheme!='https' or not domain or not (host==domain or host.endswith('.'+domain)):

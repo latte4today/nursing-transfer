@@ -9,29 +9,29 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]; DATA=ROOT/'site/data'; NOW=dt.
 
 def get(url,limit=LIMIT):
  import requests
+ from time import sleep
  parts=up.urlsplit(url)
  if limit==LIMIT and parts.hostname=='admission.cau.ac.kr' and (
   parts.path=='/file/pdfDown.pdf' or
   (parts.path=='/file/download.do' and up.parse_qs(parts.query).get('sfn',[''])[0].lower().endswith('.pdf'))
  ):
   limit=40*1024*1024
- from requests.adapters import HTTPAdapter
- from urllib3.util.retry import Retry
- if official(url,'gachon.ac.kr'):
-  adapter=HTTPAdapter(max_retries=Retry(total=2,connect=2,read=0,status=1,backoff_factor=1,
-                                      allowed_methods={'GET'},status_forcelist=(502,503,504)))
-  with requests.Session() as session:
-   session.mount('https://',adapter)
-   return fetch_bytes(session,url,limit,(15,22))
+ educational=parts.scheme=='https' and (parts.hostname or '').endswith(('.ac.kr','.edu'))
  try:
-  return fetch_bytes(requests,url,limit,(8,18))
+  return fetch_bytes(requests,url,limit,(6,12))
  except requests.exceptions.SSLError:
-  if not official(url,'honam.ac.kr') or up.urlsplit(url).scheme!='https':
+  if not educational:raise
+  return fetch_with_system_https(url,limit)
+ except requests.exceptions.HTTPError as error:
+  if not educational or error.response is None or error.response.status_code not in (408,500,502,503,504):
    raise
-  return fetch_honam_with_curl(url,limit)
+ except (requests.exceptions.Timeout,requests.exceptions.ChunkedEncodingError,requests.exceptions.ConnectionError):
+  if not educational:raise
+ sleep(0.6)
+ return fetch_bytes(requests,url,limit,(8,14))
 
-def fetch_honam_with_curl(url,limit):
- # This host negotiates successfully with system curl. Keep normal HTTPS verification.
+def fetch_with_system_https(url,limit):
+ # Use the system trust store when Requests cannot negotiate. TLS verification stays enabled.
  import subprocess
  response=subprocess.run([
   'curl','--disable','--fail','--location','--max-redirs','4','--silent','--show-error',
@@ -40,7 +40,7 @@ def fetch_honam_with_curl(url,limit):
  ],capture_output=True,check=True,timeout=24).stdout
  body,content_type,final=response.rsplit(b'\n',2)
  final_url=final.decode('utf-8')
- if len(body)>limit or not official(final_url,'honam.ac.kr'):
+ if len(body)>limit or up.urlsplit(final_url).hostname!=up.urlsplit(url).hostname:
   raise ValueError('Unexpected official response from curl')
  return body,final_url,content_type.decode('ascii',errors='replace')
 
@@ -178,10 +178,11 @@ def notice_links(soup,base):
   if parsed.hostname=='admission.ewha.ac.kr' and parsed.path=='/admission/html/transfer/notice.asp' and href=='#':
    public=re.fullmatch(r"viewData\('([0-9]+)'\);\s*return false;",anchor.get('onclick','').strip())
    if public:href='noticeView.asp?idx='+public[1]
-  if parsed.hostname=='ibsi.cu.ac.kr' and '/bbs/BBSMSTR_000000000072/' in parsed.path and href=='#':
+  if parsed.hostname=='ibsi.cu.ac.kr' and re.search(r'/bbs/BBSMSTR_0000000000(?:72|90)/',parsed.path) and href=='#':
    public=re.fullmatch(r"bbsMstrView\('([0-9]+)'\);\s*return false;",anchor.get('onclick','').strip())
    if public and not anchor.select_one('[alt="비밀글"],[alt="secret"]'):
-    href='/kor/BBSMSTR_000000000072/'+public[1]+'/view.do'
+    board=parsed.path.split('/')[-2]
+    href=f'/kor/{board}/{public[1]}/view.do'
   yield title,up.urljoin(base,href)
  if parsed.hostname=='go.hanyang.ac.kr' and parsed.path=='/web/notice/notice_list.do':
   for row in soup.select('li[onclick]'):
@@ -220,7 +221,9 @@ def discover_notice_board(domain,homepage=None):
 
 def collect_school(s,year,deep=False):
  from bs4 import BeautifulSoup
- candidates=[]; errors=[]; start=s.get('noticeUrl',''); domain=s.get('domain',''); sid=s['id']
+ from guideline_sources import board_urls
+ candidates=[]; errors=[]; search_errors=[]; official_checked=False
+ start=s.get('noticeUrl',''); domain=s.get('domain',''); sid=s['id']
  if deep and domain and not start and '(' not in sid:
   try:
    start=discover_notice_board(domain,s.get('universityHomepage'))
@@ -230,8 +233,9 @@ def collect_school(s,year,deep=False):
  try:
   for item in rss(f'"{s["name"].split("(")[0]}" "편입학" "모집요강"')[:5]:
    if useful(item['title']): candidates.append(dict(item,school=sid,year=year_of(item['title']),checked=CHECK,kind='검색 발견',official=False))
- except Exception as e:errors.append(f'{sid} 검색: {type(e).__name__}')
- for start in dict.fromkeys([start,*s.get('resultUrls',[])]):
+ except Exception as e:search_errors.append(f'{sid} 검색: {type(e).__name__}')
+ notices=[]
+ for start in dict.fromkeys([*board_urls(s),*s.get('resultUrls',[])]):
   if not start or not official(start,domain):continue
   try:
    b,final,_=get(start); soup=BeautifulSoup(b,'html.parser',from_encoding=None)
@@ -239,7 +243,7 @@ def collect_school(s,year,deep=False):
    found=False
    for title,href in notice_links(soup,final):
     y=year_of(title)
-    if not official(href,domain) or not useful(title) or len(title)>300:continue
+    if up.urldefrag(href).url==up.urldefrag(final).url or not official(href,domain) or not useful(title) or len(title)>300:continue
     found=True
     c={'school':sid,'title':title,'url':href,'year':y,'checked':CHECK,'kind':'공식 공지','official':True}
     if deep and attachment_extension(href):
@@ -247,9 +251,14 @@ def collect_school(s,year,deep=False):
       c['evidence']=extract_attachment(href);c['snippet']=evidence_summary(c['evidence'])
      except Exception as e:c['snippet']='PDF 추출 실패: '+type(e).__name__
     candidates.append(c)
-   if not found:errors.append(f'{sid} 공식 공지: 편입 공지 링크 미인식')
-   if deep:
-    details=[x for x in candidates if x.get('official') and not attachment_extension(x['url']) and re.search(r'모집\s*요강|입시결과|입학결과|성적|커트라인',x['title'])]
+   if found:official_checked=True
+   else:notices.append(f'{sid} 공식 공지: 편입 공지 링크 미인식')
+  except Exception as e:notices.append(f'{sid} 공식 공지: {type(e).__name__}')
+ if not official_checked:errors.extend(notices)
+ if deep and official_checked:
+    details=[x for x in candidates if x.get('official') and not attachment_extension(x['url'])
+             and re.search(r'모집\s*요강|입시결과|입학결과|성적|커트라인',x['title'])]
+    details=list({entry['url']:entry for entry in details}.values())
     for c in sorted(details,key=lambda x:x.get('year')==year,reverse=True)[:5]:
      try:
       bb,fu,_=get(c['url']);
@@ -265,7 +274,6 @@ def collect_school(s,year,deep=False):
         continue
        candidates.append(dict(c,title=c['title']+' · 첨부 자료',url=href,evidence=evidence,snippet=evidence_summary(evidence)))
      except Exception as e:errors.append(f'{sid} 공지 상세: {type(e).__name__}')
-  except Exception as e:errors.append(f'{sid} 공식 공지: {type(e).__name__}')
  # Official website icon (not necessarily the university emblem).
  if domain and not s.get('logo'):
   try:
@@ -283,7 +291,7 @@ def collect_school(s,year,deep=False):
     q=pdf_quota(c['url'],c['year'])
     if q is not None:c['provisionalSeats']=q[0];c['provisionalPage']=q[1]
    except Exception:pass
- return candidates,errors
+ return candidates,errors,search_errors,official_checked
 
 
 def import_catalog(csv_path,school_path=None):
@@ -404,11 +412,13 @@ def main():
  year=NOW.year+(NOW.month>=7);d['year']=max(d.get('year',year),year)
  bucket=d.get('crawl',{}).get('nextBucket',int(NOW.timestamp()//21600)%4)
  todo=[s for s in d['schools'] if args.all or s.get('noticeUrl') or int(hashlib.sha256(s['id'].encode()).hexdigest(),16)%4==bucket]
- candidates={(c['school'],c['url'],c['title']):c for c in d.get('candidates',[])};errors=[];success=0
+ candidates={(c['school'],c['url'],c['title']):c for c in d.get('candidates',[])};errors=[];search_errors=[];success=0;official_checks=0
  with cf.ThreadPoolExecutor(max_workers=4) as pool:
-  for cs,es in pool.map(lambda s:collect_school(s,year,args.deep),todo):
+  for cs,es,search_es,checked in pool.map(lambda s:collect_school(s,year,args.deep),todo):
    if not es:success+=1
+   if checked:official_checks+=1
    errors.extend(es)
+   search_errors.extend(search_es)
    for c in cs:candidates[(c['school'],c['url'],c['title'])]=c
  # Parser candidates stay in the review queue. Only reviewed records enter admissions history.
  d['candidates']=sorted(candidates.values(),key=lambda c:(c.get('checked',''),c.get('year') or 0),reverse=True)[:1200]
@@ -417,11 +427,11 @@ def main():
   try:
    for n in rss(q)[:25]:
     if re.search(r'간호|편입',n['title']):news[n['url']]=n
-  except Exception as e:errors.append('뉴스: '+type(e).__name__)
+  except Exception as e:search_errors.append('뉴스: '+type(e).__name__)
  from email.utils import parsedate_to_datetime
  def stamp(n):
   try:return parsedate_to_datetime(n['date']).timestamp()
   except:return 0
- d['news']=sorted(news.values(),key=stamp,reverse=True)[:100];d['crawl']={'state':'부분 실패' if errors else '수집 완료','checked':CHECK,'attempted':len(todo),'success':success,'errors':errors[:100],'nextBucket':(bucket+1)%4 if success else bucket};write(d);print(json.dumps(d['crawl'],ensure_ascii=False))
+ d['news']=sorted(news.values(),key=stamp,reverse=True)[:100];d['crawl']={'state':'일부 원문 재점검 필요' if errors else '수집 완료','checked':CHECK,'attempted':len(todo),'success':success,'officialChecked':official_checks,'errors':errors[:100],'searchErrors':search_errors[:100],'nextBucket':(bucket+1)%4 if success else bucket};write(d);print(json.dumps(d['crawl'],ensure_ascii=False))
  if success==0 and errors:raise SystemExit('All school checks failed; investigate network/search provider.')
 if __name__=='__main__':main()

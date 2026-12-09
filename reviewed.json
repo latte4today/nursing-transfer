@@ -1,5 +1,170 @@
 [
   {
+    "school": "광주대",
+    "year": 2027,
+    "seats": 15,
+    "source": "https://iphak.gwangju.ac.kr/storage/upload/none/2026/12/17ba5273f3081aa74bd8fbfdfb6a5b6d.pdf#page=2",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 2,
+    "sourceSection": "모집단위별 모집인원",
+    "officialListing": "https://iphak.gwangju.ac.kr/index?d=transfer01",
+    "evidence": "간호학과 정원 내 일반편입학 15명.",
+    "checked": "2026-12-10",
+    "track": "정원 내 일반편입",
+    "scheduleSource": "https://iphak.gwangju.ac.kr/storage/upload/none/2026/12/17ba5273f3081aa74bd8fbfdfb6a5b6d.pdf#page=3",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-15 ~ 2027-01-06 18:00",
+      "서류 제출": "2026-12-15 ~ 2027-01-13 16:00",
+      "면접": "2027-01-18 10:00",
+      "합격자 발표": "2027-01-27 16:00 예정",
+      "등록금 납부": "2027-02-03 09:00 ~ 2027-02-05 16:00"
+    },
+    "methods": [
+      "학점",
+      "면접",
+      "공인영어"
+    ]
+  },
+  {
+    "school": "경상국립대",
+    "year": 2027,
+    "seats": 6,
+    "source": "https://new.gnu.ac.kr/common/nttFileDownload.do?fileKey=3b8310efdea380d09c7e03af2f1ef874#page=11",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 11,
+    "sourceSection": "모집단위별 모집인원",
+    "officialListing": "https://new.gnu.ac.kr/new/na/ntt/selectNttInfo.do?mi=4966&nttSn=9488741",
+    "evidence": "간호학과 정원 내 일반편입학 6명.",
+    "checked": "2026-12-10",
+    "track": "정원 내 일반편입",
+    "scheduleSource": "https://new.gnu.ac.kr/common/nttFileDownload.do?fileKey=3b8310efdea380d09c7e03af2f1ef874#page=8",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-07 09:00 ~ 2026-12-11 18:00",
+      "서류 제출": "2026-12-07 09:00 ~ 2026-12-14 18:00",
+      "면접": "2027-01-18 09:30",
+      "합격자 발표": "2027-02-01 16:00 예정",
+      "등록금 납부": "2027-02-01 ~ 2027-02-03 16:00",
+      "1단계 합격 발표": "2027-01-11 16:00 예정"
+    },
+    "scheduleNotes": {
+      "면접": "12월 4일 정정 공지에 따라 간호대학 5동 입구로 소집장소가 변경됐습니다."
+    }
+  },
+  {
+    "school": "국립군산대",
+    "year": 2027,
+    "seats": 1,
+    "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&paging=ok&startPage=1&categoryCode1=AD&dataSid=1390568&command=update&fileSid=196773#page=8",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 8,
+    "sourceSection": "모집단위별 모집인원",
+    "officialListing": "https://www.kunsan.ac.kr/iphak/board/view.kunsan?boardId=BBS_0000041&dataSid=1390565&menuCd=DOM_000001218001000000&paging=ok&startPage=1",
+    "evidence": "간호학과 정원 내 일반편입학 1명.",
+    "checked": "2026-12-10",
+    "track": "정원 내 일반편입",
+    "scheduleSource": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&paging=ok&startPage=1&categoryCode1=AD&dataSid=1390568&command=update&fileSid=196773#page=6",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-14 09:00 ~ 2026-12-24 18:00",
+      "서류 제출": "2026-12-14 09:00 ~ 2026-12-24 18:00",
+      "면접": "2027-01-06 13:00 예정",
+      "합격자 발표": "2027-01-18 18:00 이전",
+      "등록금 납부": "2027-01-18 ~ 2027-01-22 16:00"
+    },
+    "methods": [
+      "학점",
+      "면접"
+    ]
+  },
+  {
+    "school": "가톨릭관동대",
+    "year": 2027,
+    "seats": 7,
+    "source": "https://www.cku.ac.kr/bbs/iphak/1059/154074/download.do#page=4",
+    "sourcePage": 4,
+    "sourceSection": "Ⅲ. 모집단위 및 모집인원",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "officialListing": "https://www.cku.ac.kr/bbs/iphak/1059/369324/artclView.do?layout=unknown",
+    "evidence": "간호학과 정원 내 일반편입학 7명.",
+    "checked": "2026-12-10",
+    "track": "정원 내 일반편입",
+    "scheduleSource": "https://www.cku.ac.kr/bbs/iphak/1059/154074/download.do#page=5",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-07 09:00 ~ 2026-12-18 18:00",
+      "서류 제출": "2026-12-23 소인 기준",
+      "합격자 발표": "2027-02-03 15:00",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12 16:00",
+      "최종 원본 서류": "2027-02-23 18:00 마감"
+    }
+  },
+  {
+    "school": "대구가톨릭대",
+    "year": 2027,
+    "seats": 5,
+    "source": "https://ibsi.cu.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000004424&fileSn=1#page=9",
+    "sourcePage": 9,
+    "sourceSection": "모집단위 및 모집인원",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "officialListing": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000090/16758/view.do",
+    "evidence": "간호학과 정원 내 일반편입학 5명. 의료인력 전문학사 5명은 별도입니다.",
+    "checked": "2026-12-10",
+    "track": "정원 내 일반편입",
+    "methods": ["학점", "면접"],
+    "scheduleSource": "https://ibsi.cu.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000004424&fileSn=1#page=8",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-08 ~ 2026-12-11 18:00",
+      "서류 제출": "2026-12-08 ~ 2026-12-16 17:00",
+      "1단계 합격 발표": "2027-01-13 이전",
+      "면접": "2027-01-20",
+      "합격자 발표": "2027-02-05 이전",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12 16:00"
+    },
+    "scheduleNotes": {"면접": "루가캠퍼스(대구 대명동)에서 진행합니다."}
+  },
+  {
+    "school": "차의과학대",
+    "year": 2027,
+    "seats": 10,
+    "source": "https://admission.cha.ac.kr/%ED%8E%B8%EC%9E%85%ED%95%99/%ED%8E%B8%EC%9E%85-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?uid=112193&mod=document&pageid=1",
+    "sourcePage": 5,
+    "sourceSection": "Ⅲ. 모집단위 및 모집인원",
+    "sourceType": "대학 공식 모집요강 공지 및 첨부 PDF",
+    "officialListing": "https://admission.cha.ac.kr/%ED%8E%B8%EC%9E%85%ED%95%99/%ED%8E%B8%EC%9E%85-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?uid=112193&mod=document&pageid=1",
+    "evidence": "공식 공지의 첨부 PDF 5쪽에 간호학과 정원 내 일반편입학 10명, 학사편입학 4명으로 구분돼 있습니다.",
+    "checked": "2026-12-10",
+    "track": "정원 내 일반편입",
+    "methods": ["학점", "서류", "면접"],
+    "scheduleSource": "https://admission.cha.ac.kr/%ED%8E%B8%EC%9E%85%ED%95%99/%ED%8E%B8%EC%9E%85-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?uid=112193&mod=document&pageid=1",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-10 10:00 ~ 2026-12-14 17:00",
+      "서류 제출": "2026-12-10 ~ 2026-12-15",
+      "1단계 합격 발표": "2027-01-15 16:00",
+      "면접": "2027-01-21",
+      "합격자 발표": "2027-02-03 16:00",
+      "등록금 납부": "2027-02-03 ~ 2027-02-05"
+    },
+    "scheduleNotes": {"면접": "개별 지정 시간은 입학안내 홈페이지에서 확인합니다."}
+  },
+  {
+    "school": "인천가톨릭대",
+    "year": 2027,
+    "seats": 0,
+    "source": "https://admission.iccu.ac.kr/bbs/download.php?bo_table=notice&wr_id=458&no=0&sca=%ED%8E%B8%EC%9E%85%ED%95%99#page=3",
+    "sourcePage": 3,
+    "sourceSection": "Ⅰ. 2027학년도 편입학 모집인원",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "officialListing": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=458&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
+    "evidence": "간호학과 일반편입학은 0명이고 학사편입학은 3명으로 별도 기재되어 있습니다.",
+    "checked": "2026-12-10",
+    "track": "정원 내 일반편입",
+    "explicitZero": true
+  },
+  {
     "school": "가천대",
     "schoolName": "가천대학교",
     "campus": "메디컬캠퍼스",

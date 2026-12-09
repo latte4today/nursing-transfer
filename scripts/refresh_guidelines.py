@@ -4,7 +4,7 @@ import re
 import urllib.parse as up
 from concurrent.futures import ThreadPoolExecutor
 
-from guideline_sources import BOARDS, QUOTA_DOCUMENTS, board_urls
+from guideline_sources import BOARDS, QUOTA_DOCUMENTS, board_urls, guide_urls
 from update import DATA, NOW, attachment_extension, get, notice_links, official, quota_from_rows, write, year_of
 
 CATHOLIC = '가톨릭대'
@@ -154,17 +154,67 @@ def link_key(url):
 
 def pdf_links(page, final, domain):
     possible, named = {}, {}
-    for anchor in page.select('a[href]'):
-        url = up.urljoin(final, anchor['href'])
-        if not public_url(url, domain) or attachment_extension(url) != 'pdf':
+    host = up.urlsplit(final).hostname
+    for anchor in page.select('a[href],a.kboard-button-download[onclick],iframe[src]'):
+        href = anchor.get('href') or anchor.get('src', '')
+        title = anchor.get_text(' ', strip=True)
+        if host == 'ibsi.cu.ac.kr':
+            match = re.fullmatch(r"javascript:fn_egov_downFile\('(FILE_[0-9]+)','([0-9]+)'\);?", href)
+            if match:
+                href = '/cmm/fms/FileDown.do?' + up.urlencode({'atchFileId':match[1], 'fileSn':match[2]})
+        if host == 'admission.iccu.ac.kr':
+            match = re.fullmatch(r"javascript:file_download\('([^']+)',\s*'[^']+'\);?", href)
+            if match:
+                href = match[1]
+        if host == 'admission.cha.ac.kr' and not href:
+            match = re.fullmatch(r"window.location.href='(/[^']+)'", anchor.get('onclick',''))
+            if match and up.parse_qs(up.urlsplit(match[1]).query).get('action') == ['kboard_file_download']:
+                href = match[1]
+        url = up.urljoin(final, href)
+        parts = up.urlsplit(url)
+        if parts.path.endswith('/pdfjs-dist/web/viewer.html') and public_url(url, domain):
+            files = up.parse_qs(parts.query).get('file', [])
+            if len(files) == 1:
+                url = up.urljoin(final, files[0])
+        pdf_label = re.search(r'\.pdf(?:\s|\(|$)', title, re.I)
+        if not href or not public_url(url, domain) or not (
+                attachment_extension(url) == 'pdf' or (pdf_label and 'download' in url.lower())):
             continue
-        label = compact(anchor.get_text(' ', strip=True) + up.unquote_plus(url))
+        label = compact(title + up.unquote_plus(url))
         if EXCLUDED.search(label) or re.search('서식|견본|샘플|작성예시', label):
             continue
         possible[link_key(url)] = url
         if '모집요강' in label:
             named[link_key(url)] = url
     return list((named or possible).values())
+
+
+def fetch_guide(url, domain):
+    from bs4 import BeautifulSoup
+
+    # Some published attachments use an extensionless download handler.
+    download = attachment_extension(url) == 'pdf' or 'download' in url.lower()
+    payload, final, content = get(url, PDF_LIMIT if download else 2 * 1024 * 1024)
+    if not public_url(final, domain):
+        raise ValueError('Unexpected guideline redirect')
+    if payload.startswith(b'%PDF-'):
+        return payload, final
+    if 'html' in content.lower():
+        links = pdf_links(BeautifulSoup(payload, 'html.parser'), final, domain)
+        if len(links) == 1:
+            pdf, source, _ = get(links[0], PDF_LIMIT)
+            if not public_url(source, domain) or not pdf.startswith(b'%PDF-'):
+                raise ValueError('Unexpected guideline attachment')
+            return pdf, source
+    return None, None
+
+
+def guide_cover_matches(pdf, year):
+    import pymupdf
+
+    with pymupdf.open(stream=pdf, filetype='pdf') as doc:
+        cover = compact(' '.join(doc[index].get_text() for index in range(min(2, len(doc)))))
+    return f'{year}학년도' in cover and bool(GUIDE.search(cover))
 
 
 def syu_seats(page):
@@ -277,32 +327,20 @@ def collect_generic(school, year):
                 title = re.split(r'\s+(?:작성일\s*:|조회수\s*:|등록일\s*:)', title, maxsplit=1)[0].strip()
                 if re.search(r'편입\s*(?:학|생)?', title) and year_of(title):
                     supported = True
-                if len(title) <= 220 and is_guide(title, year):
+                cku_guide = school['id'] == '가톨릭관동대' and year_of(title) == year and '편입학모집안내' in compact(title)
+                if len(title) <= 220 and (is_guide(title, year) or cku_guide):
                     key = link_key(url)
                     if key not in discovered or len(title) < len(discovered[key]['title']):
                         discovered[key] = {'title': title, 'url': url}
         except Exception as error:
             errors.append(type(error).__name__)
-    if not discovered:
-        state = '새 모집요강 미감지' if supported else ('공지 링크 미인식' if opened else '입학처 접속 실패')
-        return [], state, errors
     items = sorted(discovered.values(), key=lambda item: not bool(re.search('정정|수정|변경', item['title'])))[:4]
     for item in items:
         try:
-            detail, final, content = get(item['url'], PDF_LIMIT if attachment_extension(item['url']) else 2 * 1024 * 1024)
-            if not public_url(final, domain):
-                raise ValueError('Unexpected guideline redirect')
-            if detail.startswith(b'%PDF-'):
-                pdf, source = detail, final
-            elif 'html' in content.lower():
-                page = BeautifulSoup(detail, 'html.parser')
-                links = pdf_links(page, final, domain)
-                if len(links) != 1:
-                    continue
-                pdf, source, _ = get(links[0], PDF_LIMIT)
-                if not public_url(source, domain) or not pdf.startswith(b'%PDF-'):
-                    raise ValueError('Unexpected guideline attachment')
-            else:
+            pdf, source = fetch_guide(item['url'], domain)
+            if not pdf:
+                continue
+            if 'kboard-file-download-nonce' in up.parse_qs(up.urlsplit(source).query):
                 continue
             item['attachment'] = source
             if identity := QUOTA_DOCUMENTS.get(school['id']):
@@ -315,6 +353,27 @@ def collect_generic(school, year):
                             instruction['source'] = f'{source}#page={item["schedulePage"]}'
         except Exception as error:
             errors.append(type(error).__name__)
+    if not items or not any(item.get('attachment') for item in items):
+        for url in guide_urls(school):
+            if not public_url(url, domain):
+                continue
+            try:
+                pdf, source = fetch_guide(url, domain)
+                if not pdf or not guide_cover_matches(pdf, year):
+                    continue
+                item = {'title': f'{year}학년도 편입학 모집요강', 'url':url, 'attachment':source}
+                if items:
+                    # A guide page may lag behind a newer correction on the board.
+                    items[0]['reference'] = url
+                    break
+                if not supported:
+                    item['boardPending'] = True
+                return [item], '공식 모집요강 감지', errors
+            except Exception as error:
+                errors.append(type(error).__name__)
+        if not items:
+            state = '새 모집요강 미감지' if supported else ('공지 링크 미인식' if opened else '입학처 접속 실패')
+            return [], state, errors
     # Some sites display a generic current-year link even before releasing the file.
     items = [item for item in items if item.get('attachment') or
              (up.urlsplit(item['url']).path != '/guide/recruit.htm' and school['id'] != '삼육대')]
@@ -369,18 +428,18 @@ def publish_guidelines(data, school, year, items, state):
                                                            'replaced': NOW.isoformat(timespec='minutes')})
             school['history'][str(year)] = record
     previous = latest.get(sid, {})
-    published = {key: primary[key] for key in ('title', 'url', 'attachment') if key in primary}
+    published = {key: primary[key] for key in ('title', 'url', 'attachment', 'reference') if key in primary}
     published['status'] = state
     if previous.get('url') == primary['url'] and not primary.get('attachment') and previous.get('attachment'):
         published['attachment'] = previous['attachment']
     latest[sid] = published
-    monitor[sid] = state
+    monitor[sid] = '공식 요강 확인 · 공지 재점검' if primary.get('boardPending') else state
 
 
 def refresh(data):
     year = max(data['year'], NOW.year + (NOW.month >= 7))
     data['year'] = year
-    schools = [s for s in data['schools'] if s['id'] != CATHOLIC and board_urls(s)]
+    schools = [s for s in data['schools'] if s['id'] != CATHOLIC and (board_urls(s) or guide_urls(s))]
     for school in schools:
         if school['id'] in BOARDS:
             school['noticeUrl'] = BOARDS[school['id']][0]

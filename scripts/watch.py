@@ -37,7 +37,8 @@ def main():
  with cf.ThreadPoolExecutor(max_workers=4) as ex:
   for s,(r,errs) in zip(schools,ex.map(scan,schools)):
    if r:checks.append(r)
-   if errs:failed+=1;print(s['id'],errs,file=sys.stderr)
+   if not r:failed+=1
+   if errs:print(s['id'],errs,file=sys.stderr)
  print(f'Configured {len(schools)} / {len(d["schools"])}; successful {len(checks)}; errors {failed}')
  url=os.environ['SITE_URL'].rstrip('/')+'/api/ingest';secret=os.environ['INGEST_SECRET']
  # POST even when no new notices, so failed email deliveries are retried.

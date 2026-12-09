@@ -1,5 +1,89 @@
 [
   {
+    "school": "광주대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "등기우편",
+        "scheduleKey": "서류 제출",
+        "note": "원서접수는 온라인으로 진행합니다. 등기우편은 1월 13일 16시까지 입학처에 도착해야 합니다.",
+        "source": "https://iphak.gwangju.ac.kr/storage/upload/none/2026/12/17ba5273f3081aa74bd8fbfdfb6a5b6d.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "school": "경상국립대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "등기우편 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "등기우편은 12월 14일 소인까지 인정합니다. 방문은 평일 18시까지 가능하며 점심시간(12~13시)은 제외합니다.",
+        "source": "https://new.gnu.ac.kr/common/nttFileDownload.do?fileKey=3b8310efdea380d09c7e03af2f1ef874#page=8"
+      }
+    ]
+  },
+  {
+    "school": "국립군산대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "등기우편 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "등기우편은 12월 24일 18시까지 도착해야 합니다. 진학어플라이에서 출력한 봉투표지를 붙입니다.",
+        "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&paging=ok&startPage=1&categoryCode1=AD&dataSid=1390568&command=update&fileSid=196773#page=6"
+      }
+    ]
+  },
+  {
+    "school": "가톨릭관동대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "제출 대상 지원자",
+        "method": "등기우편",
+        "scheduleKey": "서류 제출",
+        "note": "12월 23일 우체국 등기 접수까지 인정합니다. 원서접수 사이트에서 발송용 봉투표지를 출력합니다.",
+        "source": "https://www.cku.ac.kr/bbs/iphak/1059/154074/download.do#page=6"
+      }
+    ]
+  },
+  {
+    "school": "대구가톨릭대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "우편 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "우편은 12월 16일 17시 도착 기준입니다. 방문은 주말을 제외하고 09:00~17:00에 접수합니다.",
+        "source": "https://ibsi.cu.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000004424&fileSn=1#page=8"
+      }
+    ]
+  },
+  {
+    "school": "차의과학대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자 필수서류",
+        "method": "유웨이어플라이에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "source": "https://admission.cha.ac.kr/%ED%8E%B8%EC%9E%85%ED%95%99/%ED%8E%B8%EC%9E%85-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?uid=112195&mod=document&pageid=1"
+      },
+      {
+        "stage": "활동 증빙자료 제출자(선택)",
+        "method": "등기우편 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "등기우편은 마감일 소인을 인정합니다. 방문 접수는 평일 10:00~16:00이며 12:00~13:00는 제외합니다.",
+        "source": "https://admission.cha.ac.kr/%ED%8E%B8%EC%9E%85%ED%95%99/%ED%8E%B8%EC%9E%85-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/?uid=112195&mod=document&pageid=1"
+      }
+    ]
+  },
+  {
     "school": "가톨릭대",
     "year": 2027,
     "instructions": [
