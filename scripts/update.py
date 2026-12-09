@@ -190,7 +190,7 @@ def notice_links(soup,base):
     yield ' '.join(row.stripped_strings),up.urljoin(base,public[1])
 
 
-def discover_notice_board(domain):
+def discover_notice_board(domain,homepage=None):
  """Find a transfer board via links on the official university and admissions sites."""
  from bs4 import BeautifulSoup
 
@@ -204,7 +204,7 @@ def discover_notice_board(domain):
  def unique_links(links,predicate):
   return list(dict.fromkeys(url for title,url in links if predicate(title,url)))
 
- home=page_links('https://www.'+domain)
+ home=page_links(homepage or 'https://www.'+domain)
  admissions=unique_links(home,lambda title,url: bool(re.fullmatch('입학(?:처|안내|정보|홈페이지|종합정보)|대학입학',title)))
  for admission in admissions[:2]:
   links=page_links(admission)
@@ -223,7 +223,7 @@ def collect_school(s,year,deep=False):
  candidates=[]; errors=[]; start=s.get('noticeUrl',''); domain=s.get('domain',''); sid=s['id']
  if deep and domain and not start and '(' not in sid:
   try:
-   start=discover_notice_board(domain)
+   start=discover_notice_board(domain,s.get('universityHomepage'))
    if start:s['noticeUrl']=start
   except Exception as e:errors.append(f'{sid} 입학처 경로: {type(e).__name__}')
  # Broad discovery uses RSS, but those links are never promoted to official records.
@@ -324,6 +324,21 @@ def import_catalog(csv_path,school_path=None):
 
 def write(d):
  (DATA/'catalog.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');(DATA/'catalog.js').write_text('window.CATALOG='+json.dumps(d,ensure_ascii=False).replace('\u2028','\\u2028').replace('\u2029','\\u2029')+';\n',encoding='utf-8')
+
+
+def apply_school_directory(data):
+ """Seed official homepage domains without changing established source mappings."""
+ directory=ROOT/'scripts/school_domains.json'
+ if not directory.exists():return
+ records=json.loads(directory.read_text(encoding='utf-8'))
+ for school in data['schools']:
+  record=records['schools'].get(school['id'])
+  if not record:continue
+  if not school.get('domain'):
+   school.update(domain=record['domain'],universityHomepage=record['homepage'],domainSource=records['source'])
+  if not school.get('noticeUrl') and official(record.get('noticeUrl',''),school['domain']):
+   school['noticeUrl']=record['noticeUrl']
+
 def apply_review(d):
  path=ROOT/'reviewed.json'
  if not path.exists():return
@@ -363,7 +378,7 @@ def apply_results(d):
 def main():
  p=argparse.ArgumentParser();p.add_argument('--catalog-csv');p.add_argument('--school-csv');p.add_argument('--deep',action='store_true');p.add_argument('--all',action='store_true');p.add_argument('--offline',action='store_true');args=p.parse_args()
  if args.catalog_csv:import_catalog(args.catalog_csv,args.school_csv)
- d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));apply_review(d);apply_results(d)
+ d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));apply_school_directory(d);apply_review(d);apply_results(d)
  if args.offline:write(d);return
  # Keep the next shard in the catalog so a delayed scheduler does not skip schools.
  year=NOW.year+(NOW.month>=7);d['year']=max(d.get('year',year),year)

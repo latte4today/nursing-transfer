@@ -1,0 +1,734 @@
+{
+  "source": "https://www.data.go.kr/data/15107736/standard.do",
+  "schools": {
+    "한국방송통신대": {
+      "domain": "knou.ac.kr",
+      "homepage": "https://www.knou.ac.kr/",
+      "sourceName": "한국방송통신대학교"
+    },
+    "삼육보건대": {
+      "domain": "shu.ac.kr",
+      "homepage": "https://www.shu.ac.kr/",
+      "sourceName": "삼육보건대학교"
+    },
+    "서울여자간호대": {
+      "domain": "snjc.ac.kr",
+      "homepage": "https://www.snjc.ac.kr/",
+      "sourceName": "서울여자간호대학교"
+    },
+    "서일대": {
+      "domain": "seoil.ac.kr",
+      "homepage": "https://www.seoil.ac.kr/",
+      "sourceName": "서일대학교"
+    },
+    "화성의과학대": {
+      "domain": "hsmu.ac.kr",
+      "homepage": "https://www.hsmu.ac.kr/",
+      "sourceName": "화성의과학대학교"
+    },
+    "경민대": {
+      "domain": "kyungmin.ac.kr",
+      "homepage": "https://www.kyungmin.ac.kr/",
+      "sourceName": "경민대학교"
+    },
+    "경복대": {
+      "domain": "kbu.ac.kr",
+      "homepage": "https://www.kbu.ac.kr/",
+      "sourceName": "경복대학교"
+    },
+    "국제대": {
+      "domain": "kookje.ac.kr",
+      "homepage": "https://www.kookje.ac.kr/",
+      "sourceName": "국제대학교"
+    },
+    "두원공과대(안성)": {
+      "domain": "doowon.ac.kr",
+      "homepage": "https://www.doowon.ac.kr/",
+      "sourceName": "두원공과대학교"
+    },
+    "두원공과대(파주)": {
+      "domain": "doowon.ac.kr",
+      "homepage": "https://www.doowon.ac.kr/",
+      "sourceName": "두원공과대학교"
+    },
+    "부천대": {
+      "domain": "bc.ac.kr",
+      "homepage": "https://www.bc.ac.kr/",
+      "sourceName": "부천대학교"
+    },
+    "서정대": {
+      "domain": "seojeong.ac.kr",
+      "homepage": "https://www.seojeong.ac.kr/",
+      "sourceName": "서정대학교"
+    },
+    "수원과학대": {
+      "domain": "ssc.ac.kr",
+      "homepage": "https://www.ssc.ac.kr/",
+      "sourceName": "수원과학대학교"
+    },
+    "수원여대": {
+      "domain": "swc.ac.kr",
+      "homepage": "https://www.swc.ac.kr/",
+      "sourceName": "수원여자대학교"
+    },
+    "안산대": {
+      "domain": "ansan.ac.kr",
+      "homepage": "https://www.ansan.ac.kr/",
+      "sourceName": "안산대학교"
+    },
+    "여주대": {
+      "domain": "yit.ac.kr",
+      "homepage": "https://www.yit.ac.kr/",
+      "sourceName": "여주대학교"
+    },
+    "용인예술과학대": {
+      "domain": "ysc.ac.kr",
+      "homepage": "https://www.ysc.ac.kr/",
+      "sourceName": "용인예술과학대학교"
+    },
+    "인천가톨릭대": {
+      "domain": "iccu.ac.kr",
+      "homepage": "https://www.iccu.ac.kr/",
+      "sourceName": "인천가톨릭대학교",
+      "noticeUrl": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&sca=%ED%8E%B8%EC%9E%85%ED%95%99"
+    },
+    "재능대": {
+      "domain": "jeiu.ac.kr",
+      "homepage": "https://www.jeiu.ac.kr/",
+      "sourceName": "재능대학교"
+    },
+    "경성대": {
+      "domain": "ks.ac.kr",
+      "homepage": "https://www.ks.ac.kr/",
+      "sourceName": "경성대학교"
+    },
+    "국립부경대": {
+      "domain": "pknu.ac.kr",
+      "homepage": "https://www.pknu.ac.kr/",
+      "sourceName": "국립부경대학교"
+    },
+    "동명대": {
+      "domain": "tu.ac.kr",
+      "homepage": "https://www.tu.ac.kr/",
+      "sourceName": "동명대학교",
+      "noticeUrl": "https://www.tu.ac.kr/iphak/sub02_03.do?mode=list&srCategoryId=26&srSearchVal=&articleLimit=10"
+    },
+    "동서대": {
+      "domain": "dongseo.ac.kr",
+      "homepage": "https://www.dongseo.ac.kr/",
+      "sourceName": "동서대학교"
+    },
+    "동의대": {
+      "domain": "deu.ac.kr",
+      "homepage": "https://www.deu.ac.kr/",
+      "sourceName": "동의대학교"
+    },
+    "부산가톨릭대": {
+      "domain": "cup.ac.kr",
+      "homepage": "https://www.cup.ac.kr/",
+      "sourceName": "부산가톨릭대학교"
+    },
+    "신라대": {
+      "domain": "silla.ac.kr",
+      "homepage": "https://www.silla.ac.kr/",
+      "sourceName": "신라대학교"
+    },
+    "경남정보대": {
+      "domain": "kit.ac.kr",
+      "homepage": "https://www.kit.ac.kr/",
+      "sourceName": "경남정보대학교"
+    },
+    "대동대": {
+      "domain": "daedong.ac.kr",
+      "homepage": "https://www.daedong.ac.kr/",
+      "sourceName": "대동대학교"
+    },
+    "동의과학대": {
+      "domain": "dit.ac.kr",
+      "homepage": "https://www.dit.ac.kr/",
+      "sourceName": "동의과학대학교"
+    },
+    "부산과학기술대": {
+      "domain": "bist.ac.kr",
+      "homepage": "https://bist.ac.kr/",
+      "sourceName": "부산과학기술대학교"
+    },
+    "부산여대": {
+      "domain": "bwc.ac.kr",
+      "homepage": "https://www.bwc.ac.kr/",
+      "sourceName": "부산여자대학교"
+    },
+    "부산보건대": {
+      "domain": "bhu.ac.kr",
+      "homepage": "https://www.bhu.ac.kr/",
+      "sourceName": "부산보건대학교"
+    },
+    "계명문화대": {
+      "domain": "kmcu.ac.kr",
+      "homepage": "https://www.kmcu.ac.kr/",
+      "sourceName": "계명문화대학교"
+    },
+    "대구과학대": {
+      "domain": "tsu.ac.kr",
+      "homepage": "https://www.tsu.ac.kr/",
+      "sourceName": "대구과학대학교"
+    },
+    "대구보건대": {
+      "domain": "dhc.ac.kr",
+      "homepage": "https://www.dhc.ac.kr/",
+      "sourceName": "대구보건대학교"
+    },
+    "수성대": {
+      "domain": "sc.ac.kr",
+      "homepage": "https://www.sc.ac.kr/",
+      "sourceName": "수성대학교"
+    },
+    "영남이공대": {
+      "domain": "ync.ac.kr",
+      "homepage": "https://www.ync.ac.kr/",
+      "sourceName": "영남이공대학교"
+    },
+    "영진전문대": {
+      "domain": "yju.ac.kr",
+      "homepage": "https://www.yju.ac.kr/",
+      "sourceName": "영진전문대학교"
+    },
+    "대전대": {
+      "domain": "dju.ac.kr",
+      "homepage": "https://www.dju.ac.kr/",
+      "sourceName": "대전대학교"
+    },
+    "배재대": {
+      "domain": "pcu.ac.kr",
+      "homepage": "https://www.pcu.ac.kr/",
+      "sourceName": "배재대학교"
+    },
+    "우송대": {
+      "domain": "wsu.ac.kr",
+      "homepage": "https://www.wsu.ac.kr/",
+      "sourceName": "우송대학교(산업대)"
+    },
+    "한남대": {
+      "domain": "hannam.ac.kr",
+      "homepage": "https://www.hannam.ac.kr/",
+      "sourceName": "한남대학교"
+    },
+    "대전과학기술대": {
+      "domain": "dst.ac.kr",
+      "homepage": "https://www.dst.ac.kr/",
+      "sourceName": "대전과학기술대학교"
+    },
+    "대전보건대": {
+      "domain": "hit.ac.kr",
+      "homepage": "https://www.hit.ac.kr/",
+      "sourceName": "대전보건대학교"
+    },
+    "우송정보대": {
+      "domain": "wsi.ac.kr",
+      "homepage": "https://www.wsi.ac.kr/",
+      "sourceName": "우송정보대학"
+    },
+    "울산과학대": {
+      "domain": "uc.ac.kr",
+      "homepage": "https://www.uc.ac.kr/",
+      "sourceName": "울산과학대학교"
+    },
+    "춘해보건대": {
+      "domain": "ch.ac.kr",
+      "homepage": "https://www.ch.ac.kr/",
+      "sourceName": "춘해보건대학교"
+    },
+    "광주대": {
+      "domain": "gwangju.ac.kr",
+      "homepage": "https://www.gwangju.ac.kr/",
+      "sourceName": "광주대학교",
+      "noticeUrl": "https://iphak.gwangju.ac.kr/?d=transfer02&src_category=12"
+    },
+    "광주여대": {
+      "domain": "kwu.ac.kr",
+      "homepage": "https://www.kwu.ac.kr/",
+      "sourceName": "광주여자대학교"
+    },
+    "남부대": {
+      "domain": "nambu.ac.kr",
+      "homepage": "https://www.nambu.ac.kr/",
+      "sourceName": "남부대학교"
+    },
+    "송원대": {
+      "domain": "songwon.ac.kr",
+      "homepage": "https://www.songwon.ac.kr/",
+      "sourceName": "송원대학교"
+    },
+    "광주보건대": {
+      "domain": "ghu.ac.kr",
+      "homepage": "https://www.ghu.ac.kr/",
+      "sourceName": "광주보건대학교"
+    },
+    "기독간호대": {
+      "domain": "ccn.ac.kr",
+      "homepage": "https://ccn.ac.kr/",
+      "sourceName": "기독간호대학교"
+    },
+    "동강대": {
+      "domain": "dkc.ac.kr",
+      "homepage": "https://www.dkc.ac.kr/",
+      "sourceName": "동강대학교"
+    },
+    "서영대(광주)": {
+      "domain": "seoyeong.ac.kr",
+      "homepage": "https://www.seoyeong.ac.kr/",
+      "sourceName": "서영대학교"
+    },
+    "조선간호대": {
+      "domain": "cnc.ac.kr",
+      "homepage": "https://www.cnc.ac.kr/",
+      "sourceName": "조선간호대학교"
+    },
+    "경동대": {
+      "domain": "kduniv.ac.kr",
+      "homepage": "https://www.kduniv.ac.kr/",
+      "sourceName": "경동대학교"
+    },
+    "상지대": {
+      "domain": "sangji.ac.kr",
+      "homepage": "https://www.sangji.ac.kr/",
+      "sourceName": "상지대학교"
+    },
+    "강릉영동대": {
+      "domain": "gyu.ac.kr",
+      "homepage": "https://www.gyu.ac.kr/",
+      "sourceName": "강릉영동대학교"
+    },
+    "세경대": {
+      "domain": "saekyung.ac.kr",
+      "homepage": "https://www.saekyung.ac.kr/",
+      "sourceName": "세경대학교"
+    },
+    "송곡대": {
+      "domain": "songgok.ac.kr",
+      "homepage": "https://www.songgok.ac.kr/",
+      "sourceName": "송곡대학교"
+    },
+    "송호대": {
+      "domain": "songho.ac.kr",
+      "homepage": "https://www.songho.ac.kr/",
+      "sourceName": "송호대학교"
+    },
+    "한림성심대": {
+      "domain": "hsc.ac.kr",
+      "homepage": "https://www.hsc.ac.kr/",
+      "sourceName": "한림성심대학교"
+    },
+    "가톨릭꽃동네대": {
+      "domain": "kkot.ac.kr",
+      "homepage": "https://www.kkot.ac.kr/",
+      "sourceName": "가톨릭꽃동네대학교"
+    },
+    "국립한국교통대": {
+      "domain": "ut.ac.kr",
+      "homepage": "https://www.ut.ac.kr/",
+      "sourceName": "국립한국교통대학교"
+    },
+    "극동대": {
+      "domain": "kdu.ac.kr",
+      "homepage": "https://www.kdu.ac.kr/",
+      "sourceName": "극동대학교"
+    },
+    "세명대": {
+      "domain": "semyung.ac.kr",
+      "homepage": "https://www.semyung.ac.kr/",
+      "sourceName": "세명대학교"
+    },
+    "유원대": {
+      "domain": "u1.ac.kr",
+      "homepage": "https://www.u1.ac.kr/",
+      "sourceName": "유원대학교",
+      "noticeUrl": "https://www.u1.ac.kr/ipsi/main.do#tab01"
+    },
+    "중원대": {
+      "domain": "jwu.ac.kr",
+      "homepage": "https://www.jwu.ac.kr/",
+      "sourceName": "중원대학교"
+    },
+    "청주대": {
+      "domain": "cju.ac.kr",
+      "homepage": "https://www.cju.ac.kr/",
+      "sourceName": "청주대학교"
+    },
+    "강동대": {
+      "domain": "gangdong.ac.kr",
+      "homepage": "https://www.gangdong.ac.kr/",
+      "sourceName": "강동대학교"
+    },
+    "대원대": {
+      "domain": "daewon.ac.kr",
+      "homepage": "https://www.daewon.ac.kr/",
+      "sourceName": "대원대학교"
+    },
+    "충북보건과학대": {
+      "domain": "chsu.ac.kr",
+      "homepage": "https://www.chsu.ac.kr/",
+      "sourceName": "충북보건과학대학교"
+    },
+    "충청대": {
+      "domain": "ok.ac.kr",
+      "homepage": "https://www.ok.ac.kr/",
+      "sourceName": "충청대학교"
+    },
+    "나사렛대": {
+      "domain": "kornu.ac.kr",
+      "homepage": "https://www.kornu.ac.kr/",
+      "sourceName": "나사렛대학교"
+    },
+    "남서울대": {
+      "domain": "nsu.ac.kr",
+      "homepage": "https://www.nsu.ac.kr/",
+      "sourceName": "남서울대학교(산업대)"
+    },
+    "백석대": {
+      "domain": "bu.ac.kr",
+      "homepage": "https://www.bu.ac.kr/",
+      "sourceName": "백석대학교"
+    },
+    "선문대": {
+      "domain": "sunmoon.ac.kr",
+      "homepage": "https://www.sunmoon.ac.kr/",
+      "sourceName": "선문대학교"
+    },
+    "중부대": {
+      "domain": "joongbu.ac.kr",
+      "homepage": "https://www.joongbu.ac.kr/",
+      "sourceName": "중부대학교"
+    },
+    "청운대": {
+      "domain": "chungwoon.ac.kr",
+      "homepage": "https://www.chungwoon.ac.kr/",
+      "sourceName": "청운대학교"
+    },
+    "한서대": {
+      "domain": "hanseo.ac.kr",
+      "homepage": "https://www.hanseo.ac.kr/",
+      "sourceName": "한서대학교"
+    },
+    "호서대": {
+      "domain": "hoseo.ac.kr",
+      "homepage": "https://www.hoseo.ac.kr/",
+      "sourceName": "호서대학교"
+    },
+    "백석문화대": {
+      "domain": "bscu.ac.kr",
+      "homepage": "https://www.bscu.ac.kr/",
+      "sourceName": "백석문화대학교"
+    },
+    "신성대": {
+      "domain": "shinsung.ac.kr",
+      "homepage": "https://www.shinsung.ac.kr/",
+      "sourceName": "신성대학교"
+    },
+    "혜전대": {
+      "domain": "hj.ac.kr",
+      "homepage": "https://www.hj.ac.kr/",
+      "sourceName": "혜전대학교"
+    },
+    "국립군산대": {
+      "domain": "kunsan.ac.kr",
+      "homepage": "https://www.kunsan.ac.kr/",
+      "sourceName": "국립군산대학교"
+    },
+    "우석대": {
+      "domain": "woosuk.ac.kr",
+      "homepage": "https://www.woosuk.ac.kr/",
+      "sourceName": "우석대학교"
+    },
+    "예수대": {
+      "domain": "jesus.ac.kr",
+      "homepage": "https://www.jesus.ac.kr/",
+      "sourceName": "예수대학교",
+      "noticeUrl": "https://jesus.ac.kr/enter/?menu=190"
+    },
+    "한일장신대": {
+      "domain": "hanil.ac.kr",
+      "homepage": "https://www.hanil.ac.kr/",
+      "sourceName": "한일장신대학교"
+    },
+    "호원대": {
+      "domain": "howon.ac.kr",
+      "homepage": "https://www.howon.ac.kr/",
+      "sourceName": "호원대학교"
+    },
+    "군산간호대": {
+      "domain": "kcn.ac.kr",
+      "homepage": "https://www.kcn.ac.kr/",
+      "sourceName": "군산간호대학교"
+    },
+    "군장대": {
+      "domain": "kunjang.ac.kr",
+      "homepage": "https://www.kunjang.ac.kr/",
+      "sourceName": "군장대학교"
+    },
+    "전주비전대": {
+      "domain": "jvision.ac.kr",
+      "homepage": "https://www.jvision.ac.kr/",
+      "sourceName": "전주비전대학교"
+    },
+    "국립목포대": {
+      "domain": "mokpo.ac.kr",
+      "homepage": "https://www.mokpo.ac.kr/",
+      "sourceName": "국립목포대학교"
+    },
+    "국립순천대": {
+      "domain": "scnu.ac.kr",
+      "homepage": "https://www.scnu.ac.kr/",
+      "sourceName": "국립순천대학교"
+    },
+    "동신대": {
+      "domain": "dsu.ac.kr",
+      "homepage": "https://www.dsu.ac.kr/",
+      "sourceName": "동신대학교"
+    },
+    "목포가톨릭대": {
+      "domain": "mcu.ac.kr",
+      "homepage": "https://www.mcu.ac.kr/",
+      "sourceName": "목포가톨릭대학교",
+      "noticeUrl": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000"
+    },
+    "세한대": {
+      "domain": "sehan.ac.kr",
+      "homepage": "https://www.sehan.ac.kr/",
+      "sourceName": "세한대학교"
+    },
+    "초당대": {
+      "domain": "cdu.ac.kr",
+      "homepage": "https://www.cdu.ac.kr/",
+      "sourceName": "초당대학교"
+    },
+    "광양보건대": {
+      "domain": "gy.ac.kr",
+      "homepage": "https://www.gy.ac.kr/",
+      "sourceName": "광양보건대학교"
+    },
+    "동아보건대": {
+      "domain": "duh.ac.kr",
+      "homepage": "https://www.duh.ac.kr/",
+      "sourceName": "동아보건대학교"
+    },
+    "목포과학대": {
+      "domain": "msu.ac.kr",
+      "homepage": "https://www.msu.ac.kr/",
+      "sourceName": "목포과학대학교"
+    },
+    "순천제일대": {
+      "domain": "suncheon.ac.kr",
+      "homepage": "https://www.suncheon.ac.kr/",
+      "sourceName": "순천제일대학교"
+    },
+    "전남과학대": {
+      "domain": "cntu.ac.kr",
+      "homepage": "https://www.cntu.ac.kr/",
+      "sourceName": "전남과학대학교"
+    },
+    "청암대": {
+      "domain": "ca.ac.kr",
+      "homepage": "https://ca.ac.kr/",
+      "sourceName": "청암대학교",
+      "noticeUrl": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56"
+    },
+    "한영대": {
+      "domain": "hanyeong.ac.kr",
+      "homepage": "https://www.hanyeong.ac.kr/",
+      "sourceName": "한영대학교"
+    },
+    "경일대": {
+      "domain": "kiu.ac.kr",
+      "homepage": "https://www.kiu.ac.kr/",
+      "sourceName": "경일대학교"
+    },
+    "국립경국대": {
+      "domain": "andong.ac.kr",
+      "homepage": "https://www.andong.ac.kr/",
+      "sourceName": "국립경국대학교"
+    },
+    "김천대": {
+      "domain": "gimcheon.ac.kr",
+      "homepage": "https://www.gimcheon.ac.kr/",
+      "sourceName": "김천대학교"
+    },
+    "대구한의대": {
+      "domain": "dhu.ac.kr",
+      "homepage": "https://www.dhu.ac.kr/",
+      "sourceName": "대구한의대학교"
+    },
+    "동양대": {
+      "domain": "dyu.ac.kr",
+      "homepage": "https://www.dyu.ac.kr/",
+      "sourceName": "동양대학교"
+    },
+    "신경주대": {
+      "domain": "sgu.ac.kr",
+      "homepage": "https://sgu.ac.kr/ko/main.php",
+      "sourceName": "신경주대학교"
+    },
+    "위덕대": {
+      "domain": "uu.ac.kr",
+      "homepage": "https://www.uu.ac.kr/",
+      "sourceName": "위덕대학교"
+    },
+    "가톨릭상지대": {
+      "domain": "csj.ac.kr",
+      "homepage": "https://www.csj.ac.kr/",
+      "sourceName": "가톨릭상지대학교"
+    },
+    "경북과학대": {
+      "domain": "kbsu.ac.kr",
+      "homepage": "https://www.kbsu.ac.kr/",
+      "sourceName": "경북과학대학교"
+    },
+    "경북보건대": {
+      "domain": "gch.ac.kr",
+      "homepage": "https://www.gch.ac.kr/",
+      "sourceName": "경북보건대학교"
+    },
+    "경북전문대": {
+      "domain": "kbc.ac.kr",
+      "homepage": "https://www.kbc.ac.kr/",
+      "sourceName": "경북전문대학교"
+    },
+    "구미대": {
+      "domain": "gumi.ac.kr",
+      "homepage": "https://www.gumi.ac.kr/",
+      "sourceName": "구미대학교"
+    },
+    "문경대": {
+      "domain": "mkc.ac.kr",
+      "homepage": "https://www.mkc.ac.kr/",
+      "sourceName": "문경대학교"
+    },
+    "선린대": {
+      "domain": "sunlin.ac.kr",
+      "homepage": "https://www.sunlin.ac.kr/",
+      "sourceName": "선린대학교"
+    },
+    "안동과학대": {
+      "domain": "asc.ac.kr",
+      "homepage": "https://www.asc.ac.kr/",
+      "sourceName": "안동과학대학교"
+    },
+    "영남외국어대": {
+      "domain": "yflc.ac.kr",
+      "homepage": "https://www.yflc.ac.kr/",
+      "sourceName": "영남외국어대학"
+    },
+    "포항대": {
+      "domain": "pohang.ac.kr",
+      "homepage": "https://www.pohang.ac.kr/",
+      "sourceName": "포항대학교"
+    },
+    "호산대": {
+      "domain": "hosan.ac.kr",
+      "homepage": "https://www.hosan.ac.kr/",
+      "sourceName": "호산대학교"
+    },
+    "가야대": {
+      "domain": "kaya.ac.kr",
+      "homepage": "https://www.kaya.ac.kr/",
+      "sourceName": "가야대학교(김해)"
+    },
+    "경남대": {
+      "domain": "kyungnam.ac.kr",
+      "homepage": "https://www.kyungnam.ac.kr/",
+      "sourceName": "경남대학교",
+      "noticeUrl": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2"
+    },
+    "국립창원대": {
+      "domain": "changwon.ac.kr",
+      "homepage": "https://www.changwon.ac.kr/",
+      "sourceName": "국립창원대학교(남해캠퍼스)"
+    },
+    "영산대(양산)": {
+      "domain": "ysu.ac.kr",
+      "homepage": "https://www.ysu.ac.kr/",
+      "sourceName": "영산대학교(양산)"
+    },
+    "거제대": {
+      "domain": "koje.ac.kr",
+      "homepage": "https://www.koje.ac.kr/",
+      "sourceName": "거제대학교"
+    },
+    "김해대": {
+      "domain": "gimhae.ac.kr",
+      "homepage": "https://www.gimhae.ac.kr/",
+      "sourceName": "김해대학교"
+    },
+    "동원과학기술대": {
+      "domain": "dist.ac.kr",
+      "homepage": "https://www.dist.ac.kr/",
+      "sourceName": "동원과학기술대학교"
+    },
+    "마산대": {
+      "domain": "masan.ac.kr",
+      "homepage": "https://www.masan.ac.kr/",
+      "sourceName": "마산대학교",
+      "noticeUrl": "https://www.masan.ac.kr/info/CMS/Board/Board.do?mCode=MN058"
+    },
+    "진주보건대": {
+      "domain": "jhc.ac.kr",
+      "homepage": "https://www.jhc.ac.kr/",
+      "sourceName": "진주보건대학교"
+    },
+    "창원문성대": {
+      "domain": "cmu.ac.kr",
+      "homepage": "https://www.cmu.ac.kr/",
+      "sourceName": "창원문성대학교"
+    },
+    "제주관광대": {
+      "domain": "jtu.ac.kr",
+      "homepage": "https://www.jtu.ac.kr/",
+      "sourceName": "제주관광대학교"
+    },
+    "제주한라대": {
+      "domain": "chu.ac.kr",
+      "homepage": "https://www.chu.ac.kr/",
+      "sourceName": "제주한라대학교"
+    },
+    "국립창원대(거창)": {
+      "domain": "changwon.ac.kr",
+      "homepage": "https://www.changwon.ac.kr/",
+      "sourceName": "국립창원대학교(남해캠퍼스)"
+    },
+    "상명대(천안)": {
+      "domain": "smuc.ac.kr",
+      "homepage": "https://www.smuc.ac.kr/",
+      "sourceName": "상명대학교"
+    },
+    "창신대": {
+      "domain": "cs.ac.kr",
+      "homepage": "https://www.cs.ac.kr/",
+      "sourceName": "창신대학교"
+    },
+    "대경대(경산)": {
+      "domain": "tk.ac.kr",
+      "homepage": "https://www.tk.ac.kr/",
+      "sourceName": "대경대학교"
+    },
+    "신구대": {
+      "domain": "shingu.ac.kr",
+      "homepage": "https://www.shingu.ac.kr/",
+      "sourceName": "신구대학교"
+    },
+    "연성대": {
+      "domain": "yeonsung.ac.kr",
+      "homepage": "https://www.yeonsung.ac.kr/",
+      "sourceName": "연성대학교"
+    },
+    "원광보건대": {
+      "domain": "wu.ac.kr",
+      "homepage": "https://www.wu.ac.kr/",
+      "sourceName": "원광보건대학교"
+    },
+    "유한대": {
+      "domain": "yuhan.ac.kr",
+      "homepage": "https://www.yuhan.ac.kr/",
+      "sourceName": "유한대학교"
+    }
+  }
+}

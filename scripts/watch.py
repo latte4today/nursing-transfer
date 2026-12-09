@@ -1,7 +1,7 @@
 """Fast direct official notice scan. No RSS (index delay), no git commits per poll."""
 import concurrent.futures as cf, json, os, re, sys, urllib.parse as up
 from bs4 import BeautifulSoup
-from update import DATA, get, notice_links, official
+from update import DATA, apply_school_directory, get, notice_links, official
 from refresh_guidelines import BOARD, CATHOLIC
 from guideline_sources import board_urls
 PAT=re.compile(r'편입\s*(?:학|생)?')
@@ -31,7 +31,9 @@ def scan(s):
  return ({'school':s['id'],'items':list(items.values())[:150]} if good else None,errs)
 def main():
  import requests
- d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));schools=[s for s in d['schools'] if board_urls(s) or s.get('resultUrls')];checks=[];failed=0
+ d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'))
+ apply_school_directory(d)
+ schools=[s for s in d['schools'] if board_urls(s) or s.get('resultUrls')];checks=[];failed=0
  with cf.ThreadPoolExecutor(max_workers=4) as ex:
   for s,(r,errs) in zip(schools,ex.map(scan,schools)):
    if r:checks.append(r)

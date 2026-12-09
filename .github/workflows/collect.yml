@@ -6,7 +6,9 @@ on:
       - .github/workflows/collect.yml
       - scripts/refresh_guidelines.py
       - scripts/guideline_sources.py
+      - scripts/school_domains.json
       - scripts/audit.py
+      - scripts/publish_catalog.sh
       - scripts/refresh_schedules.py
       - scripts/update.py
       - scripts/watch.py
@@ -52,7 +54,9 @@ jobs:
           import concurrent.futures, json
           from watch import DATA, scan
           from guideline_sources import board_urls
+          from update import apply_school_directory
           data = json.loads((DATA / 'catalog.json').read_text(encoding='utf-8'))
+          apply_school_directory(data)
           schools = [s for s in data['schools'] if board_urls(s) or s.get('resultUrls')]
           with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
               results = list(pool.map(scan, schools))
@@ -119,6 +123,11 @@ jobs:
         timeout-minutes: 4
         continue-on-error: true
         run: python scripts/refresh_schedules.py
+      - name: Publish detected guidelines and verified schedules
+        id: fast_publication
+        run: |
+          python scripts/audit.py
+          bash scripts/publish_catalog.sh
       - name: Collect public documents
         if: steps.catalog.outputs.due == 'true'
         id: collection
@@ -126,22 +135,14 @@ jobs:
         continue-on-error: true
         run: python scripts/update.py --deep
       - name: Verify catalog consistency
+        if: steps.catalog.outputs.due == 'true'
         run: python scripts/audit.py
       - name: Publish verified changes and collection status
+        if: steps.catalog.outputs.due == 'true'
         id: publication
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/data
-          echo 'changed=false' >> "$GITHUB_OUTPUT"
-          if ! git diff --cached --quiet; then
-            git commit -m 'Refresh verified admissions data and record collection status'
-            git pull --rebase origin main
-            git push origin HEAD:main
-            echo 'changed=true' >> "$GITHUB_OUTPUT"
-          fi
+        run: bash scripts/publish_catalog.sh
       - name: Verify the latest collection on the public site
-        if: github.event_name == 'push' || steps.publication.outputs.changed == 'true'
+        if: github.event_name == 'push' || steps.fast_publication.outputs.changed == 'true' || steps.publication.outputs.changed == 'true'
         run: |
           python - <<'PY'
           import json, time
