@@ -240,7 +240,8 @@ function renderSchedule(s, expanded=false) {
 }
 function render(){renderPicked();selected=filter();const sort=$('#sort').value;const desc=(a,b)=>a===null?b===null?0:1:b===null?-1:b-a;selected.sort((a,b)=>Number(seat(a)===null)-Number(seat(b)===null)||({seats:()=>desc(seat(a),seat(b)),change:()=>desc(change(a),change(b)),last:()=>desc(seat(a,yr()-1),seat(b,yr()-1)),competition:()=>{let x=rec(a)?.competition??null,y=rec(b)?.competition??null;return x===null?(y===null?0:1):y===null?-1:x-y},name:()=>0,region:()=>a.region.localeCompare(b.region,'ko')}[sort]())||a.name.localeCompare(b.name,'ko'));
 $('#count').textContent=selected.length;
-$('#coverageSummary').textContent=`${yr()}학년도 모집인원 공식 확인 ${schools.filter(s=>seat(s)!==null).length}/${schools.length}곳 · 서류 제출 방법 확인 ${schools.filter(s=>submissionFor(s).length).length}곳 · 공식 모집요강 링크 ${Object.keys(data.officialGuidelines?.[yr()] || {}).length}곳 · 공지 감시 주소 등록 ${schools.filter(s=>s.noticeUrl||s.resultUrls?.length).length}곳 · 지도 위치 확인 ${schools.filter(hasCampusLocation).length}곳`;
+const checked = schools.filter(s => data.nationalCoverage?.[yr()]?.[s.id]?.attempted).length;
+$('#coverageSummary').textContent=`${yr()}학년도 모집인원 공식 확인 ${schools.filter(s=>rec(s)?.status==='공식 확인').length}/${schools.length}곳 · 서류 제출 방법 확인 ${schools.filter(s=>submissionFor(s).length).length}곳 · 공식 모집요강 링크 ${Object.keys(data.officialGuidelines?.[yr()] || {}).length}곳 · 전국 점검 기록 ${checked}/${schools.length}곳`;
 $('#savedCount').textContent=saved.size;
 $('#admissionChart').hidden=tab!=='schools';
 if(tab==='schools'){
@@ -362,4 +363,37 @@ if (Number.isInteger(data.crawl?.attempted) && Number.isInteger(data.crawl?.succ
   detail.className = 'muted';
   detail.textContent = `최근 상세 수집 ${data.crawl.attempted}곳 점검 · ${data.crawl.success}곳 오류 없이 처리 · ${data.crawl.checked}`;
   $('#auditSummary').append(detail);
+}
+
+const nationalRows = data.nationalCoverage?.[maxYear] || {};
+if (Object.keys(nationalRows).length) {
+  const panel = document.createElement('details');
+  panel.innerHTML = `<summary>${maxYear}학년도 전국 학교별 확인 기록</summary>
+    <p class="muted">최근 점검 결과와 모집인원 확인 여부를 학교별로 볼 수 있습니다.</p>
+    <label>학교 검색 <input type="search" placeholder="대학 또는 캠퍼스명"></label>
+    <div class="table-wrap"><table>
+    <thead><tr><th scope="col">대학·캠퍼스</th><th scope="col">공식 모집인원</th><th scope="col">최근 점검</th><th scope="col">공식 경로</th></tr></thead>
+    <tbody></tbody></table></div>`;
+  const search = panel.querySelector('input');
+  const rows = panel.querySelector('tbody');
+  const ordered = [...schools].sort((left, right) => left.name.localeCompare(right.name, 'ko'));
+  function renderNationalRows() {
+    const query = search.value.replace(/\s/g, '').toLowerCase();
+    rows.innerHTML = ordered.filter(school => school.name.replace(/\s/g, '').toLowerCase().includes(query))
+      .map(school => {
+        const check = nationalRows[school.id];
+        const record = rec(school, maxYear);
+        const link = a(record?.source, '모집인원 출처') || a(check?.notice?.url, '모집요강 공지') ||
+          a(school.noticeUrl || check?.board, '편입 공지') || a(school.admissionUrl, '입학처') ||
+          a(school.universityHomepage, '대학 홈페이지');
+        const quota = record?.status === '공식 확인' ? (record.seats === 0 ? '미선발 (0명)' : `${record.seats}명`) : '미확인';
+        const timestamp = check?.attempted?.slice(0, 16).replace('T', ' ');
+        return `<tr><th scope="row">${esc(school.name)}</th><td>${quota}</td>
+          <td>${esc(check?.state || '첫 점검 대기')}${timestamp ? '<br><small>' + esc(timestamp) + ' KST</small>' : ''}</td>
+          <td>${link || '주소 확인 중'}</td></tr>`;
+      }).join('') || '<tr><td colspan="4">검색 결과가 없습니다.</td></tr>';
+  }
+  search.addEventListener('input', renderNationalRows);
+  panel.addEventListener('toggle', () => { if (panel.open && !rows.childElementCount) renderNationalRows(); });
+  $('#auditSummary').append(panel);
 }

@@ -1,6 +1,13 @@
 """Public admissions pages with year-independent addresses."""
 
 BOARDS = {
+    '가천대': ('https://admission.gachon.ac.kr/admission/html/transfer/notice.asp',),
+    '경남정보대': ('https://www.kit.ac.kr/iphak/transfer',),
+    '광주보건대': ('https://ipsi.ghu.ac.kr/TransferToAnotherSchool',),
+    '동아대': ('https://ent.donga.ac.kr/admission/html/transfer/notice.asp',),
+    '제주대': ('https://ibsi.jejunu.ac.kr/10000048?mode=list',),
+    '전남대': ('https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&cate=1569',),
+    '대구대': ('https://ipsi.daegu.ac.kr/kor/article/ATCL4?pageIndex=1',),
     '고려대': ('https://oku.korea.ac.kr/oku/index.do',),
     '삼육대': ('https://ipsi.syu.ac.kr/2016_syu/main/main.asp',),
     '성신여대': ('https://ipsi.sungshin.ac.kr/main/',),
@@ -17,6 +24,9 @@ BOARDS = {
 }
 
 GUIDE_PAGES = {
+    '제주대': ('https://ibsi.jejunu.ac.kr/10000022',),
+    '거제대': ('https://enter.koje.ac.kr/enter/content/6',),
+    '대구대': ('https://ipsi.daegu.ac.kr/kor/27/pdfViewer/CAT075',),
     '가천대': ('https://admission.gachon.ac.kr/admission/html/transfer/guide.asp',
              'https://admission.gachon.ac.kr/admission/html/transfer/guide2.asp'),
     '광주대': ('https://iphak.gwangju.ac.kr/index?d=transfer01',),

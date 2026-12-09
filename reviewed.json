@@ -1,5 +1,95 @@
 [
   {
+    "school": "경성대",
+    "year": 2027,
+    "seats": 4,
+    "track": "정원 내 일반편입",
+    "source": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk=#page=10",
+    "sourcePage": 10,
+    "sourceSection": "모집단위 및 모집인원",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "officialListing": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044&mode=view&mgr_seq=13&board_seq=181030",
+    "evidence": "간호학과 정원 내 일반편입 모집 4명.",
+    "checked": "2026-12-10",
+    "scheduleSource": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk=#page=5",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-15 09:00 ~ 2026-12-17 17:00",
+      "서류 제출": "2026-12-15 09:30 ~ 2026-12-18 17:00",
+      "면접": "2027-01-25 15:00",
+      "합격자 발표": "2027-02-11 15:00",
+      "등록금 납부": "2027-02-12 09:30 ~ 16:00"
+    }
+  },
+  {
+    "school": "경운대",
+    "year": 2027,
+    "seats": 6,
+    "track": "정원 내 일반편입",
+    "source": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf#page=16",
+    "sourcePage": 16,
+    "sourceSection": "모집단위 및 모집인원",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "officialListing": "https://www.ikw.ac.kr/ipsi/page/2422/1763.tc",
+    "evidence": "간호학과 정원 내 일반편입 모집 6명.",
+    "checked": "2026-12-10",
+    "scheduleSource": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf#page=15",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-08 ~ 2026-12-14 18:00",
+      "서류 제출": "2026-12-28 18:00 도착 마감",
+      "합격자 발표": "2027-01-11 16:00 예정",
+      "등록금 납부": "2027-01-12 ~ 2027-01-14 16:00"
+    }
+  },
+  {
+    "school": "우송대",
+    "year": 2027,
+    "seats": 6,
+    "track": "정원 내 일반편입",
+    "source": "https://ent.wsu.ac.kr/board/download.jsp?file=KO2OuOyehe2VmSkyMDI37ZWZ64WE64PLUSEIOyasOyGoeuMgO2Vmeq1kCDtjrjsnoXsg50g66qo7KeR7JqU6rCVLnBkZgEQUALEQUAL&ek=e6292942e64495b33fc0d6693bbc5605&id=298361#page=2",
+    "sourcePage": 2,
+    "sourceSection": "모집단위 및 모집인원",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "officialListing": "https://ent.wsu.ac.kr/board/read.jsp?id=270292&code=einfo0601",
+    "evidence": "간호학과 정원 내 일반편입 모집 6명.",
+    "checked": "2026-12-10",
+    "scheduleSource": "https://ent.wsu.ac.kr/board/download.jsp?file=KO2OuOyehe2VmSkyMDI37ZWZ64WE64PLUSEIOyasOyGoeuMgO2Vmeq1kCDtjrjsnoXsg50g66qo7KeR7JqU6rCVLnBkZgEQUALEQUAL&ek=e6292942e64495b33fc0d6693bbc5605&id=298361#page=4",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-21 ~ 2027-01-11 17:00",
+      "서류 제출": "2027-01-14 17:00 도착 마감",
+      "면접": "2027-01-19",
+      "합격자 발표": "2027-01-28 10:00",
+      "등록금 납부": "2027-01-29 ~ 2027-02-01"
+    },
+    "methods": [
+      "학점",
+      "면접"
+    ]
+  },
+  {
+    "school": "제주대",
+    "year": 2027,
+    "seats": 5,
+    "track": "정원 내 일반편입",
+    "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202612/c3ab2d0ff2381c5e24e1609aafac5d5d.pdf#page=8",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 8,
+    "sourceSection": "Ⅲ. 모집단위 및 모집인원",
+    "officialListing": "https://ibsi.jejunu.ac.kr/10000048?bbs_seq=46701&mode=view",
+    "evidence": "간호학과 정원 내 일반편입 5명, 학사편입 3명은 별도 기재.",
+    "checked": "2026-12-10",
+    "scheduleSource": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202612/c3ab2d0ff2381c5e24e1609aafac5d5d.pdf#page=6",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-14 10:00 ~ 2026-12-18 18:00",
+      "서류 제출": "2026-12-14 10:00 ~ 2026-12-23 18:00",
+      "합격자 발표": "2027-02-03 10:00",
+      "등록금 납부": "2027-02-03 10:00 ~ 2027-02-05 16:00"
+    }
+  },
+  {
     "school": "경북대",
     "year": 2027,
     "seats": 10,

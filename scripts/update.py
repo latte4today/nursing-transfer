@@ -352,6 +352,8 @@ def apply_school_directory(data):
    school.update(domain=record['domain'],universityHomepage=record['homepage'],domainSource=records['source'])
   if not school.get('noticeUrl') and official(record.get('noticeUrl',''),school['domain']):
    school['noticeUrl']=record['noticeUrl']
+  if not school.get('admissionUrl') and official(record.get('admissionUrl',''),school['domain']):
+   school['admissionUrl']=record['admissionUrl']
 
 def apply_review(d):
  path=ROOT/'reviewed.json'
@@ -410,10 +412,13 @@ def apply_submissions(data):
 
 
 def main():
+ from check_coverage import apply_coverage, scan as scan_national_coverage
  p=argparse.ArgumentParser();p.add_argument('--catalog-csv');p.add_argument('--school-csv');p.add_argument('--deep',action='store_true');p.add_argument('--all',action='store_true');p.add_argument('--offline',action='store_true');args=p.parse_args()
  if args.catalog_csv:import_catalog(args.catalog_csv,args.school_csv)
  d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));apply_school_directory(d);apply_review(d);apply_results(d);apply_submissions(d)
+ apply_coverage(d)
  if args.offline:write(d);return
+ if args.deep:scan_national_coverage(d,0 if args.all else 54)
  # Keep the next shard in the catalog so a delayed scheduler does not skip schools.
  year=NOW.year+(NOW.month>=7);d['year']=max(d.get('year',year),year)
  bucket=d.get('crawl',{}).get('nextBucket',int(NOW.timestamp()//21600)%4)

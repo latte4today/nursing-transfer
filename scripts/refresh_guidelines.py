@@ -128,7 +128,7 @@ def refresh_catholic(data):
 
 
 EXCLUDED = re.compile('외국인|재외국민|수시|정시|연계교육|반도체|군위탁|재직자|기본계획|시행계획|사전|예정|추가모집|지원자격변경')
-GUIDE = re.compile(r'편입(?:학)?(?:전형|모집)?모집요강|편입(?:학)?모집요강')
+GUIDE = re.compile(r'편입(?:학|생)?(?:전형|모집)?모집요강')
 PDF_LIMIT = 40 * 1024 * 1024
 
 

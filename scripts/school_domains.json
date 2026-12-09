@@ -1,6 +1,23 @@
 {
   "source": "https://www.data.go.kr/data/15107736/standard.do",
   "schools": {
+    "대구대": {
+      "domain": "daegu.ac.kr",
+      "homepage": "https://www.daegu.ac.kr/",
+      "admissionUrl": "https://ipsi.daegu.ac.kr/kor",
+      "sourceName": "대구대학교"
+    },
+    "서영대(파주)": {
+      "domain": "seoyeong.ac.kr",
+      "homepage": "https://igapa.seoyeong.ac.kr/pjipsi/main.do",
+      "admissionUrl": "https://igapa.seoyeong.ac.kr/pjipsi/main.do",
+      "sourceName": "서영대학교 파주캠퍼스"
+    },
+    "국군간호사관학교": {
+      "domain": "kafna.ac.kr",
+      "homepage": "https://www.kafna.ac.kr/",
+      "sourceName": "국군간호사관학교"
+    },
     "한국방송통신대": {
       "domain": "knou.ac.kr",
       "homepage": "https://www.knou.ac.kr/",
