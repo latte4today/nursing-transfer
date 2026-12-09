@@ -3,8 +3,8 @@
   "rosterSource": "https://www.kabone.or.kr/mainbusin/nurse01perform.do",
   "officialRosterReference": "2026-11-23 기준 공식 화면 225개 프로그램. 인증·운영·일반편입 모집 여부는 각각 별도 확인.",
   "candidateCount": 206,
-  "officialCurrentSeatCount": 13,
-  "verifiedSeatRecords": 63,
+  "officialCurrentSeatCount": 14,
+  "verifiedSeatRecords": 64,
   "officialNoticeConfigured": 16,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
@@ -17,7 +17,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": true,
       "verifiedSeatYears": [
-        2026
+        2026,
+        2027
       ],
       "referenceYears": [],
       "officialResultCount": 0,
