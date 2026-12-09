@@ -3,8 +3,8 @@
   "rosterSource": "https://www.kabone.or.kr/mainbusin/nurse01perform.do",
   "officialRosterReference": "2026-11-23 기준 공식 화면 225개 프로그램. 인증·운영·일반편입 모집 여부는 각각 별도 확인.",
   "candidateCount": 206,
-  "officialCurrentSeatCount": 28,
-  "verifiedSeatRecords": 78,
+  "officialCurrentSeatCount": 32,
+  "verifiedSeatRecords": 82,
   "officialNoticeConfigured": 64,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
@@ -1285,7 +1285,9 @@
       "region": "대구",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": true,
-      "verifiedSeatYears": [],
+      "verifiedSeatYears": [
+        2027
+      ],
       "referenceYears": [],
       "officialResultCount": 0,
       "hospitalStatus": "확인 필요",
@@ -1730,7 +1732,8 @@
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": true,
       "verifiedSeatYears": [
-        2026
+        2026,
+        2027
       ],
       "referenceYears": [],
       "officialResultCount": 0,
@@ -2677,7 +2680,9 @@
       "region": "전북",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": true,
-      "verifiedSeatYears": [],
+      "verifiedSeatYears": [
+        2027
+      ],
       "referenceYears": [],
       "officialResultCount": 0,
       "hospitalStatus": "확인 필요",
@@ -3231,7 +3236,9 @@
       "region": "경북",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
       "officialNoticeConfigured": true,
-      "verifiedSeatYears": [],
+      "verifiedSeatYears": [
+        2027
+      ],
       "referenceYears": [],
       "officialResultCount": 0,
       "hospitalStatus": "확인 필요",

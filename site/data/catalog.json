@@ -3400,9 +3400,43 @@
       "domain": "daegu.ac.kr",
       "noticeUrl": "https://ipsi.daegu.ac.kr/kor/article/ATCL4?pageIndex=1",
       "logo": "",
-      "history": {},
-      "methods": [],
-      "methodYear": null,
+      "history": {
+        "2027": {
+          "seats": 8,
+          "status": "공식 확인",
+          "source": "https://ipsi.daegu.ac.kr/attach/f5f0e06fdde97ab2fb3ee7a14bd1cebf/587774e0d60cd1d61991b32e4b6ad2d4#page=17",
+          "checked": "2026-12-10",
+          "note": "간호학과 일반편입 8명, 학사편입 11명은 별도입니다.",
+          "applicants": null,
+          "competition": null,
+          "methods": [
+            "학점",
+            "면접"
+          ],
+          "schedule": {
+            "원서접수": "2026-12-08 ~ 2026-12-11 17:00",
+            "서류 제출": "2026-12-08 ~ 2026-12-18 17:00",
+            "면접": "2027-01-09 예정",
+            "합격자 발표": "2027-02-02 예정",
+            "등록금 납부": "2027-02-02 ~ 2027-02-05 예정"
+          },
+          "scheduleSource": "https://ipsi.daegu.ac.kr/attach/f5f0e06fdde97ab2fb3ee7a14bd1cebf/587774e0d60cd1d61991b32e4b6ad2d4#page=15",
+          "scheduleNotes": {
+            "서류 제출": "온라인 PDF는 12월 11일 17시까지, 등기우편 또는 방문 제출은 12월 18일 17시까지입니다."
+          },
+          "scheduleChecked": "2026-12-10",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강",
+          "sourcePage": 17,
+          "sourceSection": "모집단위별 모집인원",
+          "officialListing": "https://ipsi.daegu.ac.kr/kor/27/pdfViewer/CAT075"
+        }
+      },
+      "methods": [
+        "학점",
+        "면접"
+      ],
+      "methodYear": 2027,
       "eligibility": "확인 필요",
       "notes": "",
       "catalogSource": "https://www.kabone.or.kr/mainbusin/nurse01perform.do",
@@ -4264,9 +4298,45 @@
           "sourcePage": null,
           "sourcePrintedPage": 3,
           "sourceSection": "모집단위 및 모집인원 → 간호학과 일반편입"
+        },
+        "2027": {
+          "seats": 12,
+          "status": "공식 확인",
+          "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=download&fileCode=2593856#page=5",
+          "checked": "2026-12-10",
+          "note": "광주캠퍼스 간호학과 정원 내 일반편입 12명.",
+          "applicants": null,
+          "competition": null,
+          "methods": [
+            "전공필기",
+            "공인영어",
+            "학점"
+          ],
+          "schedule": {
+            "원서접수": "2026-12-11 09:00 ~ 2026-12-15 18:00",
+            "서류 제출": "2026-12-11 09:00 ~ 2026-12-17 18:00",
+            "1단계 합격 발표": "2027-01-22 15:00 예정",
+            "필기고사": "2027-02-02 09:00 시작",
+            "합격자 발표": "2027-02-11 예정",
+            "등록금 납부": "2027-02-12 09:00 ~ 2027-02-15 15:00"
+          },
+          "scheduleSource": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=download&fileCode=2593856#page=4",
+          "scheduleNotes": {
+            "필기고사": "08:30까지 입실합니다. 모집단위별 세부 운영 사항은 1월 22일 15시 이후 입학처에 공지합니다."
+          },
+          "scheduleChecked": "2026-12-10",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강",
+          "sourcePage": 5,
+          "sourceSection": "모집단위별 모집인원",
+          "officialListing": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=393&cate=1569&key=1870&page=1"
         }
       },
-      "methods": [],
+      "methods": [
+        "전공필기",
+        "공인영어",
+        "학점"
+      ],
       "methodYear": 2027,
       "eligibility": "확인 필요",
       "notes": "",
@@ -6506,9 +6576,40 @@
       "domain": "jesus.ac.kr",
       "noticeUrl": "https://jesus.ac.kr/enter/?menu=190",
       "logo": "",
-      "history": {},
-      "methods": [],
-      "methodYear": null,
+      "history": {
+        "2027": {
+          "seats": 14,
+          "status": "공식 확인",
+          "source": "https://jesus.ac.kr/enter/filedown.php?menu=190&no=12960#page=3",
+          "checked": "2026-12-10",
+          "note": "간호학부 총 17명 중 정원 내 일반편입 14명.",
+          "applicants": null,
+          "competition": null,
+          "methods": [
+            "학점",
+            "면접"
+          ],
+          "schedule": {
+            "원서접수": "2027-01-04 ~ 2027-01-08 17:00",
+            "서류 제출": "2027-01-04 ~ 2027-01-15 17:00",
+            "면접": "2027-01-19 09:20",
+            "합격자 발표": "2027-02-05 14:00",
+            "등록금 납부": "2027-02-10 ~ 2027-02-12"
+          },
+          "scheduleSource": "https://jesus.ac.kr/enter/filedown.php?menu=190&no=12960#page=3",
+          "scheduleChecked": "2026-12-10",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강",
+          "sourcePage": 3,
+          "sourceSection": "모집단위별 모집인원",
+          "officialListing": "https://jesus.ac.kr/enter/?menu=190&mode=view&no=697"
+        }
+      },
+      "methods": [
+        "학점",
+        "면접"
+      ],
+      "methodYear": 2027,
       "eligibility": "확인 필요",
       "notes": "",
       "catalogSource": "https://www.kabone.or.kr/mainbusin/nurse01perform.do",
@@ -7613,7 +7714,31 @@
       "domain": "uu.ac.kr",
       "noticeUrl": "https://ipsi.uu.ac.kr/",
       "logo": "",
-      "history": {},
+      "history": {
+        "2027": {
+          "seats": 20,
+          "status": "공식 확인",
+          "source": "https://ipsi.uu.ac.kr/bbs/board.php?bo_table=notice_2024&wr_id=550",
+          "checked": "2026-12-10",
+          "note": "공식 공지의 첨부 PDF 3쪽에서 간호학과 정원 내 일반편입 20명을 확인했습니다.",
+          "applicants": null,
+          "competition": null,
+          "schedule": {
+            "원서접수": "2026-12-15 ~ 2026-12-17 17:00",
+            "서류 제출": "2026-12-17",
+            "합격자 발표": "2027-01-18 이전",
+            "문서등록": "2027-01-19 ~ 2027-01-21 17:00",
+            "등록금 납부": "2027-02-10 ~ 2027-02-12"
+          },
+          "scheduleSource": "https://ipsi.uu.ac.kr/bbs/board.php?bo_table=notice_2024&wr_id=550",
+          "scheduleChecked": "2026-12-10",
+          "track": "정원 내 일반편입",
+          "sourceType": "대학 공식 모집요강",
+          "sourcePage": 3,
+          "sourceSection": "모집단위별 모집인원",
+          "officialListing": "https://ipsi.uu.ac.kr/bbs/board.php?bo_table=notice_2024&wr_id=550"
+        }
+      },
       "methods": [],
       "methodYear": null,
       "eligibility": "확인 필요",
@@ -15168,7 +15293,7 @@
       "을지대(의정부)": "공지 링크 미인식",
       "차의과학대": "모집인원 확인 필요",
       "가천대": "입학처 접속 실패",
-      "대구가톨릭대": "모집인원 확인 필요",
+      "대구가톨릭대": "모집인원 확인",
       "호남대": "모집인원 확인 필요",
       "연세대(미래)": "모집인원 확인 필요",
       "건국대(글로컬)": "모집인원 확인 필요",
@@ -15182,7 +15307,7 @@
       "예수대": "입학처 접속 실패",
       "목포가톨릭대": "새 모집요강 미감지",
       "청암대": "입학처 접속 실패",
-      "경남대": "새 모집요강 미감지",
+      "경남대": "입학처 접속 실패",
       "마산대": "새 모집요강 미감지",
       "서울대": "새 모집요강 미감지",
       "광주여대": "모집인원 확인 필요",
@@ -15202,8 +15327,8 @@
       "대구대": "공지 링크 미인식",
       "우송대": "모집인원 확인",
       "남부대": "모집인원 확인 필요",
-      "전남대": "새 모집요강 미감지",
-      "광주보건대": "입학처 접속 실패",
+      "전남대": "모집인원 확인",
+      "광주보건대": "새 모집요강 미감지",
       "상지대": "모집인원 확인 필요",
       "중원대": "새 모집요강 미감지",
       "청주대": "새 모집요강 미감지",
@@ -15258,7 +15383,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2203",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2206",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -15275,7 +15400,8 @@
       "대구가톨릭대": {
         "title": "2027학년도 편입학 모집요강 안내 [new] [secret]",
         "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/16758/view.do",
-        "status": "모집인원 확인 필요"
+        "attachment": "https://ibsi.cu.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000004424&fileSn=1",
+        "status": "모집인원 확인"
       },
       "호남대": {
         "title": "2027학년도 편입학 모집요강 안내",
@@ -15296,6 +15422,7 @@
       "단국대(천안)": {
         "title": "2027학년도 편입학 모집요강",
         "url": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&camp_type=&ctg_cd=05&page=1&skey=&keyword=&mode=view&bltn_seq=52837",
+        "attachment": "https://ipsi.dankook.ac.kr/bbs/filedown.php?bbsid=juk_info&file_seq=6966",
         "status": "모집인원 확인 필요"
       },
       "전주대": {
@@ -15423,11 +15550,58 @@
         "url": "https://ipsi.kwu.ac.kr/mod/board/view.do?MID=IPSI_B06010101&DOC_NO=179636566033966&page=1",
         "attachment": "https://ipsi.kwu.ac.kr/mod/board/downloadFile.do?FILE_NO=179636568102008&TRGET_NO=179636566033966&MID=IPSI_B06010101",
         "status": "모집인원 확인 필요"
+      },
+      "전남대": {
+        "title": "[일반/학사편입] 2027학년도 편입학(일반/학사) 모집요강 안내(12월 7일 수정)",
+        "url": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=view&page=1&key=1870&cate=1569",
+        "attachment": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=download&fileCode=2593856",
+        "status": "모집인원 확인"
       }
     }
   },
   "documentSubmissions": {
     "2027": {
+      "대구대": [
+        {
+          "stage": "지원자 원칙",
+          "method": "원서접수 사이트에 PDF 업로드",
+          "period": "2026-12-08 ~ 2026-12-11 17:00",
+          "source": "https://ipsi.daegu.ac.kr/attach/f5f0e06fdde97ab2fb3ee7a14bd1cebf/587774e0d60cd1d61991b32e4b6ad2d4#page=22"
+        },
+        {
+          "stage": "온라인 제출이 어려운 지원자",
+          "method": "등기우편 또는 방문",
+          "period": "2026-12-08 ~ 2026-12-18 17:00",
+          "source": "https://ipsi.daegu.ac.kr/attach/f5f0e06fdde97ab2fb3ee7a14bd1cebf/587774e0d60cd1d61991b32e4b6ad2d4#page=22"
+        }
+      ],
+      "전남대": [
+        {
+          "stage": "지원자",
+          "method": "등기우편·택배 또는 방문",
+          "scheduleKey": "서류 제출",
+          "note": "12월 17일 18시까지 전남대학교 입학과에 도착해야 합니다.",
+          "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=download&fileCode=2593856#page=4"
+        }
+      ],
+      "예수대": [
+        {
+          "stage": "지원자",
+          "method": "등기우편 또는 방문",
+          "scheduleKey": "서류 제출",
+          "note": "우편은 1월 15일 17시 도착 기준입니다. 방문은 토요일·일요일·공휴일을 제외합니다.",
+          "source": "https://jesus.ac.kr/enter/filedown.php?menu=190&no=12960#page=3"
+        }
+      ],
+      "위덕대": [
+        {
+          "stage": "온라인 원서 접수자",
+          "method": "등기우편",
+          "scheduleKey": "서류 제출",
+          "note": "12월 17일 우편 소인까지 인정합니다. 우편으로 원서 자체를 접수하는 경우는 같은 날 도착 기준입니다.",
+          "source": "https://ipsi.uu.ac.kr/bbs/board.php?bo_table=notice_2024&wr_id=550"
+        }
+      ],
       "경성대": [
         {
           "stage": "지원자",
