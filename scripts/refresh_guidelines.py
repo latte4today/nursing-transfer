@@ -181,7 +181,7 @@ def pdf_links(page, final, domain):
                 attachment_extension(url) == 'pdf' or (pdf_label and 'download' in url.lower())):
             continue
         label = compact(title + up.unquote_plus(url))
-        if EXCLUDED.search(label) or re.search('서식|견본|샘플|작성예시', label):
+        if EXCLUDED.search(label) or re.search('서식|견본|샘플|작성예시|장학금|scholarship', label, re.I):
             continue
         possible[link_key(url)] = url
         if '모집요강' in label:
@@ -189,7 +189,7 @@ def pdf_links(page, final, domain):
     return list((named or possible).values())
 
 
-def fetch_guide(url, domain):
+def fetch_guide(url, domain, year):
     from bs4 import BeautifulSoup
 
     # Some published attachments use an extensionless download handler.
@@ -198,23 +198,33 @@ def fetch_guide(url, domain):
     if not public_url(final, domain):
         raise ValueError('Unexpected guideline redirect')
     if payload.startswith(b'%PDF-'):
-        return payload, final
+        return (payload, final) if guide_cover_matches(payload, year, final) else (None, None)
     if 'html' in content.lower():
         links = pdf_links(BeautifulSoup(payload, 'html.parser'), final, domain)
-        if len(links) == 1:
-            pdf, source, _ = get(links[0], PDF_LIMIT)
-            if not public_url(source, domain) or not pdf.startswith(b'%PDF-'):
-                raise ValueError('Unexpected guideline attachment')
-            return pdf, source
+        matches = {}
+        for link in links[:4]:
+            try:
+                pdf, source, _ = get(link, PDF_LIMIT)
+                if public_url(source, domain) and pdf.startswith(b'%PDF-') and guide_cover_matches(pdf, year, source):
+                    matches[pdf] = source
+            except Exception as error:
+                if len(links) == 1:
+                    raise ValueError('Unable to retrieve guideline attachment') from error
+        if len(matches) == 1:
+            return next(iter(matches.items()))
     return None, None
 
 
-def guide_cover_matches(pdf, year):
+def guide_cover_matches(pdf, year, source):
     import pymupdf
 
     with pymupdf.open(stream=pdf, filetype='pdf') as doc:
         cover = compact(' '.join(doc[index].get_text() for index in range(min(2, len(doc)))))
-    return f'{year}학년도' in cover and bool(GUIDE.search(cover))
+        if str(year) in cover and GUIDE.search(cover):
+            return True
+        if up.urlsplit(source).hostname == 'iphak.gwangju.ac.kr' and '편입생모집' in cover:
+            return f'{year}학년도편입학' in compact(doc[-1].get_text())
+    return False
 
 
 def syu_seats(page):
@@ -337,7 +347,7 @@ def collect_generic(school, year):
     items = sorted(discovered.values(), key=lambda item: not bool(re.search('정정|수정|변경', item['title'])))[:4]
     for item in items:
         try:
-            pdf, source = fetch_guide(item['url'], domain)
+            pdf, source = fetch_guide(item['url'], domain, year)
             if not pdf:
                 continue
             if 'kboard-file-download-nonce' in up.parse_qs(up.urlsplit(source).query):
@@ -358,8 +368,8 @@ def collect_generic(school, year):
             if not public_url(url, domain):
                 continue
             try:
-                pdf, source = fetch_guide(url, domain)
-                if not pdf or not guide_cover_matches(pdf, year):
+                pdf, source = fetch_guide(url, domain, year)
+                if not pdf:
                     continue
                 item = {'title': f'{year}학년도 편입학 모집요강', 'url':url, 'attachment':source}
                 if items:
@@ -386,12 +396,15 @@ def publish_guidelines(data, school, year, items, state):
     sid = school['id']
     monitor = data.setdefault('guidelineMonitor', {}).setdefault(str(year), {})
     latest = data.setdefault('officialGuidelines', {}).setdefault(str(year), {})
-    if not items:
-        monitor[sid] = state
-        return
-    primary = items[0]
     current = school.setdefault('history', {}).get(str(year), {})
     is_verified = current.get('status') == '공식 확인'
+    if not items:
+        monitor[sid] = state
+        if is_verified and current.get('officialListing') and sid not in latest:
+            latest[sid] = {'title': f'{year}학년도 편입학 모집요강', 'url': current['officialListing'],
+                           'status': '마지막 확인 자료'}
+        return
+    primary = items[0]
     documents = {item.get('attachment') for item in items}
     quota = primary.get('quota') if len(documents) == 1 else None
     current_source = current.get('source', '')

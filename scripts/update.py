@@ -183,6 +183,12 @@ def notice_links(soup,base):
    if public and not anchor.select_one('[alt="비밀글"],[alt="secret"]'):
     board=parsed.path.split('/')[-2]
     href=f'/kor/{board}/{public[1]}/view.do'
+  if parsed.hostname=='new.gnu.ac.kr' and parsed.path=='/new/na/ntt/selectNttList.do' and href=='javascript:':
+   post=anchor.get('data-id','')
+   if 'nttInfoBtn' in anchor.get('class',[]) and post.isdigit():
+    params=up.parse_qs(parsed.query)
+    query={key:params[key][0] for key in ('mi','bbsId') if key in params and params[key][0].isdigit()}
+    href='/new/na/ntt/selectNttInfo.do?'+up.urlencode(dict(query,nttSn=post))
   yield title,up.urljoin(base,href)
  if parsed.hostname=='go.hanyang.ac.kr' and parsed.path=='/web/notice/notice_list.do':
   for row in soup.select('li[onclick]'):
