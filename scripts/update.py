@@ -160,27 +160,72 @@ def notice_links(soup,base):
  """Resolve direct links and public posts opened by supported admissions boards."""
  parsed=up.urlsplit(base)
  menu=up.parse_qs(parsed.query).get('menuurl', [''])[0]
- catholic=parsed.hostname=='ipsi.catholic.ac.kr' and parsed.path=='/submenu.do'
- detail=soup.select_one('form[action="/detail.do"]') if catholic else None
+ categorized=parsed.hostname in ('ipsi.catholic.ac.kr','iphak.khu.ac.kr') and parsed.path=='/submenu.do'
+ detail=soup.select_one('form[action="/detail.do"]') if categorized else None
  category=detail.select_one('input[name="categoryid"]') if detail else None
  page=detail.select_one('input[name="pageNo"]') if detail else None
  for anchor in soup.select('a[href]'):
   title=' '.join(' '.join(anchor.stripped_strings).split()) or anchor.get('title','')
   href=anchor['href']
-  if parsed.hostname in ('admission.cau.ac.kr','ipsi.catholic.ac.kr') and parsed.path=='/submenu.do' and menu and href=='javascript:':
+  if (parsed.hostname=='admission.cau.ac.kr' or categorized) and parsed.path=='/submenu.do' and menu and href=='javascript:':
    public=re.fullmatch(r"pop_pass_open\('([0-9]+)'\s*,\s*'N'\);?", anchor.get('onclick','').strip())
    if public:
     query={'board_seq':public[1],'menuurl':menu,'pageNo':page.get('value','1') if page else 1}
-    if catholic:
+    if categorized:
      if not category or not category.get('value','').isdigit():continue
      query.update(categoryid=category['value'],userpwd='')
     href='/detail.do?'+up.urlencode(query)
+  if parsed.hostname=='admission.ewha.ac.kr' and parsed.path=='/admission/html/transfer/notice.asp' and href=='#':
+   public=re.fullmatch(r"viewData\('([0-9]+)'\);\s*return false;",anchor.get('onclick','').strip())
+   if public:href='noticeView.asp?idx='+public[1]
+  if parsed.hostname=='ibsi.cu.ac.kr' and '/bbs/BBSMSTR_000000000072/' in parsed.path and href=='#':
+   public=re.fullmatch(r"bbsMstrView\('([0-9]+)'\);\s*return false;",anchor.get('onclick','').strip())
+   if public and not anchor.select_one('[alt="비밀글"],[alt="secret"]'):
+    href='/kor/BBSMSTR_000000000072/'+public[1]+'/view.do'
   yield title,up.urljoin(base,href)
+ if parsed.hostname=='go.hanyang.ac.kr' and parsed.path=='/web/notice/notice_list.do':
+  for row in soup.select('li[onclick]'):
+   public=re.fullmatch(r"js_encode_view\('(notice_view\.do\?bn=[0-9]+&m_type=PYEONIP&nPage=[0-9]+)'\);?",row['onclick'].strip())
+   if public:
+    yield ' '.join(row.stripped_strings),up.urljoin(base,public[1])
+
+
+def discover_notice_board(domain):
+ """Find a transfer board via links on the official university and admissions sites."""
+ from bs4 import BeautifulSoup
+
+ def page_links(url):
+  body,final,kind=get(url,2*1024*1024)
+  if not official(final,domain) or not final.startswith('https://') or 'html' not in kind.lower():
+   return []
+  return [(re.sub(r'\s+','',title),link) for title,link in notice_links(BeautifulSoup(body,'html.parser'),final)
+          if official(link,domain) and link.startswith('https://') and link!=final and not attachment_extension(link)]
+
+ def unique_links(links,predicate):
+  return list(dict.fromkeys(url for title,url in links if predicate(title,url)))
+
+ home=page_links('https://www.'+domain)
+ admissions=unique_links(home,lambda title,url: bool(re.fullmatch('입학(?:처|안내|정보|홈페이지|종합정보)|대학입학',title)))
+ for admission in admissions[:2]:
+  links=page_links(admission)
+  candidates=unique_links(links,lambda title,url: '편입' in title and '공지' in title and not year_of(title))
+  transfers=unique_links(links,lambda title,url: bool(re.fullmatch('편입(?:학|모집|학모집)?',title)))
+  for transfer in transfers[:1]:
+   candidates.extend(unique_links(page_links(transfer),lambda title,url: title in ('공지사항','편입학공지사항')))
+  for candidate in dict.fromkeys(candidates[:3]):
+   if any(year_of(title) and useful(title) for title,_ in page_links(candidate)):
+    return candidate
+ return None
 
 
 def collect_school(s,year,deep=False):
  from bs4 import BeautifulSoup
  candidates=[]; errors=[]; start=s.get('noticeUrl',''); domain=s.get('domain',''); sid=s['id']
+ if deep and domain and not start and '(' not in sid:
+  try:
+   start=discover_notice_board(domain)
+   if start:s['noticeUrl']=start
+  except Exception as e:errors.append(f'{sid} 입학처 경로: {type(e).__name__}')
  # Broad discovery uses RSS, but those links are never promoted to official records.
  try:
   for item in rss(f'"{s["name"].split("(")[0]}" "편입학" "모집요강"')[:5]:
@@ -320,8 +365,9 @@ def main():
  if args.catalog_csv:import_catalog(args.catalog_csv,args.school_csv)
  d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));apply_review(d);apply_results(d)
  if args.offline:write(d);return
- # Rolling coverage: every 6h 1/4 of full directory + official sites every run.
- year=NOW.year+(NOW.month>=7);d['year']=max(d.get('year',year),year);bucket=int(NOW.timestamp()//21600)%4
+ # Keep the next shard in the catalog so a delayed scheduler does not skip schools.
+ year=NOW.year+(NOW.month>=7);d['year']=max(d.get('year',year),year)
+ bucket=d.get('crawl',{}).get('nextBucket',int(NOW.timestamp()//21600)%4)
  todo=[s for s in d['schools'] if args.all or s.get('noticeUrl') or int(hashlib.sha256(s['id'].encode()).hexdigest(),16)%4==bucket]
  candidates={(c['school'],c['url'],c['title']):c for c in d.get('candidates',[])};errors=[];success=0
  with cf.ThreadPoolExecutor(max_workers=4) as pool:
@@ -341,6 +387,6 @@ def main():
  def stamp(n):
   try:return parsedate_to_datetime(n['date']).timestamp()
   except:return 0
- d['news']=sorted(news.values(),key=stamp,reverse=True)[:100];d['crawl']={'state':'부분 실패' if errors else '수집 완료','checked':CHECK,'attempted':len(todo),'success':success,'errors':errors[:100]};write(d);print(json.dumps(d['crawl'],ensure_ascii=False))
+ d['news']=sorted(news.values(),key=stamp,reverse=True)[:100];d['crawl']={'state':'부분 실패' if errors else '수집 완료','checked':CHECK,'attempted':len(todo),'success':success,'errors':errors[:100],'nextBucket':(bucket+1)%4 if success else bucket};write(d);print(json.dumps(d['crawl'],ensure_ascii=False))
  if success==0 and errors:raise SystemExit('All school checks failed; investigate network/search provider.')
 if __name__=='__main__':main()

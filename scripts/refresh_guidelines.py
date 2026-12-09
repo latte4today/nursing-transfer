@@ -2,7 +2,9 @@
 import json
 import re
 import urllib.parse as up
+from concurrent.futures import ThreadPoolExecutor
 
+from guideline_sources import BOARDS, QUOTA_DOCUMENTS, board_urls
 from update import DATA, NOW, attachment_extension, get, notice_links, official, quota_from_rows, write, year_of
 
 CATHOLIC = '가톨릭대'
@@ -87,7 +89,7 @@ def catholic_record(url, year):
     }
 
 
-def refresh(data):
+def refresh_catholic(data):
     year = max(data['year'], NOW.year + (NOW.month >= 7))
     school = next(school for school in data['schools'] if school['id'] == CATHOLIC)
     school['noticeUrl'] = BOARD
@@ -123,6 +125,264 @@ def refresh(data):
                                                    'replaced': NOW.isoformat(timespec='minutes')})
     school['history'][str(year)] = record
     status[CATHOLIC] = '공식 모집요강 확인'
+
+
+EXCLUDED = re.compile('외국인|재외국민|수시|정시|연계교육|반도체|군위탁|재직자|기본계획|시행계획|사전|예정|추가모집|지원자격변경')
+GUIDE = re.compile(r'편입(?:학)?(?:전형|모집)?모집요강|편입(?:학)?모집요강')
+PDF_LIMIT = 40 * 1024 * 1024
+
+
+def compact(value):
+    return re.sub(r'\s+', '', value or '')
+
+
+def is_guide(title, year):
+    normalized = compact(title)
+    return year_of(title) == year and bool(GUIDE.search(normalized)) and not EXCLUDED.search(normalized)
+
+
+def public_url(url, domain):
+    return official(url, domain) and up.urlsplit(url).scheme == 'https'
+
+
+def link_key(url):
+    parts = up.urlsplit(url)
+    params = up.parse_qsl(parts.query, keep_blank_values=True)
+    return parts.netloc, parts.path, tuple(sorted((k, v) for k, v in params if k.lower() not in
+        ('pageno', 'spage', 'npage', 'page', 's_page', 's_code', 's_data', 'userpwd', 'skey', 'keyword')))
+
+
+def pdf_links(page, final, domain):
+    possible, named = {}, {}
+    for anchor in page.select('a[href]'):
+        url = up.urljoin(final, anchor['href'])
+        if not public_url(url, domain) or attachment_extension(url) != 'pdf':
+            continue
+        label = compact(anchor.get_text(' ', strip=True) + up.unquote_plus(url))
+        if EXCLUDED.search(label) or re.search('서식|견본|샘플|작성예시', label):
+            continue
+        possible[link_key(url)] = url
+        if '모집요강' in label:
+            named[link_key(url)] = url
+    return list((named or possible).values())
+
+
+def syu_seats(page):
+    words = page.get_text('words')
+    columns = [word for word in words if word[4] in ('일반편입', '일반편입학')]
+    departments = [word for word in words if word[4] == '간호학과']
+    if len(columns) != 1 or len(departments) != 1:
+        return None
+    column, department = columns[0], departments[0]
+    if department[0] >= column[0] or department[1] <= column[3]:
+        return None
+    if not any(word[4] in ('학사편입', '학사편입학') and word[0] > column[2]
+               and abs(word[1] - column[1]) < 3 for word in words):
+        return None
+    row = [word for word in words if abs(word[1] - department[1]) < 3]
+    if not any(word[4] == '간호대학' and word[2] < department[0] for word in row):
+        return None
+    cells = [word[4] for word in row if word[0] >= column[0] and word[2] <= column[2]]
+    return int(cells[0]) if len(cells) == 1 and re.fullmatch(r'[0-9]{1,3}', cells[0]) else None
+
+
+def syu_schedule(pdf, year):
+    import pymupdf
+    from refresh_schedules import dated
+
+    labels = {'원서접수':'원서접수', '서류제출기간':'서류 제출',
+              '합격자발표':'합격자 발표', '최초합격자등록':'등록금 납부'}
+    with pymupdf.open(stream=pdf, filetype='pdf') as doc:
+        for index in range(1, min(len(doc), 24)):
+            lines = [line.strip() for line in doc[index].get_text().splitlines() if line.strip()]
+            if '전형일정' not in lines or not set(labels).issubset(map(compact, lines)):
+                continue
+            result = {}
+            for label, name in labels.items():
+                matches = [i for i, line in enumerate(lines[:-1]) if compact(line) == label]
+                if len(matches) == 1:
+                    raw = lines[matches[0]+1]
+                    value = dated(raw, year, name != '합격자 발표')
+                    if value and (' ~ ' in value or name == '합격자 발표'):
+                        result[name] = value
+            if len(result) == len(labels):
+                return result, index + 1
+    return {}, None
+
+
+def pdf_quota(pdf, year, identity):
+    import pymupdf
+
+    university, campus = identity
+    matches = []
+    with pymupdf.open(stream=pdf, filetype='pdf') as document:
+        cover = compact(''.join(document[index].get_text() for index in range(min(len(document), 2))))
+        if (f'{year}학년도' not in cover or not GUIDE.search(cover)
+                or university not in cover or campus not in cover):
+            return None
+        for index in range(1, min(28, len(document))):
+            page = document[index]
+            body = compact(page.get_text())
+            if not re.search('모집인원|선발인원', body) or '간호' not in body:
+                continue
+            if university == '삼육대학교' and '모집학과(부)및모집인원' in body:
+                if (seats := syu_seats(page)) is not None:
+                    matches.append((seats, index + 1))
+            for table in page.find_tables().tables:
+                rows = table.extract()
+                if not rows:
+                    continue
+                rows = [[compact(value) for value in row] for row in rows]
+                labeled = any(any(re.fullmatch(r'모집(?:단위|학과)|학과(?:명)?|학부\(과\)', value)
+                                  for value in row) for row in rows[:3])
+                if labeled and (seats := quota_from_rows(rows)) is not None:
+                    matches.append((seats, index + 1))
+    if matches and len({seats for seats, _ in matches}) == 1:
+        return matches[0]
+    return None
+
+
+def collect_generic(school, year):
+    from bs4 import BeautifulSoup
+
+    domain = school.get('domain', '')
+    discovered = {}
+    opened = False
+    supported = False
+    errors = []
+    for board in board_urls(school):
+        if not public_url(board, domain):
+            continue
+        try:
+            body, final, kind = get(board, 2 * 1024 * 1024)
+            if not public_url(final, domain) or 'html' not in kind.lower():
+                raise ValueError('Unexpected admissions board response')
+            opened = True
+            for title, url in notice_links(BeautifulSoup(body, 'html.parser'), final):
+                if not public_url(url, domain) or link_key(url) == link_key(final):
+                    continue
+                title = re.split(r'\s+(?:작성일\s*:|조회수\s*:|등록일\s*:)', title, maxsplit=1)[0].strip()
+                if re.search(r'편입\s*(?:학|생)?', title) and year_of(title):
+                    supported = True
+                if len(title) <= 220 and is_guide(title, year):
+                    key = link_key(url)
+                    if key not in discovered or len(title) < len(discovered[key]['title']):
+                        discovered[key] = {'title': title, 'url': url}
+        except Exception as error:
+            errors.append(type(error).__name__)
+    if not discovered:
+        state = '새 모집요강 미감지' if supported else ('공지 링크 미인식' if opened else '입학처 접속 실패')
+        return [], state, errors
+    items = sorted(discovered.values(), key=lambda item: not bool(re.search('정정|수정|변경', item['title'])))[:4]
+    for item in items:
+        try:
+            detail, final, content = get(item['url'], PDF_LIMIT if attachment_extension(item['url']) else 2 * 1024 * 1024)
+            if not public_url(final, domain):
+                raise ValueError('Unexpected guideline redirect')
+            if detail.startswith(b'%PDF-'):
+                pdf, source = detail, final
+            elif 'html' in content.lower():
+                page = BeautifulSoup(detail, 'html.parser')
+                links = pdf_links(page, final, domain)
+                if len(links) != 1:
+                    continue
+                pdf, source, _ = get(links[0], PDF_LIMIT)
+                if not public_url(source, domain) or not pdf.startswith(b'%PDF-'):
+                    raise ValueError('Unexpected guideline attachment')
+            else:
+                continue
+            item['attachment'] = source
+            if identity := QUOTA_DOCUMENTS.get(school['id']):
+                quota = pdf_quota(pdf, year, identity)
+                if quota is not None:
+                    item['quota'] = quota
+                    if school['id'] == '삼육대':
+                        item['schedule'], item['schedulePage'] = syu_schedule(pdf, year)
+        except Exception as error:
+            errors.append(type(error).__name__)
+    # Some sites display a generic current-year link even before releasing the file.
+    items = [item for item in items if item.get('attachment') or
+             (up.urlsplit(item['url']).path != '/guide/recruit.htm' and school['id'] != '삼육대')]
+    if not items:
+        return [], '공식 문서 게시 확인 필요', errors
+    return items, '공식 모집요강 감지', errors
+
+
+def publish_guidelines(data, school, year, items, state):
+    sid = school['id']
+    monitor = data.setdefault('guidelineMonitor', {}).setdefault(str(year), {})
+    latest = data.setdefault('officialGuidelines', {}).setdefault(str(year), {})
+    if not items:
+        monitor[sid] = state
+        return
+    primary = items[0]
+    current = school.setdefault('history', {}).get(str(year), {})
+    is_verified = current.get('status') == '공식 확인'
+    documents = {item.get('attachment') for item in items}
+    quota = primary.get('quota') if len(documents) == 1 else None
+    current_source = current.get('source', '')
+    same_document = primary.get('attachment') and (
+        current_source.split('#', 1)[0] == primary['attachment'] or
+        link_key(current_source) == link_key(primary['attachment']))
+    if is_verified and current.get('automaticQuota') and primary.get('attachment') and not same_document:
+        prior_documents = {link_key(row['previous']['source']) for row in school.get('revisions', [])
+                           if row.get('year') == str(year) and row.get('previous', {}).get('source')}
+        if link_key(primary['attachment']) in prior_documents:
+            monitor[sid] = '이전 모집요강 재감지 · 최신 확인 필요'
+            return
+    state = '모집인원 확인' if is_verified and same_document else '모집인원 확인 필요'
+    if quota is not None and (not is_verified or current.get('automaticQuota') or current['seats'] == quota[0]):
+        state = '모집인원 확인'
+        schedule_changed = primary.get('schedule') and primary['schedule'] != current.get('schedule')
+        if not is_verified or (current.get('automaticQuota') and (not same_document or current['seats'] != quota[0] or schedule_changed)):
+            seats, page = quota
+            record = {'seats': seats, 'status': '공식 확인', 'source': f'{primary["attachment"]}#page={page}',
+                      'officialListing': primary['url'], 'checked': NOW.date().isoformat(), 'automaticQuota': True,
+                      'note': f'모집요강 PDF {page}쪽 간호학과 일반편입학 모집인원 {seats}명.',
+                      'track': '정원 내 일반편입', 'sourcePage': page, 'sourceType': '대학 공식 모집요강 PDF',
+                      'applicants': None, 'competition': None}
+            if primary.get('schedule'):
+                record.update(schedule=primary['schedule'],
+                              scheduleSource=f'{primary["attachment"]}#page={primary["schedulePage"]}',
+                              scheduleChecked=record['checked'])
+            if is_verified:
+                school.setdefault('revisions', []).append({'year': str(year), 'previous': current, 'current': record,
+                                                           'replaced': NOW.isoformat(timespec='minutes')})
+            school['history'][str(year)] = record
+    previous = latest.get(sid, {})
+    published = {key: primary[key] for key in ('title', 'url', 'attachment') if key in primary}
+    published['status'] = state
+    if previous.get('url') == primary['url'] and not primary.get('attachment') and previous.get('attachment'):
+        published['attachment'] = previous['attachment']
+    latest[sid] = published
+    monitor[sid] = state
+
+
+def refresh(data):
+    year = max(data['year'], NOW.year + (NOW.month >= 7))
+    data['year'] = year
+    schools = [s for s in data['schools'] if s['id'] != CATHOLIC and board_urls(s)]
+    for school in schools:
+        if school['id'] in BOARDS:
+            school['noticeUrl'] = BOARDS[school['id']][0]
+    try:
+        refresh_catholic(data)
+        catholic = next((s for s in data['schools'] if s['id'] == CATHOLIC), None)
+        current = (catholic or {}).get('history', {}).get(str(year), {})
+        if current.get('officialListing'):
+            data.setdefault('officialGuidelines', {}).setdefault(str(year), {})[CATHOLIC] = {
+                'url': current['officialListing'], 'attachment': current['source'].split('#', 1)[0],
+                'title': f'{year}학년도 편입학 모집요강', 'status': data['guidelineMonitor'][str(year)][CATHOLIC],
+            }
+    except Exception as error:
+        data.setdefault('guidelineMonitor', {}).setdefault(str(year), {})[CATHOLIC] = '공식 사이트 점검 실패'
+        print(f'{CATHOLIC}: {type(error).__name__}')
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        scans = pool.map(lambda school: collect_generic(school, year), schools)
+        for school, (items, state, errors) in zip(schools, scans):
+            publish_guidelines(data, school, year, items, state)
+            if errors:
+                print(f'{school["id"]}: {", ".join(errors)}')
 
 
 def main():

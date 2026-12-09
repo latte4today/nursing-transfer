@@ -5,6 +5,8 @@ on:
     paths:
       - .github/workflows/collect.yml
       - scripts/refresh_guidelines.py
+      - scripts/guideline_sources.py
+      - scripts/audit.py
       - scripts/refresh_schedules.py
       - scripts/update.py
       - scripts/watch.py
@@ -49,8 +51,9 @@ jobs:
             PYTHONPATH=scripts python - <<'PY'
           import concurrent.futures, json
           from watch import DATA, scan
+          from guideline_sources import board_urls
           data = json.loads((DATA / 'catalog.json').read_text(encoding='utf-8'))
-          schools = [s for s in data['schools'] if s.get('noticeUrl') or s.get('resultUrls')]
+          schools = [s for s in data['schools'] if board_urls(s) or s.get('resultUrls')]
           with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
               results = list(pool.map(scan, schools))
           for school, (result, errors) in zip(schools, results):
@@ -107,7 +110,7 @@ jobs:
         run: python scripts/update.py --offline
       - name: Verify and refresh published nursing guidelines
         id: guidelines
-        timeout-minutes: 3
+        timeout-minutes: 8
         continue-on-error: true
         run: python scripts/refresh_guidelines.py
       - name: Verify and refresh nursing schedules
@@ -167,6 +170,7 @@ jobs:
                       and reviewed_seats(public) == reviewed_seats(browser_catalog) == reviewed_seats(expected) and location_count == sum(bool(s.get('nursingLocation')) for s in expected['schools'])
                       and public.get('crawl') == browser_catalog.get('crawl') == expected.get('crawl')
                       and public.get('guidelineMonitor') == browser_catalog.get('guidelineMonitor') == expected.get('guidelineMonitor')
+                      and public.get('officialGuidelines') == browser_catalog.get('officialGuidelines') == expected.get('officialGuidelines')
                       and all(schedules.get(school, {}).get('schedule') == record['schedule'] for school, record in expected_schedules.items())):
                       print('Public site verified:', location_count, 'campus locations and sources for', ', '.join(schedules), 'catalog checked', public.get('crawl', {}).get('checked'))
                       break

@@ -47,3 +47,31 @@ class GuidelineTests(unittest.TestCase):
             guidelines.refresh(data)
         self.assertEqual(history[str(year)], previous)
         self.assertEqual(data['guidelineMonitor'][str(year)][guidelines.CATHOLIC], '공식 모집요강 확인 필요')
+
+    def test_new_official_notice_is_visible_before_table_is_verified(self):
+        school = {'id': '학교', 'history': {}}
+        data = {}
+        item = {'title': '2027학년도 편입학 모집요강', 'url': 'https://example.ac.kr/notice/1'}
+        guidelines.publish_guidelines(data, school, 2027, [item], '공식 모집요강 감지')
+        self.assertEqual(data['officialGuidelines']['2027']['학교']['url'], item['url'])
+        self.assertEqual(data['officialGuidelines']['2027']['학교']['status'], '모집인원 확인 필요')
+        self.assertEqual(school['history'], {})
+        item.update(attachment='https://example.ac.kr/guide.pdf', quota=(6, 11))
+        guidelines.publish_guidelines(data, school, 2027, [item], '공식 모집요강 감지')
+        self.assertEqual(school['history']['2027']['seats'], 6)
+        self.assertTrue(school['history']['2027']['automaticQuota'])
+
+    def test_conflicting_document_keeps_previous_verified_record(self):
+        school = {'id': '학교', 'history': {'2027': {'seats': 5, 'status': '공식 확인',
+                                                    'source': 'https://example.ac.kr/previous.pdf'}}}
+        data = {}
+        item = {'title': '2027학년도 편입학 모집요강 수정', 'url': 'https://example.ac.kr/notice/2',
+                'attachment': 'https://example.ac.kr/corrected.pdf', 'quota': (6, 11)}
+        guidelines.publish_guidelines(data, school, 2027, [item], '공식 모집요강 감지')
+        self.assertEqual(school['history']['2027']['seats'], 5)
+        self.assertEqual(data['officialGuidelines']['2027']['학교']['status'], '모집인원 확인 필요')
+
+    def test_excludes_earlier_year_and_special_programs(self):
+        self.assertTrue(guidelines.is_guide('2027학년도 편입학 전형 모집요강(정정)', 2027))
+        self.assertFalse(guidelines.is_guide('2026학년도 편입학 모집요강', 2027))
+        self.assertFalse(guidelines.is_guide('2027학년도 연계교육과정 편입학 모집요강', 2027))

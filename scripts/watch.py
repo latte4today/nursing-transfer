@@ -3,6 +3,7 @@ import concurrent.futures as cf, json, os, re, sys, urllib.parse as up
 from bs4 import BeautifulSoup
 from update import DATA, get, notice_links, official
 from refresh_guidelines import BOARD, CATHOLIC
+from guideline_sources import board_urls
 PAT=re.compile(r'편입\s*(?:학|생)?')
 TOPIC=re.compile(r'모집|변경|정정|경쟁률|지원|일정|공지|요강|결과|합격|성적|충원|마감|안내')
 def parse(html,base,domain):
@@ -16,8 +17,8 @@ def parse(html,base,domain):
  return list(items.values())[:150]
 def scan(s):
  items={};good=False;errs=[]
- board=BOARD if s['id']==CATHOLIC else s.get('noticeUrl','')
- for url in dict.fromkeys([board,*s.get('resultUrls',[])]):
+ boards=(BOARD,) if s['id']==CATHOLIC else board_urls(s)
+ for url in dict.fromkeys([*boards,*s.get('resultUrls',[])]):
   if not url or not official(url,s.get('domain','')):continue
   try:
    b,final,_=get(url,2*1024*1024)
@@ -30,7 +31,7 @@ def scan(s):
  return ({'school':s['id'],'items':list(items.values())[:150]} if good else None,errs)
 def main():
  import requests
- d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));schools=[s for s in d['schools'] if s.get('noticeUrl') or s.get('resultUrls')];checks=[];failed=0
+ d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));schools=[s for s in d['schools'] if board_urls(s) or s.get('resultUrls')];checks=[];failed=0
  with cf.ThreadPoolExecutor(max_workers=4) as ex:
   for s,(r,errs) in zip(schools,ex.map(scan,schools)):
    if r:checks.append(r)

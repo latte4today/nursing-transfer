@@ -5,6 +5,16 @@ from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]; DATA=ROOT/'site/data'
 def audit(d):
  schools=d['schools'];ids=collections.Counter(s['id'] for s in schools);errors=[];rows=[]
+ by_id={school['id']:school for school in schools}
+ for year,notices in d.get('officialGuidelines',{}).items():
+  for sid,notice in notices.items():
+   domain=by_id.get(sid,{}).get('domain','')
+   for key in ('url','attachment'):
+    if key=='attachment' and key not in notice:continue
+    url=urlsplit(notice.get(key,''))
+    host=url.hostname or ''
+    if url.scheme!='https' or not domain or not (host==domain or host.endswith('.'+domain)):
+     errors.append(f'{sid} {year}: guideline {key} has no matching official domain')
  for s in schools:
   sid=s['id'];hist=s.get('history',{});verified=[];refs=[]
   for y,r in hist.items():
