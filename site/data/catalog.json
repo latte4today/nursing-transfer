@@ -2121,7 +2121,7 @@
       "hospital": "",
       "domain": "ansan.ac.kr",
       "noticeUrl": "",
-      "logo": "",
+      "logo": "https://www.ansan.ac.kr/upload/ansan/intro/favicon/2021/0830161425121.ico",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -2143,7 +2143,8 @@
       ],
       "legacyHistory": {},
       "universityHomepage": "https://www.ansan.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "여주대",
@@ -3749,7 +3750,7 @@
       "hospital": "",
       "domain": "uc.ac.kr",
       "noticeUrl": "",
-      "logo": "",
+      "logo": "https://www.uc.ac.kr/resources/_Img/Common/favicon.ico",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -3771,7 +3772,8 @@
       ],
       "legacyHistory": {},
       "universityHomepage": "https://www.uc.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "춘해보건대",
@@ -3842,8 +3844,8 @@
       "hospitalType": "확인 필요",
       "hospital": "",
       "domain": "kwu.ac.kr",
-      "noticeUrl": "",
-      "logo": "",
+      "noticeUrl": "https://ipsi.kwu.ac.kr/mod/board/list.do?MID=IPSI_B06010101",
+      "logo": "https://www.kwu.ac.kr/favicon/apple-touch-icon.png",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -3856,7 +3858,8 @@
       "departmentEvidence": [],
       "legacyHistory": {},
       "universityHomepage": "https://www.kwu.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "남부대",
@@ -6479,7 +6482,7 @@
       "hospital": "",
       "domain": "jvision.ac.kr",
       "noticeUrl": "",
-      "logo": "",
+      "logo": "https://www.jvision.ac.kr/vision/main/img/favicon_orlogo.png",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -6509,7 +6512,8 @@
       ],
       "legacyHistory": {},
       "universityHomepage": "https://www.jvision.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "국립목포대",
@@ -6674,7 +6678,7 @@
       "hospital": "",
       "domain": "cdu.ac.kr",
       "noticeUrl": "",
-      "logo": "",
+      "logo": "https://www.cdu.ac.kr/img/dku.ico",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -6704,7 +6708,8 @@
       ],
       "legacyHistory": {},
       "universityHomepage": "https://www.cdu.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "광양보건대",
@@ -7338,7 +7343,7 @@
       "hospital": "",
       "domain": "gumi.ac.kr",
       "noticeUrl": "",
-      "logo": "",
+      "logo": "https://www.gumi.ac.kr/img/favicon.ico",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -7351,7 +7356,8 @@
       "departmentEvidence": [],
       "legacyHistory": {},
       "universityHomepage": "https://www.gumi.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "문경대",
@@ -7363,7 +7369,7 @@
       "hospital": "",
       "domain": "mkc.ac.kr",
       "noticeUrl": "",
-      "logo": "",
+      "logo": "https://www.mkc.ac.kr/img/favicon.ico",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -7376,7 +7382,8 @@
       "departmentEvidence": [],
       "legacyHistory": {},
       "universityHomepage": "https://www.mkc.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "선린대",
@@ -7959,7 +7966,7 @@
       "hospital": "",
       "domain": "gimhae.ac.kr",
       "noticeUrl": "",
-      "logo": "",
+      "logo": "https://www.gimhae.ac.kr/site/resource/gimhae/common/images/favicon.ico",
       "history": {},
       "methods": [],
       "methodYear": null,
@@ -7972,7 +7979,8 @@
       "departmentEvidence": [],
       "legacyHistory": {},
       "universityHomepage": "https://www.gimhae.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "logoType": "공식 홈페이지 아이콘"
     },
     {
       "id": "동원과학기술대",
@@ -8979,7 +8987,7 @@
       "title": "2027학년도 편입학 모집요강",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=39115&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -8988,7 +8996,7 @@
       "title": "편입학 공지사항 2027학년도 편입학전형 모집요강 2026.11.26",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -8997,7 +9005,7 @@
       "title": "2027학년도 아주대학교 편입학 모집요강 공지",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79047&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9006,7 +9014,7 @@
       "title": "2027학년도 아주대학교 편입학 시행계획 공지",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79008&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9015,7 +9023,7 @@
       "title": "편입 2027학년도 아주대학교 편입학 모집요강 공지 2026.11.17",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=79047&m_type=PYEONIP",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9024,7 +9032,7 @@
       "title": "편입학 경쟁률 2027학년도 편입학전형 최종경쟁률 2026.12.03",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9033,7 +9041,7 @@
       "title": "편입학 공지사항 2027학년도 편입학전형 원서접수 및 지원현황 2026.12.01",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9042,7 +9050,7 @@
       "title": "2027학년도 편입학 모집요강 안내",
       "url": "https://enter.honam.ac.kr/notice/read/328",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9053,7 +9061,7 @@
       "source": "한국대학신문",
       "school": "건국대(글로컬)",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9064,7 +9072,7 @@
       "source": "대학IN",
       "school": "건국대(글로컬)",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9073,7 +9081,7 @@
       "title": "편입학 2027학년도 편입학 모집요강 안내",
       "url": "https://enter.kku.ac.kr/mojib/?m_type=PYEONIP",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9082,7 +9090,7 @@
       "title": "2027학년도 편입학 모집요강 공지",
       "url": "https://admission.cau.ac.kr/detail.do?board_seq=3360&menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D&pageNo=1",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9091,7 +9099,7 @@
       "title": "2027학년도 편입학 입학전형시행계획 공지",
       "url": "https://admission.cau.ac.kr/detail.do?board_seq=3313&menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D&pageNo=1",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9100,7 +9108,7 @@
       "title": "2027학년도 편입학 모집요강 공지 · 첨부 자료",
       "url": "https://admission.cau.ac.kr/file/download.do?sfn=20261203032129294_db322aa893d74f378b1a929c31b31f32.pdf&ofn=%ec%a4%91%ec%95%99%eb%8c%80%ed%95%99%ea%b5%90_2027%ed%95%99%eb%85%84%eb%8f%84+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95(%eb%94%94%ec%9e%90%ec%9d%b8)_1130_VF.pdf",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -9146,7 +9154,7 @@
       "source": "더퍼블릭",
       "school": "아주대",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9157,7 +9165,7 @@
       "source": "더퍼블릭",
       "school": "건국대(글로컬)",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9168,7 +9176,7 @@
       "source": "뉴스티앤티",
       "school": "건국대(글로컬)",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9177,7 +9185,7 @@
       "title": "2027학년도 가톨릭대학교 편입학전형 변경사항 안내",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=38229&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9186,7 +9194,7 @@
       "title": "2027학년도 가톨릭대학교 편입학전형 특수교육과 선발방법 공지",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=37715&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9195,7 +9203,7 @@
       "title": "2027학년도 가톨릭대학교 편입학전형 필답고사 유형 공지",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=37447&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9204,7 +9212,7 @@
       "title": "2027학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://ipsi.catholic.ac.kr/file/download.do?sfn=20261201091631216_2027%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95_%ea%b2%8c%ec%8b%9c%ec%9a%a9(%ec%b5%9c%ec%a2%85).pdf&ofn=2027%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95_%ea%b2%8c%ec%8b%9c%ec%9a%a9(%ec%b5%9c%ec%a2%85).pdf",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -9250,7 +9258,7 @@
       "title": "2027학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=19884&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9259,7 +9267,7 @@
       "title": "2027학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://iphak.khu.ac.kr/file/download.do?sfn=20261204014458716_2027%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95_fv.pdf&ofn=2027%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95_fv.pdf",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -9275,7 +9283,7 @@
       "title": "편입학 공지사항 2027학년도 편입학 원서접수 안내 2026.11.30",
       "url": "https://oku.korea.ac.kr/oku/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_C&BASE_SITE_NO=2&CONFIG_CD=C1435&CONFIG_SEQ=1&SUB_SEQ=1&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1822",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9284,7 +9292,7 @@
       "title": "편입학 공지사항 2027학년도 편입학 모집요강(2026.12.03. 수정) 2026.11.27",
       "url": "https://oku.korea.ac.kr/oku/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_C&BASE_SITE_NO=2&CONFIG_CD=C1435&CONFIG_SEQ=1&SUB_SEQ=1&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1821",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9293,7 +9301,7 @@
       "title": "편입학 공지사항 2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위 2026.06.26",
       "url": "https://oku.korea.ac.kr/oku/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_C&BASE_SITE_NO=2&CONFIG_CD=C1435&CONFIG_SEQ=1&SUB_SEQ=1&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1798",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9302,7 +9310,7 @@
       "title": "편입학 공지사항 2027학년도 편입학 원서접수 안내 2026.11.30",
       "url": "https://oku.korea.ac.kr/oku/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_C&BASE_SITE_NO=2&CONFIG_CD=C1435&CONFIG_SEQ=1&SUB_SEQ=5&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1822",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9311,7 +9319,7 @@
       "title": "편입학 공지사항 2027학년도 편입학 모집요강(2026.12.03. 수정) 2026.11.27",
       "url": "https://oku.korea.ac.kr/oku/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_C&BASE_SITE_NO=2&CONFIG_CD=C1435&CONFIG_SEQ=1&SUB_SEQ=5&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1821",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9320,7 +9328,7 @@
       "title": "편입학 공지사항 2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위 2026.06.26",
       "url": "https://oku.korea.ac.kr/oku/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_C&BASE_SITE_NO=2&CONFIG_CD=C1435&CONFIG_SEQ=1&SUB_SEQ=5&SITE_NO=2&BOARD_SEQ=5&BBS_SEQ=1798",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9329,7 +9337,7 @@
       "title": "편입 2027학년도 편입학 모집요강 2026-12-07",
       "url": "https://ipsi.syu.ac.kr/2016_syu/pages/index.asp?p=20&mj=04",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9338,7 +9346,7 @@
       "title": "외국인 2027학년도 3월 외국인 신·편입학 1차 합격자 발표 2026-10-28",
       "url": "https://ipsi.syu.ac.kr/2016_syu/pages/index.asp?p=29&b=B_1_1&bn=67512&m=read&nPage=1&cate=&f=ALL&s=",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9347,7 +9355,7 @@
       "title": "편입학 2027학년도 전기 편입학 2027학년도 전기 편입학 일정(안) 및 공인어학성적 인정기준 안내 2026.11.20",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=transfer&page=1&skey=&keyword=&mode=view&bltn_seq=36820",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9356,7 +9364,7 @@
       "title": "편입 2027학년도 전기 편입학 일정(안) 및 공인어학성적 인정기준 안내 2026.11.12",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=36820",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9365,7 +9373,7 @@
       "title": "재외국민/외국인 [2027 Spring Intake] 2027학년도 전기 외국인 특별전형 신·편입학 모집요강 및 제출서류 양식 안내 2026.09.30",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=36636",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9374,7 +9382,7 @@
       "title": "공지 2027학년도 편입학전형 지원자 기재사항 변경 신청 안내 2026.12.01",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/noticeView.asp?idx=15472",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9383,7 +9391,7 @@
       "title": "공지 2027학년도 편입학전형 원서접수 및 지원현황 2026.12.01",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/noticeView.asp?idx=15471",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9392,7 +9400,7 @@
       "title": "2027학년도 편입학전형 모집요강 2026.11.26",
       "url": "https://admission.ewha.ac.kr/admission/html/transfer/noticeView.asp?idx=15476",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9401,7 +9409,7 @@
       "title": "2027학년도 편입학 모집요강 안내 [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/16758/view.do",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9410,7 +9418,7 @@
       "title": "편입학 2027학년도 편입학 모집요강 및 서식",
       "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3208&s_code=BBS_SUBJECT&s_data=&s_page=1",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9419,7 +9427,7 @@
       "title": "편입학 2027학년도 반도체시스템공학부 편입학 모집 안내(SK하이닉스 재직자 대상)",
       "url": "https://yswa.yonsei.ac.kr/REF/2027/2027semi.pdf",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "snippet": "PDF 추출 실패: ValueError"
@@ -9429,7 +9437,7 @@
       "title": "[편입학] 2027학년도 반도체시스템공학부 편입학 모집요강(SK하이닉스 근무자 대상) 작성일: 2026/12/07 ㅣ 조회수 : 62",
       "url": "https://yswa.yonsei.ac.kr/REF/2027/2027semi.pdf",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "snippet": "PDF 추출 실패: ValueError"
@@ -9439,38 +9447,16 @@
       "title": "2027학년도 편입학 모집요강",
       "url": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&camp_type=&ctg_cd=05&page=1&skey=&keyword=&mode=view&bltn_seq=52837",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
-    },
-    {
-      "title": "건국대, 2027학년도 편입학 전형서 402명 선발…43개 학부·학과 모집 - 한국대학신문",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ramk5bk9wRUVIZWIxeTF6RjJ4YU1QVDVMc3hZZzVkMTRndnFmVGM2a0RRUDJzaDRJSE0yWExpRDJZelh0dWY3M2lFcnJtbGZJWFpxN05qTzNPRkdNSzlPRmtPaHhrdw?oc=5",
-      "date": "Mon, 30 Nov 2026 07:33:57 GMT",
-      "source": "한국대학신문",
-      "school": "강원대(춘천)",
-      "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "가톨릭관동대, 2027학년도 편입학 모집…7일부터 원서접수 - 비욘드포스트",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qVm1nZXdBRzRnb244bENObS1nUVEyNDAwZGlUbFFPSTJTSHFuYlpOQ1BZQ3Q3RDZ4eDBmdWpRQUtrdExUTmpNNDVDR2VveXM0enhDLXc0R1ZUQXZtUlM0NnZzYnVCQlNZWFY5R0RRX25NSjJkdUxjbll5Rjc?oc=5",
-      "date": "Thu, 03 Dec 2026 20:39:47 GMT",
-      "source": "비욘드포스트",
-      "school": "단국대(천안)",
-      "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "검색 발견",
-      "official": false
     },
     {
       "school": "서울대",
       "title": "2027학년도 학사편입학(군위탁편입학 포함) 모집 인터넷 접수 OPEN 새글",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=180578",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9479,7 +9465,7 @@
       "title": "2027학년도 학사편입학(군위탁편입학 포함) 모집안내 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=179879",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9488,16 +9474,7 @@
       "title": "2027학년도 학사편입학(군위탁편입학 포함)전형 모집 예정인원 및 변경사항(26.5.14.) 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=167708",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "한양대",
-      "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2177",
-      "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
-      "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9506,7 +9483,7 @@
       "title": "2027학년도 편입학 모집요강 안내",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=458&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9515,7 +9492,7 @@
       "title": "2027학년도 편입생 모집요강 안내",
       "url": "https://www.tu.ac.kr/iphak/sub02_03.do?mode=view&articleNo=430757&article.offset=0&articleLimit=10&srCategoryId=26",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9524,7 +9501,7 @@
       "title": "[공지] 2027학년도 광주대학교 편입학 원서",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=3006",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9533,7 +9510,36 @@
       "title": "[공지] 2027학년도 편입학 모집요강 안내",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=3005",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "건국대, 2027학년도 편입학 전형서 402명 선발…43개 학부·학과 모집 - 한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ramk5bk9wRUVIZWIxeTF6RjJ4YU1QVDVMc3hZZzVkMTRndnFmVGM2a0RRUDJzaDRJSE0yWExpRDJZelh0dWY3M2lFcnJtbGZJWFpxN05qTzNPRkdNSzlPRmtPaHhrdw?oc=5",
+      "date": "Mon, 30 Nov 2026 07:33:57 GMT",
+      "source": "한국대학신문",
+      "school": "강원대(삼척)",
+      "year": 2027,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "한양대",
+      "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2183",
+      "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
+      "year": 2027,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "광주여대",
+      "title": "2027학년도 편입생 모집요강 안내",
+      "url": "https://ipsi.kwu.ac.kr/mod/board/view.do?MID=IPSI_B06010101&DOC_NO=179636566033966&page=1",
+      "year": 2027,
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9542,27 +9548,27 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDZE5ZcXZlci01TzRYRy1BNUVkMWFwaUpVLVlsY3Q2azI2NEtCSWdLYWw1dUFSYW5FTl9COElLdU1Ba2lXMEdVWWJVWkkybjBEVG0zS2ZpOUxXNThlazFPNGFsZHNUQnJkNVBB?oc=5",
       "date": "Wed, 09 Dec 2026 10:50:48 GMT",
       "source": "프레시안",
-      "school": "강원대(춘천)",
+      "school": "강원대(삼척)",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
     {
       "school": "연세대(미래)",
-      "title": "[편입학] 2027학년도 편입학 모집요강 및 서식 작성일: 2026/11/30 ㅣ 조회수 : 11316",
+      "title": "[편입학] 2027학년도 편입학 모집요강 및 서식 작성일: 2026/11/30 ㅣ 조회수 : 11344",
       "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3208&s_code=BBS_SUBJECT&s_data=&s_page=1",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
     {
       "school": "연세대(미래)",
-      "title": "[편입학] 2027학년도 연계교육과정 편입학 모집요강 및 서식 작성일: 2026/08/21 ㅣ 조회수 : 15683",
+      "title": "[편입학] 2027학년도 연계교육과정 편입학 모집요강 및 서식 작성일: 2026/08/21 ㅣ 조회수 : 15690",
       "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3172&s_code=BBS_SUBJECT&s_data=&s_page=1",
       "year": 2027,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9573,7 +9579,7 @@
       "source": "이넷뉴스",
       "school": "이화여대",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9582,7 +9588,7 @@
       "title": "2026학년도 편입생 교육과정 상담일정 안내",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=78367&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9591,7 +9597,7 @@
       "title": "2026학년도 아주대학교 편입학 모집요강 공지",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=77814&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9600,7 +9606,7 @@
       "title": "2026학년도 편입생 모집요강",
       "url": "https://enter.honam.ac.kr/dataroom/read/73",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9609,7 +9615,7 @@
       "title": "2026학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/46",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9618,7 +9624,7 @@
       "title": "2026학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/26",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9627,7 +9633,7 @@
       "title": "2026학년도 편입학 추가모집 2차 추가합격자 발표 및 등록금 납부",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=6881&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9636,7 +9642,7 @@
       "title": "2026학년도 편입학 추가합격자(11차) 발표 (※ 2.19.(목) 19:00 부터 조회가능)",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=6846&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9645,7 +9651,7 @@
       "title": "2026학년도 편입학모집 추가합격자 발표일정",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=6845&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9654,7 +9660,7 @@
       "title": "2026학년도 편입학모집 등록금 납부 확인 조회",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=6840&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9663,7 +9669,7 @@
       "title": "2026학년도 편입학 모집 합격자 등록금 환불(등록포기) 안내",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=6808&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9672,7 +9678,7 @@
       "title": "2026학년도 편입학 모집 추가합격자(11차) 등록금 납부 안내(※ 2.20.(금) 10:00부터 조회가능)",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=6807&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9681,7 +9687,7 @@
       "title": "2026학년도 편입학 원서접수 및 주요 변경사항 안내",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=6616&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9692,7 +9698,7 @@
       "source": "이넷뉴스",
       "school": "가천대",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9701,7 +9707,7 @@
       "title": "'26학년도 편입학 모집요강 공지",
       "url": "https://admission.cau.ac.kr/detail.do?board_seq=3139&menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D&pageNo=1",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9710,7 +9716,7 @@
       "title": "'26학년도 편입학 모집요강 공지 · 첨부 자료",
       "url": "https://admission.cau.ac.kr/file/download.do?sfn=20251209013158844_8dc0e3e23a33410caae60e833112b549.pdf&ofn=26%ed%95%99%eb%85%84%eb%8f%84+%ec%a4%91%ec%95%99%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -9756,7 +9762,7 @@
       "title": "2026학년도 편입학 추가합격자 발표 및 등록 일정 안내",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=37117&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9765,7 +9771,7 @@
       "title": "2026학년도 편입학 모집요강",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=36574&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9774,7 +9780,7 @@
       "title": "2026학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://ipsi.catholic.ac.kr/file/download.do?sfn=20251128063055004_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95_%ec%b5%9c%ec%a2%85_%ea%b2%8c%ec%8b%9c%ec%9a%a9.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95_%ec%b5%9c%ec%a2%85_%ea%b2%8c%ec%8b%9c%ec%9a%a9.pdf",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -9820,16 +9826,7 @@
       "title": "[편입학] 2026학년도 편입학전형 음악대학 실기시험 유의사항 및 일정 안내(조 안내) 작성일: 2026/01/09 ㅣ 조회수 : 1082",
       "url": "https://www2.yonsei.ac.kr/entrance/2026/transfer/notice_music/docu.asp",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "연세대",
-      "title": "[편입학] 2026학년도 편입학전형(군위탁편입학) 면접구술시험 수험생 유의사항 및 일정 안내 작성일: 2026/01/06 ㅣ 조회수 : 4089",
-      "url": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/noticeView.asp?BBS_NO=3462&s_code=BBS_SUBJECT&s_data=&s_page=1",
-      "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9840,7 +9837,7 @@
       "source": "이넷뉴스",
       "school": "단국대(천안)",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -9849,7 +9846,7 @@
       "title": "2026학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=16705&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9858,7 +9855,7 @@
       "title": "2026학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://iphak.khu.ac.kr/file/download.do?sfn=20251204024133725_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -9902,7 +9899,7 @@
       "title": "편입 2026학년도 전기 편입학 충원 합격자 예비번호 현황(최종) 2026.02.19",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35827",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9911,7 +9908,7 @@
       "title": "편입 2026학년도 전기 편입학 추가 합격 현황 2026.02.06",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35739",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9920,7 +9917,7 @@
       "title": "편입 2026학년도 전기 편입학 충원합격자 발표·등록·환불신청 관련 안내 2026.02.06",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35736",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9929,7 +9926,7 @@
       "title": "편입 2026학년도 전기 편입학 합격자 발표 및 등록금 고지서(영수증) 조회 2026.01.30",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35668",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9938,7 +9935,7 @@
       "title": "편입 2026학년도 전기 편입학 지원자 현황 2025.12.31",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35501",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9947,7 +9944,7 @@
       "title": "편입 2026학년도 전기 편입학 원서접수 기재사항 변경 요청 2025.12.29",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35369",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9956,7 +9953,7 @@
       "title": "편입 2026학년도 전기 편입학 모집요강 및 제출서류 양식 공지 2025.12.15",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35131",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9965,7 +9962,7 @@
       "title": "편입 2026학년도 전기 편입학 일정 및 공인어학성적 인정기준 안내 2025.11.05",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=34859",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9974,7 +9971,7 @@
       "title": "편입 2026학년도 전기 편입학전형 첨단학부 주요 변경사항 2025.10.17",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=34789",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9983,7 +9980,7 @@
       "title": "재외국민/외국인 2026학년도 후기 외국인 특별전형 신·편입학 모집요강(KOR/ENG/CHI/MNG/VIE) 및 제출서류 양식 안내 2026.03.20",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=35884",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -9992,7 +9989,7 @@
       "title": "[편입학] 2026학년도 편입학전형 최종 합격자 발표(충원3차 포함) 작성일: 2026/01/31 ㅣ 조회수 : 1143",
       "url": "https://www2.yonsei.ac.kr/entrance/2026/transfer/trans/pass.asp",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10001,7 +9998,7 @@
       "title": "2026학년도 편입학 3차 모집안내(마감) [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/16011/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10010,7 +10007,7 @@
       "title": "2026학년도 편입학 2차 모집 원서접수 마감 안내 [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/15980/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10019,7 +10016,7 @@
       "title": "2026학년도 편입학 모집 합격자 조회 및 안내사항 [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/15970/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10028,7 +10025,7 @@
       "title": "2026학년도 편입학모집 면접고사 관련 안내(간호학과 및 약학대학 제외) [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/15956/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10037,7 +10034,7 @@
       "title": "2026학년도 편입학 2차 모집요강 안내 [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/15945/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10046,7 +10043,7 @@
       "title": "2026학년도 편입학 2차 모집 원서접수 안내 [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/15943/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10055,7 +10052,7 @@
       "title": "2026학년도 편입학 모집 음악학과 실기고사 진행 안내 [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/15941/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10064,38 +10061,16 @@
       "title": "2026학년도 편입학 모집 약학대학 필답고사 안내 [new] [secret]",
       "url": "https://ibsi.cu.ac.kr/kor/BBSMSTR_000000000072/15930/view.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
-    },
-    {
-      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
-      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "source": "아이티비즈",
-      "school": "강원대(춘천)",
-      "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "상지대학교 평화안보상담심리대학원 상담심리학과, 2026학년도 전기 신·편입생 모집 - issueon.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3RDc2cHFhWGlwbERWZG5FbzNKVWtLMXg4TDVmaUR1NFR6UnJETmJydEZoalJnMlNLcVZoTHhNeVlsT3dmRGk2N1Z6dG55bDRuTGFXTXRYelZhckJEYTEyd3NsT0d1eTRpT3kw?oc=5",
-      "date": "Wed, 31 Dec 2025 08:00:00 GMT",
-      "source": "issueon.co.kr",
-      "school": "상지대",
-      "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "검색 발견",
-      "official": false
     },
     {
       "school": "서울대",
       "title": "2026학년도 학사편입학 지원현황 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=163122",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10104,7 +10079,7 @@
       "title": "2026학년도 학사편입학(군위탁편입학 포함) 모집안내 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=161730",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10113,7 +10088,7 @@
       "title": "2026학년도 학사편입학(군위탁편입학 포함)전형 모집 예정인원 및 변경사항 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=153952",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10122,7 +10097,7 @@
       "title": "2026학년도 편입학 추가모집 안내[마감]",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=443&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10131,7 +10106,7 @@
       "title": "2026학년도 편입학 모집요강 안내",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=431&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10140,7 +10115,7 @@
       "title": "2026학년도 편입생 추가모집 4차 모집요강 안내",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2694",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10149,7 +10124,7 @@
       "title": "2026학년도 편입생 추가모집 3차 모집요강 안내",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2679",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10158,7 +10133,7 @@
       "title": "2026학년도 편입생 추가모집 2차 모집요강 안내",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2659",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10167,7 +10142,7 @@
       "title": "2026학년도 편입학 합격자 조회 및 등록 안내",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2645",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10176,7 +10151,7 @@
       "title": "2026학년도 편입생 추가모집1차 모집요강 안내",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2643",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10185,43 +10160,7 @@
       "title": "2026학년도 편입생 모집요강 안내",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2568",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "연세대(미래)",
-      "title": "[편입학] 2026학년도 연계교육과정편입학 충원합격자 안내사항 작성일: 2026/02/05 ㅣ 조회수 : 10699",
-      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3139&s_code=BBS_SUBJECT&s_data=&s_page=1",
-      "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "연세대(미래)",
-      "title": "[편입학] 2026학년도 편입학 충원 합격자 안내사항 작성일: 2026/02/04 ㅣ 조회수 : 11032",
-      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3136&s_code=BBS_SUBJECT&s_data=&s_page=1",
-      "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "연세대(미래)",
-      "title": "[편입학] 2026학년도 반도체시스템공학 편입학 합격자 안내사항(최초 합격자) 작성일: 2026/01/27 ㅣ 조회수 : 10578",
-      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3130&s_code=BBS_SUBJECT&s_data=&s_page=1",
-      "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
-      "kind": "공식 공지",
-      "official": true
-    },
-    {
-      "school": "연세대(미래)",
-      "title": "[편입학] 2026학년도 보건과학부특별학사학위과정 편입학 합격자 안내사항(최초 합격자) 작성일: 2026/01/27 ㅣ 조회수 : 10008",
-      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3129&s_code=BBS_SUBJECT&s_data=&s_page=1",
-      "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10230,7 +10169,7 @@
       "title": "2026학년도 편입학 추가모집(2차) 합격자 유의사항",
       "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0501000000&SEQ=18350080&movePage=1&boardID=IPSI_NOTICE",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10239,7 +10178,7 @@
       "title": "2026학년도 전기 편입학 2차 추가모집 안내",
       "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0501000000&SEQ=18284544&movePage=1&boardID=IPSI_NOTICE",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10248,7 +10187,7 @@
       "title": "2026학년도 편입학 추가모집 합격자 유의사항 안내",
       "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0501000000&SEQ=18153472&movePage=1&boardID=IPSI_NOTICE",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10257,7 +10196,7 @@
       "title": "[편입] 2026학년도 편입학 추가모집 합격자 안내",
       "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/25496/artclView.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10266,7 +10205,7 @@
       "title": "[편입] 2026학년도 편입학 충원합격자 발표 및 등록안내",
       "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/25479/artclView.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10275,7 +10214,7 @@
       "title": "[편입] 2026학년도 편입학 모집 합격자 안내문",
       "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/25474/artclView.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10284,7 +10223,7 @@
       "title": "[편입] 2026학년도 편입학 추가모집 안내",
       "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/25461/artclView.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10293,7 +10232,7 @@
       "title": "[편입] 2026학년도 편입학 모집 원서접수 마감 안내",
       "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/25409/artclView.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10302,7 +10241,7 @@
       "title": "[편입] 2026학년도 편입학 원서접수 중복 지원 안내",
       "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/25360/artclView.do",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10311,16 +10250,94 @@
       "title": "2026학년도 전기일반편입학 모집요강",
       "url": "https://www.masan.ac.kr/info/CMS/Contents/Contents.do?mCode=MN102",
       "year": 2026,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
+    },
+    {
+      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
+      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+      "source": "아이티비즈",
+      "school": "조선대",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
+      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+      "source": "아이티비즈",
+      "school": "강원대(삼척)",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "연세대",
+      "title": "[편입학] 2026학년도 편입학전형(군위탁편입학) 면접구술시험 수험생 유의사항 및 일정 안내 작성일: 2026/01/06 ㅣ 조회수 : 4090",
+      "url": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/noticeView.asp?BBS_NO=3462&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 연계교육과정편입학 충원합격자 안내사항 작성일: 2026/02/05 ㅣ 조회수 : 10706",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3139&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 편입학 충원 합격자 안내사항 작성일: 2026/02/04 ㅣ 조회수 : 11038",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3136&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 반도체시스템공학 편입학 합격자 안내사항(최초 합격자) 작성일: 2026/01/27 ㅣ 조회수 : 10585",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3130&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 보건과학부특별학사학위과정 편입학 합격자 안내사항(최초 합격자) 작성일: 2026/01/27 ㅣ 조회수 : 10015",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3129&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
+      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+      "source": "아이티비즈",
+      "school": "경상국립대",
+      "year": 2026,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
     },
     {
       "school": "아주대",
       "title": "2025학년도 편입학 모집요강 공지",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=75777&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10329,7 +10346,7 @@
       "title": "2025학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/43",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10338,7 +10355,7 @@
       "title": "2025학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/23",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10347,7 +10364,7 @@
       "title": "2025학년도 편입학 추가합격자 발표 및 등록 일정 안내",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=34565&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10356,7 +10373,7 @@
       "title": "2025학년도 편입학 모집요강",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=34001&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10365,7 +10382,7 @@
       "title": "2025학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://ipsi.catholic.ac.kr/file/download.do?sfn=20241128024553475_2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf&ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -10409,7 +10426,7 @@
       "title": "2025학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=13670&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10418,7 +10435,7 @@
       "title": "2025학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://iphak.khu.ac.kr/file/download.do?sfn=20241122052851834_2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf&ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -10462,7 +10479,7 @@
       "title": "편입 2025학년도 전기 편입학 충원 합격자 예비번호 현황(최종) 2025.02.15",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=33836",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10471,7 +10488,7 @@
       "title": "편입 2025학년도 전기 편입학 합격자 발표 및 등록금 고지서(영수증) 조회 2025.02.07",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=33781",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10480,7 +10497,7 @@
       "title": "편입 2025학년도 전기 편입학 충원합격자 발표·등록·환불신청 관련 안내 2025.02.06",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=33772",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10489,7 +10506,7 @@
       "title": "2025학년도 학사편입학 지원현황 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=151305",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10498,7 +10515,7 @@
       "title": "2025학년도 학사편입학(군위탁편입학 포함) 모집안내 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=150465",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10507,7 +10524,7 @@
       "title": "2025학년도 학사편입학(군위탁편입학 포함)전형 모집인원 및 변경사항 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=146691",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10516,7 +10533,7 @@
       "title": "[추가모집] 2025학년도 편입학 추가모집 안내",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=410&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10525,7 +10542,7 @@
       "title": "2025학년도 편입학 모집요강",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=384&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10534,7 +10551,7 @@
       "title": "2025학년도 편입생 추가 모집 안내(4차-최종)",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2273",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10543,7 +10560,7 @@
       "title": "2025학년도 편입생 추가 모집 안내(3차)",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2270",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10552,7 +10569,7 @@
       "title": "2025학년도 편입학 충원합격자 조회 안내(3차)",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2268",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10561,7 +10578,7 @@
       "title": "2025학년도 편입생 추가 모집 안내(2차)",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2263",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10570,7 +10587,7 @@
       "title": "2025학년도 편입학 충원합격자 조회 안내(2차)",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2262",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10579,7 +10596,7 @@
       "title": "2025학년도 편입생 추가 모집 안내(1차)",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2254",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10588,7 +10605,7 @@
       "title": "2025학년도 편입학 충원합격자 조회 안내(1차)",
       "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=2253",
       "year": 2025,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10597,7 +10614,7 @@
       "title": "2024학년도 편입학 충원합격 정보",
       "url": "https://www.iajou.ac.kr/notice/view.php?bn=76281&m_type=PYEONIP&nPage=0&f=&s=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10606,7 +10623,7 @@
       "title": "2024학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/39",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10615,7 +10632,7 @@
       "title": "2024학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/21",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10624,7 +10641,7 @@
       "title": "2024학년도 편입학모집 합격자 발표",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=843&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10633,7 +10650,7 @@
       "title": "2024학년도 편입학모집 1단계 합격자 발표",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=794&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10642,7 +10659,7 @@
       "title": "2024학년도 편입학모집 골프산업학과 지원자 연습장 개방 안내",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=788&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10651,7 +10668,7 @@
       "title": "2024학년도 편입학 추가합격자 발표 및 등록 일정 안내",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=32103&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10660,7 +10677,7 @@
       "title": "2024학년도 편입학 서류제출 일정 및 방법 변경 재안내",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=32069&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10669,7 +10686,7 @@
       "title": "2024학년도 편입학 서류제출 일정 및 방법 변경 안내",
       "url": "https://ipsi.catholic.ac.kr/detail.do?board_seq=32063&menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10678,7 +10695,7 @@
       "title": "2024학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=10755&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10687,7 +10704,7 @@
       "title": "2024학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://iphak.khu.ac.kr/file/download.do?sfn=20231129025249675_2024%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -10731,7 +10748,7 @@
       "title": "2024학년도 학사편입학 지원현황 첨부파일 있음",
       "url": "https://admission.snu.ac.kr/transfer/notice?md=v&bbsidx=145010",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10740,7 +10757,7 @@
       "title": "2024학년도 편입학 모집요강",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=363&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2024,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10749,7 +10766,7 @@
       "title": "2023학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/35",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10758,7 +10775,7 @@
       "title": "2023학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/18",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10767,7 +10784,7 @@
       "title": "2023학년도 편입학 5차 추가합격자 조회 및 등록금 납부",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=284&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10776,7 +10793,7 @@
       "title": "2023학년도 편입학 4차 추가합격자 조회 및 등록금 납부",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=282&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10785,7 +10802,7 @@
       "title": "2023학년도 편입학 3차 추가합격자 조회 및 등록금 납부",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=279&m_type=PYEONIP&nPage=1&f=&s=",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10794,7 +10811,7 @@
       "title": "2023학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=7810&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10803,7 +10820,7 @@
       "title": "2023학년도 편입학 모집요강 · 첨부 자료",
       "url": "https://iphak.khu.ac.kr/file/download.do?sfn=20221130011005336_2023%ed%95%99%eb%85%84%eb%8f%84+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf&ofn=2023%ed%95%99%eb%85%84%eb%8f%84+%ed%8e%b8%ec%9e%85%ed%95%99+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95.pdf",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true,
       "evidence": [
@@ -10847,7 +10864,7 @@
       "title": "[추가모집] 2023학년도 편입학 추가모집 안내",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=349&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10856,7 +10873,7 @@
       "title": "2023학년도 편입생 모집요강 안내",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=342&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2023,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10865,7 +10882,7 @@
       "title": "2022학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/33",
       "year": 2022,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10874,7 +10891,7 @@
       "title": "2022학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/15",
       "year": 2022,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10883,7 +10900,7 @@
       "title": "2022학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=4434&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2022,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10892,7 +10909,7 @@
       "title": "[편입추가모집] 2022학년도 편입학 추가모집 안내(정…",
       "url": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&wr_id=321&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
       "year": 2022,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10901,7 +10918,7 @@
       "title": "2021학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/29",
       "year": 2021,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10910,7 +10927,7 @@
       "title": "2021학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/11",
       "year": 2021,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10919,7 +10936,7 @@
       "title": "2021학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=1058&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2021,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10928,7 +10945,7 @@
       "title": "2020학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/25",
       "year": 2020,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10937,7 +10954,7 @@
       "title": "2020학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/9",
       "year": 2020,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10946,16 +10963,27 @@
       "title": "2020학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=1193&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2020,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
+    },
+    {
+      "title": "수원여대, 2020학년도 후기편입생 모집 - 한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHS1NzdjhhbktZRG1yZ0dDQ1l2U1ROYTZSaUgwb1E0ZElhRjhhZHBFZ0dfWEdxYTdkUTllMGt5YXhTVHlIYldza0sxLXJaaHJ5SWR5TW5Id04wTlNsdjhMWFo3OFdHUQ?oc=5",
+      "date": "Fri, 31 Jul 2020 07:00:00 GMT",
+      "source": "한국대학신문",
+      "school": "수원여대",
+      "year": 2020,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
     },
     {
       "school": "호남대",
       "title": "2019학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/20",
       "year": 2019,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10964,7 +10992,7 @@
       "title": "2019학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/6",
       "year": 2019,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10973,7 +11001,7 @@
       "title": "2019학년도 편입학 모집요강",
       "url": "https://iphak.khu.ac.kr/detail.do?board_seq=1317&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
       "year": 2019,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10982,7 +11010,7 @@
       "title": "2018학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/18",
       "year": 2018,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -10991,7 +11019,7 @@
       "title": "2018학년도 편입학 경쟁률",
       "url": "https://enter.honam.ac.kr/transRatio/1/read/2",
       "year": 2018,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11000,7 +11028,7 @@
       "title": "2017학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/15",
       "year": 2017,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11009,7 +11037,7 @@
       "title": "2016학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/12",
       "year": 2016,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11018,7 +11046,7 @@
       "title": "2015학년도 편입학 입시결과",
       "url": "https://enter.honam.ac.kr/ipsiLastYear/category39/1/read/9",
       "year": 2015,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11029,7 +11057,7 @@
       "source": "에듀인사이드",
       "school": "경희대",
       "year": null,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -11038,7 +11066,7 @@
       "title": "편입학 모집요강은 언제 발표되나요?",
       "url": "https://enter.honam.ac.kr/faq/read/30",
       "year": null,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11047,7 +11075,7 @@
       "title": "2025편입학 합격자 등록금 환불(등록포기) 안내",
       "url": "https://enter.kku.ac.kr/notice/view.php?bn=5982&m_type=PYEONIP&nPage=1&f=&s=",
       "year": null,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11056,7 +11084,7 @@
       "title": "편입학 [2027 편입학] 모집요강 바로가기 원서접수(유웨이어플라이): 12. 28.(월)~31.(목) 2026.11.30",
       "url": "https://www.jj.ac.kr/iphak/transfer/guidelines.do",
       "year": null,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11067,7 +11095,7 @@
       "source": "AI경기방송",
       "school": "건국대(글로컬)",
       "year": null,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "검색 발견",
       "official": false
     },
@@ -11076,7 +11104,7 @@
       "title": "편입 전기 편입학 원서접수 기재사항 변경 요청 2025.02.06",
       "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&ctg_cd=all&mode=view&bltn_seq=33774",
       "year": null,
-      "checked": "2026-12-09 23:57 KST",
+      "checked": "2026-12-10 00:23 KST",
       "kind": "공식 공지",
       "official": true
     },
@@ -11087,9 +11115,169 @@
       "source": "베리타스알파",
       "school": "서울대",
       "year": null,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "경상국립대 편입생들의 도전과 성장, 예비 지원자들에게 전한다 - 데일리한국",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTQ20yNmpIUW5aLVRkR2RxNEJEUVJnM3l1Mmxyc3pFODdCcVZGdmlsRGNHT3Y4ZXhVN0ZWZkd5cG8zc3lyS2VqQnZvOHhVZWZHckxCbFUzODZtQV9lcTFPZnpTV0N6V0o0LXJnalkySdIBc0FVX3lxTE45Y0tueE92cDh4eGQ5Qng2M1R4VTUxQlI5UTlmNXRyaTNtQlhKcUdPTDNUeXdkUkNET2JUcmJBVjJuQW9Qc3E1OXB2ekYzbUFmV0dIeXZlNFZUUDVFMkdlbTVDOGZlcXFyV083ZHM2a0pPQlU?oc=5",
+      "date": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "source": "데일리한국",
+      "school": "경상국립대",
+      "year": null,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "건국대, 편입학 모집… 12월 1~3일 원서 접수 - 뉴스미터",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xaTJCY3VDVTN6VWxlQXg4ZTNZd3FCaHJyV1VFS2RBekxGSzROMUZnNXdxVUFxWFJGWEJ3ZzJNS0tyeGl2VDU1NFFvZi1kaHdv?oc=5",
+      "date": "Mon, 30 Nov 2026 05:47:59 GMT",
+      "source": "뉴스미터",
+      "school": "국립창원대(거창)",
+      "year": null,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "의대·치대 편입생 681명 선발···복수지원 가능 - www.edaily.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmhvekpUSlgtbXB2UGhaZ2ozci1jemNOT0J3NmVCTHE2WW56VGhNeWdxc09jT3Vwd0xpeGRkYUJrN1gxb3UwNXZ1U1FzNW1SZzVDV0Y2Yk1vc3ZNc2Q0LU1KOUtMMUwyTUJCdHV1WHVOV3JVdk9MLUNIMkJHNjVTTw?oc=5",
+      "date": "Thu, 03 Mar 2016 08:00:00 GMT",
+      "source": "www.edaily.co.kr",
+      "school": "조선대",
+      "year": null,
+      "checked": "2026-12-10 00:23 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "건국대, 2027학년도 편입학 전형서 402명 선발…43개 학부·학과 모집 - 한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ramk5bk9wRUVIZWIxeTF6RjJ4YU1QVDVMc3hZZzVkMTRndnFmVGM2a0RRUDJzaDRJSE0yWExpRDJZelh0dWY3M2lFcnJtbGZJWFpxN05qTzNPRkdNSzlPRmtPaHhrdw?oc=5",
+      "date": "Mon, 30 Nov 2026 07:33:57 GMT",
+      "source": "한국대학신문",
+      "school": "강원대(춘천)",
+      "year": 2027,
       "checked": "2026-12-09 23:57 KST",
       "kind": "검색 발견",
       "official": false
+    },
+    {
+      "title": "가톨릭관동대, 2027학년도 편입학 모집…7일부터 원서접수 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qVm1nZXdBRzRnb244bENObS1nUVEyNDAwZGlUbFFPSTJTSHFuYlpOQ1BZQ3Q3RDZ4eDBmdWpRQUtrdExUTmpNNDVDR2VveXM0enhDLXc0R1ZUQXZtUlM0NnZzYnVCQlNZWFY5R0RRX25NSjJkdUxjbll5Rjc?oc=5",
+      "date": "Thu, 03 Dec 2026 20:39:47 GMT",
+      "source": "비욘드포스트",
+      "school": "단국대(천안)",
+      "year": 2027,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "한양대",
+      "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2177",
+      "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
+      "year": 2027,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "강원대학교 ‘2027학년도 편입학’ 1028명 모집 - 프레시안",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDZE5ZcXZlci01TzRYRy1BNUVkMWFwaUpVLVlsY3Q2azI2NEtCSWdLYWw1dUFSYW5FTl9COElLdU1Ba2lXMEdVWWJVWkkybjBEVG0zS2ZpOUxXNThlazFPNGFsZHNUQnJkNVBB?oc=5",
+      "date": "Wed, 09 Dec 2026 10:50:48 GMT",
+      "source": "프레시안",
+      "school": "강원대(춘천)",
+      "year": 2027,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2027학년도 편입학 모집요강 및 서식 작성일: 2026/11/30 ㅣ 조회수 : 11316",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3208&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2027,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2027학년도 연계교육과정 편입학 모집요강 및 서식 작성일: 2026/08/21 ㅣ 조회수 : 15683",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3172&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2027,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대",
+      "title": "[편입학] 2026학년도 편입학전형(군위탁편입학) 면접구술시험 수험생 유의사항 및 일정 안내 작성일: 2026/01/06 ㅣ 조회수 : 4089",
+      "url": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/noticeView.asp?BBS_NO=3462&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
+      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
+      "source": "아이티비즈",
+      "school": "강원대(춘천)",
+      "year": 2026,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "title": "상지대학교 평화안보상담심리대학원 상담심리학과, 2026학년도 전기 신·편입생 모집 - issueon.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3RDc2cHFhWGlwbERWZG5FbzNKVWtLMXg4TDVmaUR1NFR6UnJETmJydEZoalJnMlNLcVZoTHhNeVlsT3dmRGk2N1Z6dG55bDRuTGFXTXRYelZhckJEYTEyd3NsT0d1eTRpT3kw?oc=5",
+      "date": "Wed, 31 Dec 2025 08:00:00 GMT",
+      "source": "issueon.co.kr",
+      "school": "상지대",
+      "year": 2026,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "검색 발견",
+      "official": false
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 연계교육과정편입학 충원합격자 안내사항 작성일: 2026/02/05 ㅣ 조회수 : 10699",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3139&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 편입학 충원 합격자 안내사항 작성일: 2026/02/04 ㅣ 조회수 : 11032",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3136&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 반도체시스템공학 편입학 합격자 안내사항(최초 합격자) 작성일: 2026/01/27 ㅣ 조회수 : 10578",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3130&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
+    },
+    {
+      "school": "연세대(미래)",
+      "title": "[편입학] 2026학년도 보건과학부특별학사학위과정 편입학 합격자 안내사항(최초 합격자) 작성일: 2026/01/27 ㅣ 조회수 : 10008",
+      "url": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/noticeView.asp?BBS_NO=3129&s_code=BBS_SUBJECT&s_data=&s_page=1",
+      "year": 2026,
+      "checked": "2026-12-09 23:57 KST",
+      "kind": "공식 공지",
+      "official": true
     },
     {
       "title": "건국대, 2027학년도 편입학 전형서 402명 선발…43개 학부·학과 모집 - 한국대학신문",
@@ -11670,39 +11858,6 @@
       "official": false
     },
     {
-      "title": "건국대, 2027학년도 편입학 전형서 402명 선발…43개 학부·학과 모집 - 한국대학신문",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ramk5bk9wRUVIZWIxeTF6RjJ4YU1QVDVMc3hZZzVkMTRndnFmVGM2a0RRUDJzaDRJSE0yWExpRDJZelh0dWY3M2lFcnJtbGZJWFpxN05qTzNPRkdNSzlPRmtPaHhrdw?oc=5",
-      "date": "Mon, 30 Nov 2026 07:33:57 GMT",
-      "source": "한국대학신문",
-      "school": "강원대(삼척)",
-      "year": 2027,
-      "checked": "2026-12-08 10:54 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
-      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "source": "아이티비즈",
-      "school": "조선대",
-      "year": 2026,
-      "checked": "2026-12-08 10:54 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
-      "date": "Fri, 12 Dec 2025 08:00:00 GMT",
-      "source": "아이티비즈",
-      "school": "강원대(삼척)",
-      "year": 2026,
-      "checked": "2026-12-08 10:54 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
       "title": "2026학년도 의약대 편입 모집 인원 증가…메가스터디교육 김영편입, 편입학 설명회 개최 - 아이티비즈",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SGdVbkV1bVd1d2J5Q1RKSFdkQkNRWDZMWVdvOUplQnhVNU1mWGJXOVhBOUJjZ2hKNFZnWnJZSXlkQUctUGF0a1N3NW5aSDk0SGY4QnFDOXNSV2htcFBlbl9JWDU5dDA?oc=5",
       "date": "Fri, 12 Dec 2025 08:00:00 GMT",
@@ -11761,17 +11916,6 @@
       "official": false
     },
     {
-      "title": "수원여대, 2020학년도 후기편입생 모집 - 한국대학신문",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHS1NzdjhhbktZRG1yZ0dDQ1l2U1ROYTZSaUgwb1E0ZElhRjhhZHBFZ0dfWEdxYTdkUTllMGt5YXhTVHlIYldza0sxLXJaaHJ5SWR5TW5Id04wTlNsdjhMWFo3OFdHUQ?oc=5",
-      "date": "Fri, 31 Jul 2020 07:00:00 GMT",
-      "source": "한국대학신문",
-      "school": "수원여대",
-      "year": 2020,
-      "checked": "2026-12-08 10:54 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
       "title": "건국대, 2025 편입학 478명 모집…3~6일 원서접수 - 한국대학신문",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44a2FSaHNPaTQ0b1U0Y2xzOHdwOEFONnlhUFMyWFpnazh2cnA4NDJ6QWdDLXZSaWtJeEFjNzctOVh6VWVsVl9McUYxcXkzb1g2ZlNtcU82dTVYMHptajlmMm1UTTliUQ?oc=5",
       "date": "Mon, 02 Dec 2024 08:00:00 GMT",
@@ -11783,33 +11927,11 @@
       "official": false
     },
     {
-      "title": "경상국립대 편입생들의 도전과 성장, 예비 지원자들에게 전한다 - 데일리한국",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTQ20yNmpIUW5aLVRkR2RxNEJEUVJnM3l1Mmxyc3pFODdCcVZGdmlsRGNHT3Y4ZXhVN0ZWZkd5cG8zc3lyS2VqQnZvOHhVZWZHckxCbFUzODZtQV9lcTFPZnpTV0N6V0o0LXJnalkySdIBc0FVX3lxTE45Y0tueE92cDh4eGQ5Qng2M1R4VTUxQlI5UTlmNXRyaTNtQlhKcUdPTDNUeXdkUkNET2JUcmJBVjJuQW9Qc3E1OXB2ekYzbUFmV0dIeXZlNFZUUDVFMkdlbTVDOGZlcXFyV083ZHM2a0pPQlU?oc=5",
-      "date": "Fri, 21 Aug 2026 07:00:00 GMT",
-      "source": "데일리한국",
-      "school": "경상국립대",
-      "year": null,
-      "checked": "2026-12-08 10:54 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
       "title": "건국대, 편입학 모집… 12월 1~3일 원서 접수 - 뉴스미터",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xaTJCY3VDVTN6VWxlQXg4ZTNZd3FCaHJyV1VFS2RBekxGSzROMUZnNXdxVUFxWFJGWEJ3ZzJNS0tyeGl2VDU1NFFvZi1kaHdv?oc=5",
       "date": "Mon, 30 Nov 2026 05:47:59 GMT",
       "source": "뉴스미터",
       "school": "경상국립대",
-      "year": null,
-      "checked": "2026-12-08 10:54 KST",
-      "kind": "검색 발견",
-      "official": false
-    },
-    {
-      "title": "건국대, 편입학 모집… 12월 1~3일 원서 접수 - 뉴스미터",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xaTJCY3VDVTN6VWxlQXg4ZTNZd3FCaHJyV1VFS2RBekxGSzROMUZnNXdxVUFxWFJGWEJ3ZzJNS0tyeGl2VDU1NFFvZi1kaHdv?oc=5",
-      "date": "Mon, 30 Nov 2026 05:47:59 GMT",
-      "source": "뉴스미터",
-      "school": "국립창원대(거창)",
       "year": null,
       "checked": "2026-12-08 10:54 KST",
       "kind": "검색 발견",
@@ -12515,41 +12637,43 @@
   ],
   "crawl": {
     "state": "부분 실패",
-    "checked": "2026-12-09 23:57 KST",
-    "attempted": 77,
-    "success": 51,
+    "checked": "2026-12-10 00:23 KST",
+    "attempted": 71,
+    "success": 45,
     "errors": [
-      "중앙대 검색: HTTPError",
+      "성신여대 공지 상세: ConnectionError",
+      "성신여대 공지 상세: ConnectionError",
+      "한국성서대 입학처 경로: ConnectionError",
       "을지대(성남) 공식 공지: 편입 공지 링크 미인식",
       "을지대(의정부) 공식 공지: 편입 공지 링크 미인식",
       "차의과학대 공식 공지: 편입 공지 링크 미인식",
       "가천대 공식 공지: ConnectTimeout",
       "가천대 공식 공지: ConnectTimeout",
-      "부산여대 입학처 경로: SSLError",
-      "영진전문대 입학처 경로: SSLError",
-      "기독간호대 입학처 경로: SSLError",
+      "인천가톨릭대 공지 상세: ConnectTimeout",
+      "재능대 입학처 경로: SSLError",
+      "영남이공대 입학처 경로: ReadTimeout",
+      "대전대 입학처 경로: ConnectTimeout",
+      "대전보건대 입학처 경로: ConnectTimeout",
+      "대전보건대 검색: HTTPError",
+      "광주대 검색: HTTPError",
+      "송원대 입학처 경로: ConnectTimeout",
+      "조선대 입학처 경로: ConnectionError",
+      "동강대 입학처 경로: ConnectionError",
       "연세대(미래) 첨부 자료: ValueError",
       "연세대(미래) 첨부 자료: ValueError",
       "연세대(미래) 첨부 자료: ValueError",
-      "가톨릭꽃동네대 입학처 경로: SSLError",
-      "국립한국교통대 입학처 경로: ConnectionError",
-      "세명대 입학처 경로: SSLError",
       "유원대 공식 공지: ConnectTimeout",
-      "강동대 입학처 경로: SSLError",
-      "우석대 입학처 경로: SSLError",
+      "중부대 입학처 경로: ConnectTimeout",
       "예수대 공식 공지: ReadTimeout",
+      "군장대 입학처 경로: SSLError",
       "전북과학대 공식 공지: 편입 공지 링크 미인식",
+      "전남과학대 입학처 경로: HTTPError",
       "청암대 공식 공지: HTTPError",
-      "경일대 입학처 경로: ConnectTimeout",
-      "위덕대 입학처 경로: ConnectTimeout",
-      "가톨릭상지대 검색: HTTPError",
-      "경북전문대 입학처 경로: ConnectTimeout",
-      "호산대 입학처 경로: ConnectTimeout",
-      "동원과학기술대 입학처 경로: ConnectionError",
-      "제주대 입학처 경로: SSLError",
-      "신구대 입학처 경로: SSLError"
+      "경북과학대 입학처 경로: ConnectTimeout",
+      "포항대 입학처 경로: SSLError",
+      "가야대 입학처 경로: ConnectTimeout"
     ],
-    "nextBucket": 0
+    "nextBucket": 1
   },
   "audit": {
     "rosterStatus": "평가원 225개 프로그램 대조 · 입학처 전수 확인 진행 중",
