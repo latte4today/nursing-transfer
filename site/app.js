@@ -235,7 +235,8 @@ function renderSchedule(s, expanded=false) {
       : '';
     const how = stage === documentStage && submission
       ? `<strong class="schedule-note">${esc(submission.method)} · ${esc(submission.stage)}</strong>` : '';
-    return `<div><dt>${esc(label)}</dt><dd title="${esc(value)}">${expanded?esc(value):scheduleValue(value)}${how}${note?`<small class="schedule-note">${esc(note)}</small>`:''}${meta}</dd></div>`;
+    const displayValue = stage === documentStage && submission?.period ? submission.period : value;
+    return `<div><dt>${esc(label)}</dt><dd title="${esc(displayValue)}">${expanded?esc(displayValue):scheduleValue(displayValue)}${how}${note?`<small class="schedule-note">${esc(note)}</small>`:''}${meta}</dd></div>`;
   }).join('')+'</dl>';
 }
 function render(){renderPicked();selected=filter();const sort=$('#sort').value;const desc=(a,b)=>a===null?b===null?0:1:b===null?-1:b-a;selected.sort((a,b)=>Number(seat(a)===null)-Number(seat(b)===null)||({seats:()=>desc(seat(a),seat(b)),change:()=>desc(change(a),change(b)),last:()=>desc(seat(a,yr()-1),seat(b,yr()-1)),competition:()=>{let x=rec(a)?.competition??null,y=rec(b)?.competition??null;return x===null?(y===null?0:1):y===null?-1:x-y},name:()=>0,region:()=>a.region.localeCompare(b.region,'ko')}[sort]())||a.name.localeCompare(b.name,'ko'));
