@@ -13520,7 +13520,7 @@
       "광주여대": "새 모집요강 미감지",
       "가톨릭관동대": "모집인원 확인",
       "국립군산대": "모집인원 확인 필요",
-      "경상국립대": "공지 링크 미인식"
+      "경상국립대": "모집인원 확인"
     }
   },
   "officialGuidelines": {
@@ -13534,8 +13534,8 @@
       "경희대": {
         "title": "2027학년도 편입학 모집요강",
         "url": "https://iphak.khu.ac.kr/detail.do?board_seq=19884&menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D&pageNo=1&categoryid=4&userpwd=",
-        "attachment": "https://iphak.khu.ac.kr/file/download.do?sfn=20261204014458716_2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_fv.pdf&ofn=2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_fv.pdf",
-        "status": "모집인원 확인 필요"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://iphak.khu.ac.kr/file/download.do?sfn=20261204014458716_2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_fv.pdf&ofn=2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_fv.pdf"
       },
       "고려대": {
         "title": "편입학 공지사항 2027학년도 편입학 모집요강(2026.12.03. 수정) 2026.11.27",
@@ -13560,7 +13560,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2190",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2193",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -13582,8 +13582,8 @@
       "호남대": {
         "title": "2027학년도 편입학 모집요강 안내",
         "url": "https://enter.honam.ac.kr/notice/read/328",
-        "attachment": "https://enter.honam.ac.kr/notice/download/328/501528",
-        "status": "모집인원 확인 필요"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://enter.honam.ac.kr/notice/download/328/501528"
       },
       "연세대(미래)": {
         "title": "편입학 2027학년도 편입학 모집요강 및 서식",
@@ -13603,8 +13603,8 @@
       "전주대": {
         "title": "2027학년도 편입 모집요강 공지",
         "url": "https://www.jj.ac.kr/iphak/assistant/notice.do?mode=view&articleNo=536246&article.offset=0&articleLimit=10",
-        "attachment": "https://www.jj.ac.kr/iphak/assistant/notice.do?mode=download&articleNo=536246&attachNo=265985",
-        "status": "모집인원 확인 필요"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://www.jj.ac.kr/iphak/assistant/notice.do?mode=download&articleNo=536246&attachNo=265985"
       },
       "인천가톨릭대": {
         "title": "2027학년도 편입학 모집요강 안내",
@@ -13615,6 +13615,7 @@
       "광주대": {
         "title": "[공지] 2027학년도 편입학 모집요강 안내",
         "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=3005",
+        "reference": "https://iphak.gwangju.ac.kr/index?d=transfer01",
         "status": "모집인원 확인 필요"
       },
       "가톨릭관동대": {
@@ -13627,6 +13628,12 @@
         "title": "2027학년도 편입학 모집요강",
         "url": "https://www.kunsan.ac.kr/iphak/board/view.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&paging=ok&startPage=1&categoryCode1=AD&dataSid=1390568",
         "status": "모집인원 확인 필요"
+      },
+      "경상국립대": {
+        "title": "2027학년도 편입학 모집요강 공고_수정",
+        "url": "https://new.gnu.ac.kr/new/na/ntt/selectNttInfo.do?mi=4966&bbsId=1953&nttSn=9488741",
+        "attachment": "https://new.gnu.ac.kr/common/nttFileDownload.do?fileKey=3b8310efdea380d09c7e03af2f1ef874",
+        "status": "모집인원 확인"
       }
     }
   },
