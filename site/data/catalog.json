@@ -3158,7 +3158,7 @@
       "hospitalType": "확인 필요",
       "hospital": "",
       "domain": "knu.ac.kr",
-      "noticeUrl": "",
+      "noticeUrl": "https://ipsi1.knu.ac.kr/notice/?r=GCgVAF0VXCI4KGImIDQ",
       "logo": "https://www.knu.ac.kr/wbbs/img/favicon.ico",
       "history": {
         "2027": {
@@ -3814,7 +3814,7 @@
       "hospitalType": "확인 필요",
       "hospital": "",
       "domain": "ulsan.ac.kr",
-      "noticeUrl": "",
+      "noticeUrl": "https://iphak.ulsan.ac.kr/main/25",
       "logo": "https://www.ulsan.ac.kr/resources/_Img/Common/favicon.ico",
       "history": {
         "2026": {
@@ -13743,7 +13743,9 @@
       "광주여대": "새 모집요강 미감지",
       "가톨릭관동대": "모집인원 확인",
       "국립군산대": "모집인원 확인 필요",
-      "경상국립대": "모집인원 확인"
+      "경상국립대": "모집인원 확인",
+      "경북대": "모집인원 확인",
+      "울산대": "모집인원 확인 필요"
     }
   },
   "officialGuidelines": {
@@ -13783,7 +13785,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2193",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2196",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -13857,6 +13859,17 @@
         "url": "https://new.gnu.ac.kr/new/na/ntt/selectNttInfo.do?mi=4966&bbsId=1953&nttSn=9488741",
         "attachment": "https://new.gnu.ac.kr/common/nttFileDownload.do?fileKey=3b8310efdea380d09c7e03af2f1ef874",
         "status": "모집인원 확인"
+      },
+      "경북대": {
+        "title": "2027학년도 편입학 모집요강 공고",
+        "url": "https://ipsi1.knu.ac.kr/notice/view.php?r=FxlcTxlCVUdHAHIcEBQAECZrMDgvMH1WDyIACkhVWA",
+        "attachment": "https://ipsi1.knu.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=5170",
+        "status": "모집인원 확인"
+      },
+      "울산대": {
+        "title": "2027학년도 편입학 모집요강",
+        "url": "https://iphak.ulsan.ac.kr/main/25?action=view&no=17211",
+        "status": "모집인원 확인 필요"
       }
     }
   },

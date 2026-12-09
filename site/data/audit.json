@@ -5,7 +5,7 @@
   "candidateCount": 206,
   "officialCurrentSeatCount": 24,
   "verifiedSeatRecords": 74,
-  "officialNoticeConfigured": 35,
+  "officialNoticeConfigured": 37,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
   "errors": [],
@@ -789,7 +789,7 @@
       "name": "경북대",
       "region": "대구",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
+      "officialNoticeConfigured": true,
       "verifiedSeatYears": [
         2027
       ],
@@ -1022,7 +1022,7 @@
       "name": "울산대",
       "region": "울산",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
+      "officialNoticeConfigured": true,
       "verifiedSeatYears": [
         2026,
         2027
