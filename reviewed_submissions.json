@@ -1,5 +1,31 @@
 [
   {
+    "school": "경북대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "등기우편 또는 택배",
+        "scheduleKey": "서류 제출",
+        "note": "12월 21일 18시까지 접수하며 마감일 우편 소인까지 인정합니다. 방문 접수는 받지 않습니다.",
+        "source": "https://ipsi1.knu.ac.kr/_common/new_download_file.php?file_no=5170&menu=boardfile#page=21"
+      }
+    ]
+  },
+  {
+    "school": "울산대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "유웨이어플라이에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "모든 제출서류를 PDF 한 파일로 합쳐 업로드합니다. 우편 및 방문 제출은 받지 않습니다.",
+        "source": "https://iphak.ulsan.ac.kr/board/download.do?no=766#page=24"
+      }
+    ]
+  },
+  {
     "school": "광주대",
     "year": 2027,
     "instructions": [

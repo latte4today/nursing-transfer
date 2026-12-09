@@ -12,6 +12,8 @@ BOARDS = {
                 'https://ibsi.cu.ac.kr/kor/bbs/BBSMSTR_000000000090/lst.do'),
     '경상국립대': ('https://new.gnu.ac.kr/new/na/ntt/selectNttList.do?bbsId=1953&mi=4966',),
     '국립군산대': ('https://www.kunsan.ac.kr/index.kunsan?menuCd=DOM_000001214005000000',),
+    '경북대': ('https://ipsi1.knu.ac.kr/notice/?r=GCgVAF0VXCI4KGImIDQ',),
+    '울산대': ('https://iphak.ulsan.ac.kr/main/25',),
 }
 
 GUIDE_PAGES = {
@@ -21,6 +23,7 @@ GUIDE_PAGES = {
     '연세대': ('https://admission.yonsei.ac.kr/seoul/admission/html/transfer/guide.asp',),
     '연세대(미래)': ('https://admission.yonsei.ac.kr/mirae/admission/html/transfer/guide.asp',),
     '이화여대': ('https://admission.ewha.ac.kr/admission/html/transfer/guide.asp',),
+    '울산대': ('https://iphak.ulsan.ac.kr/main/18',),
     '한양대': ('https://go.hanyang.ac.kr/web/mojib/mojib.do?m_type=PYEONIP',),
 }
 
