@@ -1,5 +1,32 @@
 [
   {
+    "school": "상명대(천안)",
+    "year": 2027,
+    "seats": 3,
+    "track": "정원 내 일반편입",
+    "source": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=10",
+    "sourcePage": 10,
+    "sourceType": "대학 공식 모집요강 PDF",
+    "officialListing": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&bltn_seq=62521&ctg_cd=pyunip&mode=view",
+    "evidence": "천안캠퍼스 모집표 간호학과 일반편입 모집인원 3명. 학사 4명과 의료인력 6명은 별도.",
+    "checked": "2026-12-10",
+    "schoolName": "상명대학교",
+    "campus": "천안",
+    "methods": [
+      "학점",
+      "서류"
+    ],
+    "schedule": {
+      "원서접수": "2026-12-22 10:00 ~ 2026-12-30 18:00",
+      "서류 제출": "2026-12-22 10:00 ~ 2026-12-31 15:00",
+      "합격자 발표": "2027-02-04 10:00",
+      "등록금 납부": "2027-02-05 10:00 ~ 2027-02-10 16:00",
+      "충원합격 발표": "2027-02-11 09:00 ~ 2027-02-18 18:00",
+      "최종 원본 서류": "2027-02-24 17:00 도착 마감"
+    },
+    "scheduleSource": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=11"
+  },
+  {
     "school": "상지대",
     "year": 2027,
     "seats": 2,

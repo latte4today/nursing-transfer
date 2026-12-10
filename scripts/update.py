@@ -349,7 +349,7 @@ def apply_school_directory(data):
  for school in data['schools']:
   record=records['schools'].get(school['id'])
   if not record:continue
-  if not school.get('domain'):
+  if not school.get('domain') or school['domain']==record.get('previousDomain'):
    school.update(domain=record['domain'],universityHomepage=record['homepage'],domainSource=records['source'])
   if not school.get('noticeUrl') and official(record.get('noticeUrl',''),school['domain']):
    school['noticeUrl']=record['noticeUrl']

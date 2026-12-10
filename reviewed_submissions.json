@@ -1,5 +1,25 @@
 [
   {
+    "school": "상명대(천안)",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자 공통서류",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "제출서류를 PDF 한 파일로 묶어 50MB 이하로 업로드합니다.",
+        "source": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=11"
+      },
+      {
+        "stage": "최종등록자 원본",
+        "method": "등기우편·택배 또는 방문",
+        "scheduleKey": "최종 원본 서류",
+        "note": "포트폴리오와 전자문서 원본 업로드는 제외됩니다.",
+        "source": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=11"
+      }
+    ]
+  },
+  {
     "school": "상지대",
     "year": 2027,
     "instructions": [

@@ -1,6 +1,7 @@
 """Public admissions pages with year-independent addresses."""
 
 BOARDS = {
+    '상명대(천안)': ('https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list',),
     '가천대': ('https://admission.gachon.ac.kr/admission/html/transfer/notice.asp',),
     '경남정보대': ('https://www.kit.ac.kr/iphak/transfer',),
     '광주보건대': ('https://ipsi.ghu.ac.kr/TransferToAnotherSchool',),

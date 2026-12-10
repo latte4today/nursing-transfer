@@ -713,8 +713,10 @@
       "sourceName": "국립창원대학교(남해캠퍼스)"
     },
     "상명대(천안)": {
-      "domain": "smuc.ac.kr",
-      "homepage": "https://www.smuc.ac.kr/",
+      "domain": "smu.ac.kr",
+      "previousDomain": "smuc.ac.kr",
+      "homepage": "https://www.smu.ac.kr/kor/intro/cheonan.do",
+      "admissionUrl": "https://admission.smu.ac.kr/_cheonan/",
       "sourceName": "상명대학교"
     },
     "창신대": {

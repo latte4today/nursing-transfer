@@ -1128,8 +1128,14 @@
       "state": "대학 사이트 확인 · 입학처 경로 재탐색"
     },
     "상명대(천안)": {
-      "attempted": "2026-12-10T19:23+09:00",
-      "state": "공식 사이트 재접속 필요"
+      "attempted": "2026-12-10T19:53+09:00",
+      "state": "해당 학년도 요강 링크 확인",
+      "admission": "https://admission.smu.ac.kr/_cheonan/",
+      "board": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
+      "notice": {
+        "title": "2027학년도 편입생 모집요강_천안캠퍼스",
+        "url": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&bltn_seq=62521&ctg_cd=pyunip&mode=view"
+      }
     },
     "창신대": {
       "attempted": "2026-12-10T19:23+09:00",
