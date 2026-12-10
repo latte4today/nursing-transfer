@@ -4,11 +4,12 @@ import json
 import re
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta
 from pathlib import Path
 from time import monotonic
 from urllib.parse import urldefrag, urlsplit
 
-from guideline_sources import board_urls, guide_urls
+from guideline_sources import DEFERRED_QUOTAS, PLANNED_GUIDELINES, board_urls, guide_urls
 from refresh_guidelines import is_guide, public_url
 from update import DATA, NOW, ROOT, apply_school_directory, attachment_extension, fetch_bytes, notice_links, write, year_of
 
@@ -153,21 +154,49 @@ def apply_coverage(data):
         sid = school['id']
         domain = school.get('domain', '')
         row = coverage.get(sid, {})
+        deferred = DEFERRED_QUOTAS.get((sid, int(year)), '')
+        if public_url(deferred, domain):
+            school.setdefault('admissionsStatus', {})[year] = {
+                'status': '요강 공고 · 모집인원 추후 발표', 'source': deferred,
+            }
+        planned = PLANNED_GUIDELINES.get((sid, int(year)), '')
+        if public_url(planned, domain):
+            school.setdefault('admissionsStatus', {})[year] = {
+                'status': '최종 요강 공고 예정', 'source': planned,
+            }
+            current = guides.get(sid, {})
+            if urlsplit(current.get('url', '')).path == '/guide/recruit.htm' and not current.get('attachment'):
+                guides.pop(sid, None)
         for key, field in (('board', 'noticeUrl'), ('admission', 'admissionUrl'), ('guide', 'guideUrl')):
             if public_url(row.get(key, ''), domain) and not school.get(field):
                 school[field] = row[key]
         notice = row.get('notice', {})
-        if sid not in guides and public_url(notice.get('url', ''), domain):
+        if (sid not in guides and public_url(notice.get('url', ''), domain)
+                and not (planned and urlsplit(notice['url']).path == '/guide/recruit.htm')):
             guides[sid] = dict(notice, status='모집인원 확인 필요')
 
 
-def scan(data, batch):
+def due_schools(data, max_age_hours=None):
+    coverage = data.get('nationalCoverage', {}).get(str(current_year(data)), {})
+    cutoff = NOW - timedelta(hours=max_age_hours) if max_age_hours is not None else None
+
+    def checked_at(school):
+        try:
+            return datetime.fromisoformat(coverage[school['id']]['attempted']).astimezone(NOW.tzinfo)
+        except (KeyError, TypeError, ValueError):
+            return datetime.min.replace(tzinfo=NOW.tzinfo)
+
+    schools = sorted(active_schools(data), key=lambda school: (checked_at(school), school['id']))
+    return [school for school in schools if cutoff is None or checked_at(school) <= cutoff]
+
+
+def scan(data, batch, max_age_hours=None):
     year = current_year(data)
     coverage = data.setdefault('nationalCoverage', {}).setdefault(str(year), {})
-    schools = active_schools(data)
-    domains = Counter(school.get('domain') for school in schools)
-    schools.sort(key=lambda school: (coverage.get(school['id'], {}).get('attempted', ''), school['id']))
+    domains = Counter(school.get('domain') for school in active_schools(data))
+    schools = due_schools(data, max_age_hours)
     selected = schools[:batch] if batch else schools
+    print(f'Nationwide rechecks: {len(selected)} of {len(schools)} due, {len(active_schools(data))} active', flush=True)
     with ThreadPoolExecutor(max_workers=12) as workers:
         results = workers.map(lambda school: walk(school, year, domains[school.get('domain')] > 1), selected)
         for school, row in zip(selected, results):
@@ -184,6 +213,7 @@ def scan(data, batch):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--batch', type=int, default=0)
+    parser.add_argument('--max-age-hours', type=int)
     parser.add_argument('--snapshot', type=Path)
     parser.add_argument('--import-only', action='store_true')
     options = parser.parse_args()
@@ -191,7 +221,7 @@ def main():
     apply_school_directory(data)
     apply_coverage(data)
     rows = (data['nationalCoverage'][str(current_year(data))] if options.import_only
-            else scan(data, options.batch))
+            else scan(data, options.batch, options.max_age_hours))
     if options.snapshot:
         options.snapshot.write_text(json.dumps({str(current_year(data)): rows}, ensure_ascii=False, indent=2) + '\n',
                                     encoding='utf-8')

@@ -126,7 +126,8 @@ def quota_from_rows(rows):
  """Strict simple table parser. Never infer a zero from absence or a dash."""
  clean=lambda v:re.sub(r'\s+','',str(v or ''))
  for hi,h in enumerate(rows[:4]):
-  cols=[i for i,v in enumerate(h) if re.fullmatch(r'일반편입(?:학)?(?:모집인원)?',clean(v))]
+  cols=[i for i,v in enumerate(h) if re.fullmatch(r'일반편입(?:학)?(?:모집인원|\((?:[234]학년(?:편입)?|정원내)\))?',clean(v))
+        and not re.search(r'2학년|4학년',clean(v))]
   if len(cols)!=1:continue
   col=cols[0]; found=[]
   for row in rows[hi+1:]:
@@ -418,7 +419,7 @@ def main():
  d=json.loads((DATA/'catalog.json').read_text(encoding='utf-8'));apply_school_directory(d);apply_review(d);apply_results(d);apply_submissions(d)
  apply_coverage(d)
  if args.offline:write(d);return
- if args.deep:scan_national_coverage(d,0 if args.all else 54)
+ if args.deep and args.all:scan_national_coverage(d,0)
  # Keep the next shard in the catalog so a delayed scheduler does not skip schools.
  year=NOW.year+(NOW.month>=7);d['year']=max(d.get('year',year),year)
  bucket=d.get('crawl',{}).get('nextBucket',int(NOW.timestamp()//21600)%4)

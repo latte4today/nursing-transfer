@@ -2,6 +2,7 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import timedelta
 from pathlib import Path
 from unittest.mock import patch
 
@@ -10,6 +11,21 @@ import check_coverage as coverage
 
 
 class CoverageTests(unittest.TestCase):
+    def test_overdue_schools_are_selected_independently_of_detail_collection(self):
+        year = str(coverage.current_year({'year': 2027}))
+        fresh = (coverage.NOW - timedelta(hours=1)).isoformat()
+        oldest = (coverage.NOW - timedelta(hours=20)).isoformat()
+        data = {
+            'year': int(year),
+            'schools': [{'id': 'fresh'}, {'id': 'oldest'}, {'id': 'missing'}, {'id': 'active without board'},
+                        {'id': 'archived', 'archived': True}],
+            'nationalCoverage': {year: {'fresh': {'attempted': fresh}, 'oldest': {'attempted': oldest},
+                                        'active without board': {'attempted': oldest}}},
+            'crawl': {'checked': coverage.NOW.isoformat()},
+        }
+        self.assertEqual([school['id'] for school in coverage.due_schools(data, 12)],
+                         ['missing', 'active without board', 'oldest'])
+
     def test_old_transfer_posts_do_not_imply_no_recruitment(self):
         board = 'https://example.ac.kr/transfer'
         school = {'id': '대학', 'domain': 'example.ac.kr', 'noticeUrl': board}

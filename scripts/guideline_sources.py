@@ -24,6 +24,9 @@ BOARDS = {
 }
 
 GUIDE_PAGES = {
+    '남부대': ('https://ipsi.nambu.ac.kr/content/view.do?menuCd=ipsi003003',),
+    '동아대': ('https://ent.donga.ac.kr/admission/html/transfer/guide.asp',),
+    '공주대': ('https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077',),
     '제주대': ('https://ibsi.jejunu.ac.kr/10000022',),
     '거제대': ('https://enter.koje.ac.kr/enter/content/6',),
     '대구대': ('https://ipsi.daegu.ac.kr/kor/27/pdfViewer/CAT075',),
@@ -43,6 +46,20 @@ QUOTA_DOCUMENTS = {
     '연세대': ('연세대학교', '서울캠퍼스'),
     '연세대(미래)': ('연세대학교', '미래캠퍼스'),
     '이화여대': ('이화여자대학교', ''),
+    '남부대': ('남부대학교', ''),
+    '한양대': ('한양대학교', ''),
+    '동아대': ('동아대학교', ''),
+    '공주대': ('국립공주대학교', ''),
+    '광주여대': ('광주여자대학교', ''),
+}
+
+# The schools explicitly defer their final general-transfer headcounts.
+DEFERRED_QUOTAS = {
+    ('삼육보건대', 2027): 'https://exam.shu.ac.kr/cms/CmnCommonCon/mainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=4&CONFIG_CD=C1461&CONFIG_SEQ=4&SUB_SEQ=1&SITE_NO=4&BOARD_SEQ=1&BBS_SEQ=36330',
+    ('동남보건대', 2027): 'https://ipsi.dongnam.ac.kr/sites/ipsi/files/2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%A0%84%EA%B8%B0%ED%8E%B8%EC%9E%85%ED%95%99%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf#page=4',
+}
+PLANNED_GUIDELINES = {
+    ('성신여대', 2027): 'https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&bltn_seq=36820&ctg_cd=all&mode=view&page=1',
 }
 
 

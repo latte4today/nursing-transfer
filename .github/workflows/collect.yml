@@ -6,6 +6,7 @@ on:
       - .github/workflows/collect.yml
       - scripts/refresh_guidelines.py
       - scripts/guideline_sources.py
+      - scripts/check_coverage.py
       - scripts/school_domains.json
       - scripts/audit.py
       - scripts/publish_catalog.sh
@@ -71,7 +72,7 @@ jobs:
   admissions-data:
     if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.task == 'catalog' || inputs.task == 'schedules' || inputs.task == 'refresh'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     concurrency: nursing-transfer-catalog
     permissions:
       contents: write
@@ -113,6 +114,12 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Apply reviewed admissions records
         run: python scripts/update.py --offline
+      - name: Recheck schools whose national record is overdue
+        if: steps.catalog.outputs.due == 'true' || github.event_name == 'schedule'
+        id: national
+        timeout-minutes: 6
+        continue-on-error: true
+        run: python scripts/check_coverage.py --batch 72 --max-age-hours 12
       - name: Verify and refresh published nursing guidelines
         id: guidelines
         timeout-minutes: 8
@@ -178,6 +185,7 @@ jobs:
                       and reviewed_seats(public) == reviewed_seats(browser_catalog) == reviewed_seats(expected) and location_count == sum(bool(s.get('nursingLocation')) for s in expected['schools'])
                       and public.get('crawl') == browser_catalog.get('crawl') == expected.get('crawl')
                       and public.get('guidelineMonitor') == browser_catalog.get('guidelineMonitor') == expected.get('guidelineMonitor')
+                      and public.get('nationalCoverage') == browser_catalog.get('nationalCoverage') == expected.get('nationalCoverage')
                       and public.get('officialGuidelines') == browser_catalog.get('officialGuidelines') == expected.get('officialGuidelines')
                       and submissions(public) == submissions(browser_catalog) == submissions(expected)
                       and all(schedules.get(school, {}).get('schedule') == record['schedule'] for school, record in expected_schedules.items())):
@@ -190,5 +198,5 @@ jobs:
               raise SystemExit('The expected catalog and map did not appear on the public URL within the verification window')
           PY
       - name: Surface collection failures
-        if: always() && (steps.guidelines.outcome == 'failure' || steps.schedule_refresh.outcome == 'failure' || steps.collection.outcome == 'failure')
+        if: always() && (steps.national.outcome == 'failure' || steps.guidelines.outcome == 'failure' || steps.schedule_refresh.outcome == 'failure' || steps.collection.outcome == 'failure')
         run: exit 1

@@ -9,10 +9,23 @@ let tab='schools',visible=48,tableMode=false,selected=[];
 const fields=['search','year','period','region','type','hospital','method','status','eligibility','includeUnknown','sort'];
 const yr=()=>Number($('#year').value);
 const rec=(s,y=yr())=>s.history?.[y]?.status==='공식 확인'?s.history[y]:null;
+const publicationStatus=(s,y)=> {
+  const check=data.nationalCoverage?.[y]?.[s.id];
+  const guide=data.officialGuidelines?.[y]?.[s.id];
+  if (rec(s,y)) return '모집인원 공식 확인';
+  if (s.admissionsStatus?.[y]?.status==='요강 공고 · 모집인원 추후 발표') return s.admissionsStatus[y].status;
+  if (guide?.url) return '공고 확인 · 모집인원 미확인';
+  if (s.admissionsStatus?.[y]?.status==='최종 요강 공고 예정') return s.admissionsStatus[y].status;
+  if (check?.notice?.url) return '공고 확인 · 모집인원 미확인';
+  if (s.admissionsStatus?.[y]?.status==='미발표') return '미발표';
+  if (check?.state==='편입 공지 확인 · 새 요강 미감지') return '공고 미감지';
+  return '공고 확인 필요';
+};
 const admissionsStatus=(s,y=yr())=>{
   const record=rec(s,y);
   if(record) return record.seats===0?'미선발':'공식 확인';
-  return s.admissionsStatus?.[y]?.status||'미확인';
+  const status=publicationStatus(s,y);
+  return status==='공고 확인 필요' ? (s.admissionsStatus?.[y]?.status||'미확인') : status;
 };
 const seat=(s,y=yr())=>rec(s,y)?.seats??null,change=s=>seat(s)!==null&&seat(s,yr()-1)!==null?seat(s)-seat(s,yr()-1):null;
 const methods=s=>rec(s)?.methods||[];
@@ -25,7 +38,7 @@ function logo(s) {
 }
 const searchLink=(s,y)=>`https://www.google.com/search?q=${encodeURIComponent(`${s.name} ${y}학년도 편입학 모집요강 간호학과${s.domain?' site:'+s.domain:''}`)}`;
 const fmt=n=>n===null||n===undefined?'—':n.toLocaleString('ko-KR');const diff=n=>n===null?'전년 비교 불가':n===0?'전년과 동일':`전년 대비 ${n>0?'+':''}${n}명`;
-function filter(){let q=$('#search').value.toLowerCase().replace(/\s/g,''),r=$('#region').value,t=$('#type').value,h=$('#hospital').value,m=$('#method').value,z=$('#status').value,e=$('#eligibility').value;return schools.filter(s=>{let v=seat(s),me=methods(s);return (!picked.size||picked.has(s.id))&&(!q||[s.name,s.hospital,s.region,s.nursingLocation?.address].join(' ').toLowerCase().replace(/\s/g,'').includes(q))&&(!r||(r==='capital'?['서울','경기','인천'].includes(s.region):s.region===r))&&(!t||s.type===t)&&(!h||(h==='any'?['대학병원·의료원','동일재단·관계'].includes(s.hospitalType):h===s.hospitalType))&&(!m||(m==='noessay'?(me.length>0&&!me.includes('논술'))||(!me.length&&$('#includeUnknown').checked):m==='unknown'?!me.length:me.includes(m)))&&(!e||(e==='nursingStudent'?rec(s)?.nursingStudent===true:(rec(s)?.eligibility||'확인 필요')===e))&&(!z||(z==='positive'?v>0:z==='zero'?v===0:z==='unknown'?admissionsStatus(s)==='미확인':z==='unpublished'?admissionsStatus(s)==='미발표':z==='private'?admissionsStatus(s)==='미공개':z==='failed'?admissionsStatus(s)==='수집 실패':z==='results'?(s.results?.[yr()]||[]).length>0:rec(s)?.status==='공식 확인'))&&(tab!=='saved'||saved.has(s.id))})}
+function filter(){let q=$('#search').value.toLowerCase().replace(/\s/g,''),r=$('#region').value,t=$('#type').value,h=$('#hospital').value,m=$('#method').value,z=$('#status').value,e=$('#eligibility').value;return schools.filter(s=>{let v=seat(s),me=methods(s);return (!picked.size||picked.has(s.id))&&(!q||[s.name,s.hospital,s.region,s.nursingLocation?.address].join(' ').toLowerCase().replace(/\s/g,'').includes(q))&&(!r||(r==='capital'?['서울','경기','인천'].includes(s.region):s.region===r))&&(!t||s.type===t)&&(!h||(h==='any'?['대학병원·의료원','동일재단·관계'].includes(s.hospitalType):h===s.hospitalType))&&(!m||(m==='noessay'?(me.length>0&&!me.includes('논술'))||(!me.length&&$('#includeUnknown').checked):m==='unknown'?!me.length:me.includes(m)))&&(!e||(e==='nursingStudent'?rec(s)?.nursingStudent===true:(rec(s)?.eligibility||'확인 필요')===e))&&(!z||(z==='positive'?v>0:z==='zero'?v===0:z==='unknown'?!rec(s):z==='unpublished'?admissionsStatus(s)==='미발표':z==='undetected'?admissionsStatus(s)==='공고 미감지':z==='private'?admissionsStatus(s)==='미공개':z==='failed'?admissionsStatus(s)==='수집 실패':z==='results'?(s.results?.[yr()]||[]).length>0:rec(s)?.status==='공식 확인'))&&(tab!=='saved'||saved.has(s.id))})}
 const koreaView = [36.35, 127.8];
 let campusMap, campusPins, detailCampusMap, mapLoadFailed = false;
 let mappedSchools = '';
@@ -370,24 +383,33 @@ const nationalRows = data.nationalCoverage?.[maxYear] || {};
 if (Object.keys(nationalRows).length) {
   const panel = document.createElement('details');
   panel.innerHTML = `<summary>${maxYear}학년도 전국 학교별 확인 기록</summary>
-    <p class="muted">최근 점검 결과와 모집인원 확인 여부를 학교별로 볼 수 있습니다.</p>
+    <p class="muted">공고 미감지는 확인한 게시판에서 해당 학년도 요강을 찾지 못한 상태입니다.</p>
     <label>학교 검색 <input type="search" placeholder="대학 또는 캠퍼스명"></label>
+    <label>공고 상태 <select>
+      <option value="">전체</option><option>모집인원 공식 확인</option>
+      <option>공고 확인 · 모집인원 미확인</option><option>요강 공고 · 모집인원 추후 발표</option><option>공고 미감지</option>
+      <option>미발표</option><option>최종 요강 공고 예정</option><option>공고 확인 필요</option>
+    </select></label>
     <div class="table-wrap"><table>
     <thead><tr><th scope="col">대학·캠퍼스</th><th scope="col">공식 모집인원</th><th scope="col">최근 점검</th><th scope="col">공식 경로</th></tr></thead>
     <tbody></tbody></table></div>`;
   const search = panel.querySelector('input');
+  const publication = panel.querySelector('select');
   const rows = panel.querySelector('tbody');
   const ordered = [...schools].sort((left, right) => left.name.localeCompare(right.name, 'ko'));
   function renderNationalRows() {
     const query = search.value.replace(/\s/g, '').toLowerCase();
-    rows.innerHTML = ordered.filter(school => school.name.replace(/\s/g, '').toLowerCase().includes(query))
+    rows.innerHTML = ordered.filter(school => school.name.replace(/\s/g, '').toLowerCase().includes(query) &&
+        (!publication.value || publicationStatus(school,maxYear)===publication.value))
       .map(school => {
         const check = nationalRows[school.id];
         const record = rec(school, maxYear);
-        const link = a(record?.source, '모집인원 출처') || a(check?.notice?.url, '모집요강 공지') ||
+        const link = a(record?.source, '모집인원 출처') ||
+          a(school.admissionsStatus?.[maxYear]?.source, '입학처 발표 안내') ||
+          a(data.officialGuidelines?.[maxYear]?.[school.id]?.url || check?.notice?.url, '모집요강 공지') ||
           a(school.noticeUrl || check?.board, '편입 공지') || a(school.admissionUrl, '입학처') ||
           a(school.universityHomepage, '대학 홈페이지');
-        const quota = record?.status === '공식 확인' ? (record.seats === 0 ? '미선발 (0명)' : `${record.seats}명`) : '미확인';
+        const quota = record ? (record.seats === 0 ? '미선발 (0명)' : `${record.seats}명`) : esc(publicationStatus(school,maxYear));
         const timestamp = check?.attempted?.slice(0, 16).replace('T', ' ');
         return `<tr><th scope="row">${esc(school.name)}</th><td>${quota}</td>
           <td>${esc(check?.state || '첫 점검 대기')}${timestamp ? '<br><small>' + esc(timestamp) + ' KST</small>' : ''}</td>
@@ -395,6 +417,7 @@ if (Object.keys(nationalRows).length) {
       }).join('') || '<tr><td colspan="4">검색 결과가 없습니다.</td></tr>';
   }
   search.addEventListener('input', renderNationalRows);
+  publication.addEventListener('change', renderNationalRows);
   panel.addEventListener('toggle', () => { if (panel.open && !rows.childElementCount) renderNationalRows(); });
   $('#auditSummary').append(panel);
 }

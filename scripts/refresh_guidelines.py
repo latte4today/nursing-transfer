@@ -308,7 +308,7 @@ def pdf_quota(pdf, year, identity):
                 if not rows:
                     continue
                 rows = [[compact(value) for value in row] for row in rows]
-                labeled = any(any(re.fullmatch(r'모집(?:단위|학과)|학과(?:명)?|학부\(과\)', value)
+                labeled = any(any(re.fullmatch(r'모집(?:단위|학과)(?:\((?:학과|전공)\))?|학과(?:명)?|학부\(과\)', value)
                                   for value in row) for row in rows[:3])
                 if labeled and (seats := quota_from_rows(rows)) is not None:
                     matches.append((seats, index + 1))
@@ -317,7 +317,7 @@ def pdf_quota(pdf, year, identity):
     return None
 
 
-def collect_generic(school, year):
+def collect_generic(school, year, known_notice=None):
     from bs4 import BeautifulSoup
 
     domain = school.get('domain', '')
@@ -347,6 +347,9 @@ def collect_generic(school, year):
         except Exception as error:
             errors.append(type(error).__name__)
     items = sorted(discovered.values(), key=lambda item: not bool(re.search('정정|수정|변경', item['title'])))[:4]
+    if not items and known_notice and public_url(known_notice.get('url', ''), domain):
+        if is_guide(known_notice.get('title', ''), year):
+            items.append({key: known_notice[key] for key in ('title','url')})
     for item in items:
         try:
             pdf, source = fetch_guide(item['url'], domain, year)
@@ -381,7 +384,13 @@ def collect_generic(school, year):
                 if items:
                     # A guide page may lag behind a newer correction on the board.
                     items[0]['reference'] = url
+                    if not re.search('정정|수정|변경', items[0]['title']) and items[0]['url'] == url:
+                        items[0].update(item)
                     break
+                if (attachment := item.get('attachment')) and (identity := QUOTA_DOCUMENTS.get(school['id'])):
+                    quota = pdf_quota(pdf, year, identity)
+                    if quota is not None:
+                        item['quota'] = quota
                 if not supported:
                     item['boardPending'] = True
                 return [item], '공식 모집요강 감지', errors
@@ -458,7 +467,9 @@ def publish_guidelines(data, school, year, items, state):
 def refresh(data):
     year = max(data['year'], NOW.year + (NOW.month >= 7))
     data['year'] = year
-    schools = [s for s in data['schools'] if s['id'] != CATHOLIC and (board_urls(s) or guide_urls(s))]
+    known = data.get('nationalCoverage', {}).get(str(year), {})
+    schools = [s for s in data['schools'] if not s.get('archived') and s['id'] != CATHOLIC
+               and (board_urls(s) or guide_urls(s) or known.get(s['id'], {}).get('notice'))]
     for school in schools:
         if school['id'] in BOARDS:
             school['noticeUrl'] = BOARDS[school['id']][0]
@@ -475,7 +486,7 @@ def refresh(data):
         data.setdefault('guidelineMonitor', {}).setdefault(str(year), {})[CATHOLIC] = '공식 사이트 점검 실패'
         print(f'{CATHOLIC}: {type(error).__name__}')
     with ThreadPoolExecutor(max_workers=6) as pool:
-        scans = pool.map(lambda school: collect_generic(school, year), schools)
+        scans = pool.map(lambda school: collect_generic(school, year, known.get(school['id'], {}).get('notice')), schools)
         for school, (items, state, errors) in zip(schools, scans):
             publish_guidelines(data, school, year, items, state)
             if errors:
