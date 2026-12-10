@@ -1430,10 +1430,36 @@
       "domain": "suwon.ac.kr",
       "noticeUrl": "",
       "logo": "",
-      "history": {},
+      "history": {
+        "2027": {
+          "seats": 5,
+          "status": "공식 확인",
+          "source": "https://ipsi.suwon.ac.kr/board/notice/read/6342?cate=%ED%8E%B8%EC%9E%85%ED%95%99",
+          "checked": "2026-12-10",
+          "note": "입학처 공지의 최종 한글 첨부, 모집단위 및 모집인원 표에서 간호학과 일반 5명, 학사 7명 별도.",
+          "applicants": null,
+          "competition": null,
+          "eligibility": "동일전공 제한",
+          "eligibilityNote": "정원 내 간호학과 일반편입은 간호학 계열 출신자만 지원 가능합니다.",
+          "schedule": {
+            "원서접수": "2026-12-01 10:00 ~ 2026-12-04 18:00",
+            "서류 제출": "2027-01-08 도착 마감",
+            "필기고사": "2027-01-03",
+            "합격자 발표": "2027-02-05 17:00 이전",
+            "등록금 납부": "2027-02-05 ~ 2027-02-11 10:00",
+            "충원합격 발표": "2027-02-11 ~ 2027-02-18 18:00"
+          },
+          "scheduleSource": "https://ipsi.suwon.ac.kr/board/notice/read/6342?cate=%ED%8E%B8%EC%9E%85%ED%95%99",
+          "track": "정원 내 일반편입",
+          "schoolName": "수원대학교",
+          "campus": "화성",
+          "sourceType": "대학 공식 모집요강 HWP (공지 첨부)",
+          "officialListing": "https://ipsi.suwon.ac.kr/board/notice/read/6342?cate=%ED%8E%B8%EC%9E%85%ED%95%99"
+        }
+      },
       "methods": [],
       "methodYear": null,
-      "eligibility": "확인 필요",
+      "eligibility": "동일전공 제한",
       "notes": "",
       "catalogSource": "https://www.kabone.or.kr/mainbusin/nurse01perform.do",
       "accreditationIds": [
@@ -1458,7 +1484,8 @@
         }
       ],
       "legacyHistory": {},
-      "admissionUrl": "https://ipsi.suwon.ac.kr/"
+      "admissionUrl": "https://ipsi.suwon.ac.kr/",
+      "guideUrl": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1"
     },
     {
       "id": "신한대",
@@ -2605,7 +2632,24 @@
       "domain": "inha.ac.kr",
       "noticeUrl": "",
       "logo": "",
-      "history": {},
+      "history": {
+        "2027": {
+          "seats": 0,
+          "status": "공식 확인",
+          "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=620&CONTENTS_NO=1&TYPE_CODE=C0601#page=6",
+          "checked": "2026-12-10",
+          "note": "최종 모집요강 PDF 6~7쪽 정원 내 일반편입 전체 모집단위에 간호학과가 없음.",
+          "applicants": null,
+          "competition": null,
+          "track": "정원 내 일반편입",
+          "schoolName": "인하대학교",
+          "campus": "인천",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 6,
+          "officialListing": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
+          "explicitZero": true
+        }
+      },
       "methods": [],
       "methodYear": 2027,
       "eligibility": "확인 필요",
@@ -2653,7 +2697,8 @@
       "legacyHospital": {
         "type": "대학병원·의료원",
         "name": "인하대병원"
-      }
+      },
+      "guideUrl": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620"
     },
     {
       "id": "경인여대",
@@ -3931,7 +3976,34 @@
       "domain": "cnu.ac.kr",
       "noticeUrl": "",
       "logo": "",
-      "history": {},
+      "history": {
+        "2027": {
+          "seats": 14,
+          "status": "공식 확인",
+          "source": "https://ipsi.cnu.ac.kr/_prog/_board/common/download.php?atch_no=1&code=notice_faculty&ntt_no=2027940#page=10",
+          "checked": "2026-12-10",
+          "note": "정원 내 일반 간호학과 14명. 정원 외 학사 3명 별도.",
+          "applicants": null,
+          "competition": null,
+          "schedule": {
+            "원서접수": "2026-12-08 10:00 ~ 2026-12-11 18:00",
+            "서류 제출": "2026-12-08 10:00 ~ 2026-12-14 18:00 도착 마감",
+            "성적증명서 온라인 입력": "2026-12-08 10:00 ~ 2026-12-11 18:00",
+            "1단계 합격": "2027-01-08 15:00",
+            "면접": "2027-01-14 10:00부터",
+            "합격자 발표": "2027-02-11 15:00",
+            "등록금 납부": "2027-02-12 10:00 ~ 16:00",
+            "충원합격 발표": "2027-02-15 15:00 (1차), 2027-02-18 18:00까지 (최종)"
+          },
+          "scheduleSource": "https://ipsi.cnu.ac.kr/_prog/_board/common/download.php?atch_no=1&code=notice_faculty&ntt_no=2027940#page=6",
+          "track": "정원 내 일반편입",
+          "schoolName": "충남대학교",
+          "campus": "대전",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 10,
+          "officialListing": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0301&mode=V&no=2027940&post_dvs_cd=03&site_dvs_cd=uadm"
+        }
+      },
       "methods": [],
       "methodYear": null,
       "eligibility": "확인 필요",
@@ -3954,7 +4026,8 @@
       "legacyHospital": {
         "type": "대학병원·의료원",
         "name": "충남대학교병원"
-      }
+      },
+      "guideUrl": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html"
     },
     {
       "id": "한남대",
@@ -5999,7 +6072,24 @@
       "domain": "chungbuk.ac.kr",
       "noticeUrl": "",
       "logo": "",
-      "history": {},
+      "history": {
+        "2027": {
+          "seats": 0,
+          "status": "공식 확인",
+          "source": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000003348SPRQw&fileSn=0#page=5",
+          "checked": "2026-12-10",
+          "note": "최종 모집요강 PDF 5~8쪽 정원 내 일반편입 전체 모집단위에 간호학과가 없음.",
+          "applicants": null,
+          "competition": null,
+          "track": "정원 내 일반편입",
+          "schoolName": "충북대학교",
+          "campus": "청주",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 5,
+          "officialListing": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000021/24659/view.do",
+          "explicitZero": true
+        }
+      },
       "methods": [],
       "methodYear": 2027,
       "eligibility": "확인 필요",
@@ -6048,7 +6138,8 @@
         "type": "대학병원·의료원",
         "name": "충북대학교병원"
       },
-      "admissionUrl": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do"
+      "admissionUrl": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do",
+      "guideUrl": "https://ipsi.chungbuk.ac.kr/kor/transfer/doctrine/view.do"
     },
     {
       "id": "강동대",
@@ -16788,11 +16879,56 @@
         "title": "2027학년도 편입생 모집요강_천안캠퍼스",
         "url": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&page=1&skey=&keyword=&mode=view&bltn_seq=62521",
         "status": "모집인원 확인 필요"
+      },
+      "수원대": {
+        "title": "2027학년도 편입생모집 원서접수 안내",
+        "url": "https://ipsi.suwon.ac.kr/board/notice/read/6342?cate=%ED%8E%B8%EC%9E%85%ED%95%99",
+        "status": "모집인원 확인 필요"
+      },
+      "인하대": {
+        "title": "2027학년도 편입학 모집요강",
+        "url": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
+        "status": "모집인원 확인 필요"
+      },
+      "충남대": {
+        "title": "2027학년도 편입학전형 모집요강 공지",
+        "url": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0301&mode=V&no=2027940&post_dvs_cd=03&site_dvs_cd=uadm",
+        "status": "모집인원 확인 필요"
+      },
+      "충북대": {
+        "title": "2027학년도 대학 편입학 모집요강 공지",
+        "url": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000021/24659/view.do",
+        "status": "모집인원 확인 필요"
       }
     }
   },
   "documentSubmissions": {
     "2027": {
+      "충남대": [
+        {
+          "stage": "지원자 전형별 제출서류",
+          "method": "등기우편 또는 방문",
+          "scheduleKey": "서류 제출",
+          "note": "우편은 12월 14일 18시 도착 기준입니다.",
+          "source": "https://ipsi.cnu.ac.kr/_prog/_board/common/download.php?atch_no=1&code=notice_faculty&ntt_no=2027940#page=6"
+        },
+        {
+          "stage": "지원자 공통 성적증명서",
+          "method": "원서접수 사이트에 직접 입력",
+          "scheduleKey": "성적증명서 온라인 입력",
+          "note": "원서 작성 시 발급 가능한 학기까지 온라인으로 입력합니다.",
+          "source": "https://ipsi.cnu.ac.kr/_prog/_board/common/download.php?atch_no=1&code=notice_faculty&ntt_no=2027940#page=6"
+        }
+      ],
+      "수원대": [
+        {
+          "stage": "지원자",
+          "method": "등기우편 또는 방문",
+          "scheduleKey": "서류 제출",
+          "note": "우편은 1월 8일까지 도착해야 합니다. 제출 장소는 대학본부 1층 입학처입니다.",
+          "source": "https://ipsi.suwon.ac.kr/board/notice/read/6342?cate=%ED%8E%B8%EC%9E%85%ED%95%99"
+        }
+      ],
       "상명대(천안)": [
         {
           "stage": "지원자 공통서류",
@@ -17331,9 +17467,14 @@
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "수원대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
-        "admission": "https://ipsi.suwon.ac.kr/"
+        "attempted": "2026-12-10T20:03+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "admission": "https://ipsi.suwon.ac.kr/",
+        "guide": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
+        "notice": {
+          "title": "2027학년도 편입생모집 원서접수 안내",
+          "url": "https://ipsi.suwon.ac.kr/board/notice/read/6342?cate=%ED%8E%B8%EC%9E%85%ED%95%99"
+        }
       },
       "신한대": {
         "attempted": "2026-12-10T19:23+09:00",
@@ -17468,8 +17609,13 @@
         }
       },
       "인하대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+        "attempted": "2026-12-10T20:03+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "guide": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
+        "notice": {
+          "title": "2027학년도 편입학 모집요강",
+          "url": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620"
+        }
       },
       "경인여대": {
         "attempted": "2026-12-10T19:23+09:00",
@@ -17657,8 +17803,13 @@
         }
       },
       "충남대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+        "attempted": "2026-12-10T20:03+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "guide": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html",
+        "notice": {
+          "title": "2027학년도 편입학전형 모집요강 공지",
+          "url": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0301&mode=V&no=2027940&post_dvs_cd=03&site_dvs_cd=uadm"
+        }
       },
       "한남대": {
         "attempted": "2026-12-10T19:23+09:00",
@@ -17888,9 +18039,14 @@
         "board": "https://www.cju.ac.kr/ipsi/index.do"
       },
       "충북대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
-        "admission": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do"
+        "attempted": "2026-12-10T20:03+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "admission": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do",
+        "guide": "https://ipsi.chungbuk.ac.kr/kor/transfer/doctrine/view.do",
+        "notice": {
+          "title": "2027학년도 대학 편입학 모집요강 공지",
+          "url": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000021/24659/view.do"
+        }
       },
       "강동대": {
         "attempted": "2026-12-10T19:23+09:00",
