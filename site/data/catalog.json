@@ -5449,7 +5449,7 @@
       "hospitalType": "확인 필요",
       "hospital": "",
       "domain": "hallym.ac.kr",
-      "noticeUrl": "",
+      "noticeUrl": "https://www.hallym.ac.kr/admission/6057/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYWRtaXNzaW9uJTJGOTU3JTJGYXJ0Y2xMaXN0LmRvJTNGZmluZENsU2VxJTNEMzA0JTI2ZmluZE9wbndyZCUzRCUyNmZpbmRUeXBlJTNEc2olMjZmaW5kV29yZCUzRCUyNg%3D%3D",
       "logo": "",
       "history": {
         "2027": {
@@ -6742,7 +6742,9 @@
       ],
       "legacyHistory": {},
       "universityHomepage": "https://www.hoseo.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "admissionUrl": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D",
+      "guideUrl": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D"
     },
     {
       "id": "백석문화대",
@@ -16869,11 +16871,11 @@
       "예수대": "모집인원 확인 필요",
       "목포가톨릭대": "모집인원 확인 필요",
       "청암대": "입학처 접속 실패",
-      "경남대": "새 모집요강 미감지",
+      "경남대": "입학처 접속 실패",
       "마산대": "새 모집요강 미감지",
-      "서울대": "입학처 접속 실패",
+      "서울대": "새 모집요강 미감지",
       "광주여대": "모집인원 확인",
-      "가톨릭관동대": "모집인원 확인",
+      "가톨릭관동대": "입학처 접속 실패",
       "국립군산대": "모집인원 확인 필요",
       "경상국립대": "모집인원 확인",
       "경북대": "모집인원 확인 필요",
@@ -16882,7 +16884,7 @@
       "화성의과학대": "새 모집요강 미감지",
       "경복대": "새 모집요강 미감지",
       "동남보건대": "새 모집요강 미감지",
-      "경성대": "모집인원 확인",
+      "경성대": "모집인원 확인 필요",
       "동아대": "모집인원 확인 필요",
       "경남정보대": "입학처 접속 실패",
       "부산보건대": "새 모집요강 미감지",
@@ -16890,7 +16892,7 @@
       "우송대": "모집인원 확인",
       "남부대": "모집인원 확인 필요",
       "전남대": "모집인원 확인",
-      "광주보건대": "입학처 접속 실패",
+      "광주보건대": "새 모집요강 미감지",
       "상지대": "모집인원 확인 필요",
       "중원대": "새 모집요강 미감지",
       "청주대": "새 모집요강 미감지",
@@ -16900,7 +16902,7 @@
       "전주비전대": "새 모집요강 미감지",
       "국립순천대": "새 모집요강 미감지",
       "목포과학대": "새 모집요강 미감지",
-      "경운대": "모집인원 확인",
+      "경운대": "모집인원 확인 필요",
       "신경주대": "새 모집요강 미감지",
       "위덕대": "모집인원 확인 필요",
       "선린대": "새 모집요강 미감지",
@@ -16908,7 +16910,7 @@
       "제주대": "모집인원 확인",
       "삼육보건대": "모집인원 확인 필요",
       "공주대": "모집인원 확인 필요",
-      "호서대": "공식 요강 확인 · 공지 재점검",
+      "호서대": "모집인원 확인",
       "한림대": "모집인원 확인 필요",
       "상명대(천안)": "모집인원 확인 필요",
       "수원대": "새 모집요강 미감지",
@@ -16954,7 +16956,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2427",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2454",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -17056,8 +17058,8 @@
       "경성대": {
         "title": "2027학년도 편입학모집 모집요강",
         "url": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044&mode=view&mgr_seq=13&board_seq=181030",
-        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk=",
-        "status": "모집인원 확인"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk="
       },
       "동아대": {
         "title": "편입학 2027학년도 편입학 모집요강 01",
@@ -17095,8 +17097,8 @@
       "경운대": {
         "title": "2027학년도 편입학모집요강",
         "url": "https://www.ikw.ac.kr/ipsi/page/2422/1763.tc",
-        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf",
-        "status": "모집인원 확인"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf"
       },
       "위덕대": {
         "title": "공지사항 2026.11.27 2027학년도 전기 편입학 모집요강 …",
@@ -17133,8 +17135,8 @@
         "status": "모집인원 확인 필요"
       },
       "호서대": {
-        "title": "2027학년도 편입학 모집요강",
-        "url": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D",
+        "title": "★ 편입학 ★ 2027학년도 편입학 모집요강 바로가기",
+        "url": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2bQ%3d%3d&",
         "attachment": "https://ipsi.hoseo.ac.kr/file/download.do?sfn=20261209065618349_2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf&ofn=2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf",
         "status": "모집인원 확인"
       },
@@ -17614,7 +17616,7 @@
   "nationalCoverage": {
     "2027": {
       "가톨릭대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.catholic.ac.kr/submenu.do?menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D",
         "board": "https://ipsi.catholic.ac.kr/submenu.do?menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D",
@@ -17624,11 +17626,11 @@
         }
       },
       "강서대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "경희대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://iphak.khu.ac.kr/submenu.do?menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D",
         "board": "https://iphak.khu.ac.kr/submenu.do?menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D",
@@ -17638,7 +17640,7 @@
         }
       },
       "고려대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://oku.korea.ac.kr/oku/index.do",
         "board": "https://oku.korea.ac.kr/oku/index.do",
@@ -17648,7 +17650,7 @@
         }
       },
       "삼육대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.syu.ac.kr/2016_syu/main/main.asp",
         "board": "https://ipsi.syu.ac.kr/2016_syu/main/main.asp",
@@ -17658,12 +17660,12 @@
         }
       },
       "서울대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.snu.ac.kr/transfer/notice?sc=y"
       },
       "성신여대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.sungshin.ac.kr/main/",
         "board": "https://ipsi.sungshin.ac.kr/main/",
@@ -17673,13 +17675,13 @@
         }
       },
       "연세대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/notice.asp",
         "board": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/notice.asp"
       },
       "이화여대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
         "board": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
@@ -17689,7 +17691,7 @@
         }
       },
       "중앙대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.cau.ac.kr/submenu.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D",
         "board": "https://admission.cau.ac.kr/submenu.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D",
@@ -17699,45 +17701,49 @@
         }
       },
       "한국성서대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.bible.ac.kr/help/notice.aspx",
         "board": "https://ipsi.bible.ac.kr/help/notice.aspx"
       },
       "한양대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://go.hanyang.ac.kr/web/notice/notice_list.do?m_type=PYEONIP",
         "board": "https://go.hanyang.ac.kr/web/notice/notice_list.do?m_type=PYEONIP",
         "notice": {
-          "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2396",
+          "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2453",
           "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1"
         }
       },
       "한국방송통신대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "삼육보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "공식 사이트 재접속 필요",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공지 링크 발견 · 공식 원문 재확인 필요",
         "admission": "https://exam.shu.ac.kr/index.do",
+        "candidateNotice": {
+          "title": "2027학년도 전기편입학 모집요강 안내(선발인원은 추후 공지) 2026.12.08",
+          "url": "https://exam.shu.ac.kr/cms/CmnCommonCon/mainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=4&CONFIG_CD=C1461&CONFIG_SEQ=4&SUB_SEQ=1&SITE_NO=4&BOARD_SEQ=1&BBS_SEQ=36330"
+        },
         "notice": {
           "title": "2027학년도 전기편입학 모집요강 안내(선발인원은 추후 공지) 2026.12.08",
           "url": "https://exam.shu.ac.kr/cms/CmnCommonCon/mainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=4&CONFIG_CD=C1461&CONFIG_SEQ=4&SUB_SEQ=1&SITE_NO=4&BOARD_SEQ=1&BBS_SEQ=36330"
         }
       },
       "서울여자간호대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.snjc.ac.kr/"
       },
       "서일대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "대진대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "수원대": {
@@ -17751,12 +17757,12 @@
         }
       },
       "신한대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.shinhan.ac.kr/"
       },
       "아주대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.iajou.ac.kr/notice/?m_type=PYEONIP",
         "board": "https://www.iajou.ac.kr/notice/?m_type=PYEONIP",
@@ -17766,17 +17772,17 @@
         }
       },
       "을지대(성남)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.eulji.ac.kr/"
       },
       "을지대(의정부)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.eulji.ac.kr/"
       },
       "차의과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.cha.ac.kr/",
         "board": "https://admission.cha.ac.kr/",
@@ -17786,83 +17792,83 @@
         }
       },
       "한세대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "화성의과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.hsmu.ac.kr/admission/main/index.do",
         "board": "https://www.hsmu.ac.kr/admission/main/index.do"
       },
       "경민대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://iphak.kyungmin.ac.kr/"
       },
       "경복대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://kbu.ac.kr/efms/CMS/Board/Board.do?mCode=MN045",
         "board": "https://kbu.ac.kr/efms/CMS/Board/Board.do?mCode=MN045"
       },
       "국제대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "동남보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.dongnam.ac.kr/ipsi/1576/subview.do",
         "board": "https://ipsi.dongnam.ac.kr/ipsi/1576/subview.do"
       },
       "두원공과대(안성)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "두원공과대(파주)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "부천대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.bc.ac.kr/ipsi/intro.do"
       },
       "서영대(파주)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://igapa.seoyeong.ac.kr/pjipsi/main.do"
       },
       "서정대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.seojeong.ac.kr/iphak/index.do"
       },
       "수원과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "수원여대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "안산대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://iphak.ansan.ac.kr/iphak"
       },
       "여주대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.yit.ac.kr/ipsi/index.do"
       },
       "용인예술과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "가천대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요",
         "board": "https://admission.gachon.ac.kr/admission/html/transfer/notice.asp",
         "admission": "https://admission.gachon.ac.kr",
@@ -17873,7 +17879,7 @@
         }
       },
       "인천가톨릭대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
         "board": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
@@ -17892,16 +17898,16 @@
         }
       },
       "경인여대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "재능대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "대학 사이트 확인 · 입학처 경로 재탐색",
         "admission": "https://apply.jeiu.ac.kr:4443/apply/"
       },
       "경성대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요",
         "board": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044",
         "admission": "https://kscms.ks.ac.kr/ipsi/CMS/Contents/Contents.do?mCode=MN042",
@@ -17911,15 +17917,15 @@
         }
       },
       "고신대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "국립부경대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "동명대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.tu.ac.kr/iphak/sub02_03.do?mode=list&srCategoryId=26&srSearchVal=&articleLimit=10",
         "board": "https://www.tu.ac.kr/iphak/sub02_03.do?mode=list&srCategoryId=26&srSearchVal=&articleLimit=10",
@@ -17929,12 +17935,12 @@
         }
       },
       "동서대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.dongseo.ac.kr/"
       },
       "동아대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ent.donga.ac.kr/admission/html/transfer/notice.asp",
         "board": "https://ent.donga.ac.kr/admission/html/transfer/notice.asp",
@@ -17944,55 +17950,55 @@
         }
       },
       "동의대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.deu.ac.kr/"
       },
       "부산가톨릭대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.cup.ac.kr/entrance/home/front/conts/103002005000000.do"
       },
       "신라대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.silla.ac.kr/"
       },
       "인제대(부산)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "경남정보대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "대동대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.daedong.ac.kr/ipsi/Main.do"
       },
       "동의과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.dit.ac.kr/ipsi/"
       },
       "부산과학기술대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.bist.ac.kr/"
       },
       "부산여대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "부산보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.bhu.ac.kr/ipsi/board/2",
         "board": "https://ipsi.bhu.ac.kr/ipsi/board/2"
       },
       "경북대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi1.knu.ac.kr/notice/?r=GCgVAF0VXCI4KGImIDQ",
         "board": "https://ipsi1.knu.ac.kr/notice/?r=GCgVAF0VXCI4KGImIDQ",
@@ -18002,11 +18008,11 @@
         }
       },
       "계명대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "대구가톨릭대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ibsi.cu.ac.kr/kor/bbs/BBSMSTR_000000000072/lst.do",
         "board": "https://ibsi.cu.ac.kr/kor/bbs/BBSMSTR_000000000072/lst.do",
@@ -18016,7 +18022,7 @@
         }
       },
       "대구대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.daegu.ac.kr/kor/article/ATCL4?pageIndex=1",
         "board": "https://ipsi.daegu.ac.kr/kor/article/ATCL4?pageIndex=1",
@@ -18027,47 +18033,47 @@
         }
       },
       "계명문화대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "대구과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.tsu.ac.kr/"
       },
       "대구보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "수성대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "영남이공대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "영진전문대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "건양대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.konyang.ac.kr/kor/sub02_01.do"
       },
       "대전대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.dju.ac.kr/"
       },
       "배재대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.pcu.ac.kr/kor/contents/22"
       },
       "우송대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ent.wsu.ac.kr/main/index.jsp",
         "board": "https://ent.wsu.ac.kr/main/index.jsp",
@@ -18086,26 +18092,26 @@
         }
       },
       "한남대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "대전과학기술대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
         "admission": "https://ipsi.dst.ac.kr/ipsi/Main.do"
       },
       "대전보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
         "admission": "https://ipsi.hit.ac.kr/consult/applicant"
       },
       "우송정보대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ent.wsi.ac.kr/main/index.jsp"
       },
       "울산대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://iphak.ulsan.ac.kr/main/25",
         "board": "https://iphak.ulsan.ac.kr/main/25",
@@ -18115,26 +18121,30 @@
         }
       },
       "울산과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.uc.ac.kr/ipsi/Main.do"
       },
       "춘해보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "광주대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://iphak.gwangju.ac.kr/?d=transfer02&src_category=12",
         "board": "https://iphak.gwangju.ac.kr/?d=transfer02&src_category=12",
+        "candidateNotice": {
+          "title": "[공지] 2027학년도 편입학 모집요강 안내",
+          "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=3005"
+        },
         "notice": {
           "title": "[공지] 2027학년도 편입학 모집요강 안내",
           "url": "https://iphak.gwangju.ac.kr/index?d=transfer02&action=view&bbs_id=15&data_id=3005"
         }
       },
       "광주여대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.kwu.ac.kr/mod/board/list.do?MID=IPSI_B06010101",
         "board": "https://ipsi.kwu.ac.kr/mod/board/list.do?MID=IPSI_B06010101",
@@ -18144,7 +18154,7 @@
         }
       },
       "남부대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.nambu.ac.kr/ipsi/index.do",
         "board": "https://ipsi.nambu.ac.kr/ipsi/index.do",
@@ -18154,81 +18164,81 @@
         }
       },
       "송원대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
         "admission": "https://iphak.songwon.ac.kr/"
       },
       "전남대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
-        "admission": "https://www.jnu.ac.kr/MainAdmission/Adm_University/Adm_Uni01",
-        "board": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&cate=1569"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "편입 공지 확인 · 새 요강 미감지",
+        "board": "https://www.jnu.ac.kr/jnumain.aspx",
+        "admission": "https://www.jnu.ac.kr/MainAdmission/Adm_University/Adm_Uni01"
       },
       "조선대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "호남대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "광주보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "기독간호대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
         "admission": "https://ccn.ac.kr/Admission/"
       },
       "동강대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "서영대(광주)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "조선간호대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "가톨릭관동대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.cku.ac.kr/iphak/index.do",
         "board": "https://www.cku.ac.kr/iphak/index.do"
       },
       "강원대(춘천)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "강원대(삼척)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "강원대(원주)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "경동대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.kduniv.ac.kr/iphak/intro.do"
       },
       "상지대": {
-        "attempted": "2026-12-10T19:50+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.sangji.ac.kr/go/index.do",
         "board": "https://www.sangji.ac.kr/go/index.do",
         "notice": {
-          "title": "2027학년도 편입학 모집요강",
-          "url": "https://www.sangji.ac.kr/go/sub03_01.do"
+          "title": "2027학년도 편입학 모집요강 공지 2026.11.27",
+          "url": "https://www.sangji.ac.kr/prog/bbsArticle/BBSMSTR_000000000199/view.do?nttId=B000000317163Fq5pU7f"
         },
         "guide": "https://www.sangji.ac.kr/go/sub03_01.do"
       },
       "연세대(미래)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/notice.asp",
         "board": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/notice.asp",
@@ -18238,9 +18248,10 @@
         }
       },
       "한림대": {
-        "attempted": "2026-12-10T19:35+09:00",
-        "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://admission.hallym.ac.kr/",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "편입 공지 확인 · 새 요강 미감지",
+        "admission": "https://admission.hallym.ac.kr/admission/6051/subview.do",
+        "board": "https://www.hallym.ac.kr/admission/6057/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYWRtaXNzaW9uJTJGOTU3JTJGYXJ0Y2xMaXN0LmRvJTNGZmluZENsU2VxJTNEMzA0JTI2ZmluZE9wbndyZCUzRCUyNmZpbmRUeXBlJTNEc2olMjZmaW5kV29yZCUzRCUyNg%3D%3D",
         "guide": "https://admission.hallym.ac.kr/admission/6051/subview.do",
         "notice": {
           "title": "2027학년도 편입학 모집요강",
@@ -18248,31 +18259,31 @@
         }
       },
       "강릉영동대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "세경대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "송곡대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "송호대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "한림성심대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "가톨릭꽃동네대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "건국대(글로컬)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://enter.kku.ac.kr/notice/?m_type=PYEONIP",
         "board": "https://enter.kku.ac.kr/notice/?m_type=PYEONIP",
@@ -18282,32 +18293,32 @@
         }
       },
       "국립한국교통대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "대학 사이트 확인 · 입학처 경로 재탐색",
         "admission": "https://www.ut.ac.kr/ipsi.do"
       },
       "극동대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "세명대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "유원대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "편입 공지 확인 · 새 요강 미감지",
-        "admission": "https://www.u1.ac.kr/ipsi/main.do",
-        "board": "https://www.u1.ac.kr/ipsi/main.do"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
+        "board": "https://www.u1.ac.kr/ipsi/main.do",
+        "admission": "https://www.u1.ac.kr/ipsi/main.do"
       },
       "중원대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.jwu.ac.kr/boards/admission-guidelines",
         "board": "https://ipsi.jwu.ac.kr/boards/admission-guidelines"
       },
       "청주대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.cju.ac.kr/ipsi/index.do",
         "board": "https://www.cju.ac.kr/ipsi/index.do"
@@ -18323,46 +18334,50 @@
         }
       },
       "강동대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "대원대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.daewon.ac.kr/mbs/ipsi/"
       },
       "충북보건과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "충청대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.ok.ac.kr/ipsi/index.do"
       },
       "공주대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "해당 학년도 요강 링크 확인",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공지 링크 발견 · 공식 원문 재확인 필요",
         "admission": "https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077",
         "board": "https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077",
+        "candidateNotice": {
+          "title": "(전기 2차)2027학년도 전기 일반대학원 신편입생 모집 요강★공고",
+          "url": "https://ipsi.kongju.ac.kr/attach/836b3437ae89d6e8f9c0d40e0d28385a/e6263c6b2f52dee6657bd54b277c1324"
+        },
+        "guide": "https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077",
         "notice": {
           "title": "2027학년도 대학 편입생 모집요강★ 공지",
           "url": "https://ipsi.kongju.ac.kr/attach/2ef909adae81d56b0207d636d2b37957/1903f778ac1c1a201228d540e27202be"
-        },
-        "guide": "https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077"
+        }
       },
       "나사렛대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "편입 공지 확인 · 새 요강 미감지",
-        "admission": "https://ipsi.kornu.ac.kr/ipsi/3158/subview.do",
-        "board": "https://ipsi.kornu.ac.kr/ipsi/3158/subview.do"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
+        "board": "https://ipsi.kornu.ac.kr/ipsi/3158/subview.do",
+        "admission": "https://ipsi.kornu.ac.kr/ipsi/3158/subview.do"
       },
       "남서울대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "단국대(천안)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&ctg_cd=05&mode=list&page=1",
         "board": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&ctg_cd=05&mode=list&page=1",
@@ -18372,51 +18387,57 @@
         }
       },
       "백석대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "선문대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "순천향대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "중부대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.joongbu.ac.kr/index.es?sid=a6",
         "board": "https://www.joongbu.ac.kr/index.es?sid=a6"
       },
       "청운대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://enter.chungwoon.ac.kr/enter/selectBbsNttList.do?bbsNo=11&key=140",
         "board": "https://enter.chungwoon.ac.kr/enter/selectBbsNttList.do?bbsNo=11&key=140"
       },
       "한서대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "호서대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "admission": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D",
+        "notice": {
+          "title": "★ 편입학 ★ 2027학년도 편입학 모집요강 바로가기",
+          "url": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2bQ%3d%3d&"
+        },
+        "guide": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D"
       },
       "백석문화대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "신성대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "혜전대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "국립군산대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.kunsan.ac.kr/iphak/board/list.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&contentsSid=5067&cpath=%2Fiphak",
         "board": "https://www.kunsan.ac.kr/iphak/board/list.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&contentsSid=5067&cpath=%2Fiphak",
@@ -18426,30 +18447,30 @@
         }
       },
       "우석대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "원광대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.wku.ac.kr/submenu.do?menuurl=2YmZUZGvsmKEoKRLPZRjqw%3D%3D&"
       },
       "예수대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://jesus.ac.kr/enter/?menu=190",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
         "board": "https://jesus.ac.kr/enter/?menu=190",
+        "admission": "https://jesus.ac.kr/enter/?menu=190",
         "notice": {
           "title": "2027학년도 예수대학교 전기 편입학 모집요강 안내",
           "url": "https://jesus.ac.kr/enter/?menu=190&mode=view&no=697"
         }
       },
       "전북대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "전주대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.jj.ac.kr/iphak/assistant/notice.do",
         "board": "https://www.jj.ac.kr/iphak/assistant/notice.do",
@@ -18459,219 +18480,223 @@
         }
       },
       "한일장신대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.hanil.ac.kr/portal/ipsi/main/main.do"
       },
       "호원대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "군산간호대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.kcn.ac.kr/index.do"
       },
       "군장대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "전북과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.jbsc.ac.kr/portal/ipsi/bbs/list.do?menuId=M0147000100000000"
       },
       "전주비전대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://iphak.jvision.ac.kr/main/",
         "board": "https://iphak.jvision.ac.kr/main/"
       },
       "국립목포대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.mokpo.ac.kr/"
       },
       "국립순천대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.scnu.ac.kr/iphak/na/ntt/selectNttList.do?mi=5079&bbsId=2515",
         "board": "https://www.scnu.ac.kr/iphak/na/ntt/selectNttList.do?mi=5079&bbsId=2515"
       },
       "동신대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "목포가톨릭대": {
-        "attempted": "2026-12-10T19:50+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://www.mcu.ac.kr/ipsi/",
+        "admission": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
         "board": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
-        "guide": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_PYUNIPMOZIP&pageID=ipsi0301000000",
         "notice": {
           "title": "2027학년도 전기 편입학 모집요강 안내",
           "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0301000000&SEQ=983040&movePage=1&boardID=IPSI_PYUNIPMOZIP"
-        }
+        },
+        "guide": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_PYUNIPMOZIP&pageID=ipsi0301000000"
       },
       "세한대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "초당대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.cdu.ac.kr/mod/page/view.do?MID=ADM_01050100"
       },
       "광양보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "동아보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "목포과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.msu.ac.kr:443/ipsi/board/list?boardManagementNo=1416&menuLevel=2&menuNo=499",
         "board": "https://www.msu.ac.kr:443/ipsi/board/list?boardManagementNo=1416&menuLevel=2&menuNo=499"
       },
       "순천제일대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요"
       },
       "전남과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요"
       },
       "청암대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "편입 공지 확인 · 새 요강 미감지",
-        "admission": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56",
-        "board": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
+        "board": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56",
+        "admission": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56"
       },
       "한영대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "경운대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "해당 학년도 요강 링크 확인",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공지 링크 발견 · 공식 원문 재확인 필요",
         "admission": "https://www.ikw.ac.kr/ipsi/main.tc",
         "board": "https://www.ikw.ac.kr/ipsi/main.tc",
+        "candidateNotice": {
+          "title": "2027학년도 편입학모집요강 안내 2026-12-02",
+          "url": "https://www.ikw.ac.kr/ipsi/board/detail.tc?mn=2420&mngNo=12&categoryNo=50&pageSeq=2112&boardNo=336244"
+        },
         "notice": {
           "title": "2027학년도 편입학모집요강",
           "url": "https://www.ikw.ac.kr/ipsi/page/2422/1763.tc"
         }
       },
       "경일대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "국립경국대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "김천대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "대구한의대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "동국대(WISE)": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요"
       },
       "동양대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.dyu.ac.kr/"
       },
       "신경주대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://sgu.ac.kr/admissions/notices/transfer",
         "board": "https://sgu.ac.kr/admissions/notices/transfer"
       },
       "위덕대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://ipsi.uu.ac.kr/",
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
         "board": "https://ipsi.uu.ac.kr/",
+        "admission": "https://ipsi.uu.ac.kr/",
         "notice": {
           "title": "공지사항 2026.11.27 2027학년도 전기 편입학 모집요강 …",
           "url": "https://ipsi.uu.ac.kr/bbs/board.php?bo_table=notice_2024&wr_id=550"
         }
       },
       "영남대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://enter.yu.ac.kr/"
       },
       "가톨릭상지대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "경북과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "경북보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "경북전문대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.kbc.ac.kr/ipsi/Main.do"
       },
       "구미대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.gumi.ac.kr/"
       },
       "문경대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.mkc.ac.kr/ipsi/"
       },
       "선린대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://admission.sunlin.ac.kr/admission/notice",
         "board": "https://admission.sunlin.ac.kr/admission/notice"
       },
       "안동과학대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.asc.ac.kr/ascc/index.do"
       },
       "영남외국어대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "포항대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "호산대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "가야대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "경남대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "편입 공지 확인 · 새 요강 미감지",
-        "admission": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2",
-        "board": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2"
+        "attempted": "2026-12-11T07:55+09:00",
+        "state": "공식 사이트 재접속 필요",
+        "board": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2",
+        "admission": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2"
       },
       "경상국립대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://new.gnu.ac.kr/new/na/ntt/selectNttList.do?bbsId=1953&mi=4966",
         "board": "https://new.gnu.ac.kr/new/na/ntt/selectNttList.do?bbsId=1953&mi=4966",
@@ -18681,53 +18706,53 @@
         }
       },
       "국립창원대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "부산대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://go.pusan.ac.kr/"
       },
       "영산대(양산)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.ysu.ac.kr/ipsi/Main.do"
       },
       "인제대(김해)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "거제대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "김해대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.gimhae.ac.kr/ipsi"
       },
       "동원과학기술대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "마산대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.masan.ac.kr/info/CMS/Board/Board.do?mCode=MN058",
         "board": "https://www.masan.ac.kr/info/CMS/Board/Board.do?mCode=MN058"
       },
       "진주보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ibsi.jhc.ac.kr/"
       },
       "창원문성대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "제주대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ibsi.jejunu.ac.kr/10000048?mode=list",
         "board": "https://ibsi.jejunu.ac.kr/10000048?mode=list",
@@ -18738,55 +18763,55 @@
         "guide": "https://ibsi.jejunu.ac.kr/10000022"
       },
       "제주관광대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "제주한라대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.chu.ac.kr/"
       },
       "국군간호사관학교": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "국립창원대(거창)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "상명대(천안)": {
-        "attempted": "2026-12-10T19:53+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://admission.smu.ac.kr/_cheonan/",
+        "admission": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
         "board": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
         "notice": {
           "title": "2027학년도 편입생 모집요강_천안캠퍼스",
-          "url": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&bltn_seq=62521&ctg_cd=pyunip&mode=view"
+          "url": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&page=1&skey=&keyword=&mode=view&bltn_seq=62521"
         }
       },
       "창신대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "대경대(경산)": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "신구대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "연성대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.yeonsung.ac.kr/ipsi/index.do"
       },
       "원광보건대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "유한대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-11T07:55+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       }
     }
