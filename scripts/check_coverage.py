@@ -17,6 +17,8 @@ SEED = ROOT / 'scripts' / 'coverage_seed.json'
 ADMISSION = re.compile(r'^(?:대학)?입학(?:처|안내|정보|홈페이지|종합정보|지원센터)(?:바로가기)?$')
 TRANSFER = re.compile(r'^편입(?:학|생)?(?:모집|안내|학안내|공지사항|모집요강)?$')
 EXCLUDED = re.compile(r'외국인|군위탁|전공심화|연계과정|재외국민|시간제|입학상담|질문|문의')
+
+
 def public_page(url, domain):
     import requests
     from bs4 import BeautifulSoup
@@ -24,7 +26,11 @@ def public_page(url, domain):
     body, final, content_type = fetch_bytes(requests, url, 2 * 1024 * 1024, (2.5, 4))
     if not public_url(final, domain) or 'html' not in content_type.lower():
         raise ValueError('not an official HTML page')
-    return BeautifulSoup(body, 'html.parser'), final
+    soup = BeautifulSoup(body, 'html.parser')
+    heading = soup.title.get_text(strip=True) if soup.title else ''
+    if heading.lower() in ('sorry page','access denied') or '요청하신 페이지가 차단되었거나 없습니다' in soup.get_text():
+        raise ValueError('official site returned a blocked-page notice')
+    return soup, final
 
 
 def walk(school, year, shared_domain):
@@ -94,13 +100,21 @@ def walk(school, year, shared_domain):
             if kind == 'board' or len({target for _, target in posts if not attachment_extension(target)}) >= 2:
                 route.setdefault('board', final)
             current = [(title, target) for title, target in posts if is_guide(title, year)]
-            if current:
-                title, target = min(current, key=lambda row: (not re.search('수정|정정|변경', row[0]), len(row[0])))
-                route['notice'] = {'title': title, 'url': target}
+            current.sort(key=lambda row: (not re.search('수정|정정|변경', row[0]), len(row[0])))
+            for title, target in current[:2]:
+                notice = {'title': title, 'url': target}
+                if not attachment_extension(target):
+                    try:
+                        public_page(target, domain)
+                    except Exception:
+                        route['candidateNotice'] = notice
+                        continue
+                route['notice'] = notice
                 if kind == 'guide':
                     route['guide'] = final
-                if 'board' in route or kind == 'guide':
-                    break
+                break
+            if 'notice' in route and ('board' in route or kind == 'guide'):
+                break
 
         for _, title, target in links:
             if shared_domain and url not in known:
@@ -120,6 +134,8 @@ def walk(school, year, shared_domain):
 
     if 'notice' in route:
         state = '해당 학년도 요강 링크 확인'
+    elif 'candidateNotice' in route:
+        state = '공지 링크 발견 · 공식 원문 재확인 필요'
     elif 'board' in route:
         state = '편입 공지 확인 · 새 요강 미감지'
     elif admissions:

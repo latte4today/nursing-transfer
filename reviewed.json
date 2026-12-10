@@ -1,5 +1,33 @@
 [
   {
+    "school": "호서대",
+    "year": 2027,
+    "seats": 4,
+    "track": "정원 내 일반편입",
+    "source": "https://ipsi.hoseo.ac.kr/file/download.do?ofn=2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf&sfn=20261209065618349_2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf#page=10",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 10,
+    "sourceSection": "모집단위 및 모집인원",
+    "officialListing": "https://ipsi.hoseo.ac.kr/submenu.do?board_seq=1815&menuurl=st9Ev3%2BxxFZPMegaaaiHLg%3D%3D",
+    "evidence": "간호학과 정원 내 면접 전형 4명. 학사편입 9명은 별도입니다.",
+    "checked": "2026-12-10",
+    "methods": [
+      "학점",
+      "면접"
+    ],
+    "eligibility": "동일전공 제한",
+    "eligibilityNote": "정원 내 일반편입 지정계열 표에 간호학과만 지원 가능으로 안내됩니다.",
+    "scheduleSource": "https://ipsi.hoseo.ac.kr/file/download.do?ofn=2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf&sfn=20261209065618349_2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf#page=12",
+    "scheduleChecked": "2026-12-10",
+    "schedule": {
+      "원서접수": "2026-12-15 10:00 ~ 2026-12-28 18:00",
+      "서류 제출": "2027-01-04 우체국 접수분까지",
+      "면접": "2027-01-22",
+      "합격자 발표": "2027-02-02",
+      "등록금 납부": "2027-02-10 09:00 ~ 2027-02-12 16:00"
+    }
+  },
+  {
     "school": "아주대",
     "year": 2027,
     "seats": 6,

@@ -1,5 +1,18 @@
 [
   {
+    "school": "호서대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "우편 제출",
+        "scheduleKey": "서류 제출",
+        "note": "1월 4일 우체국 접수분까지 인정합니다. 원서접수 사이트에서 발송용 봉투 표지를 출력합니다.",
+        "source": "https://ipsi.hoseo.ac.kr/file/download.do?ofn=2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf&sfn=20261209065618349_2027%ED%95%99%EB%85%84%EB%8F%84+%ED%98%B8%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90+%ED%8E%B8%EC%9E%85%ED%95%99+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%8B%A8%EB%A9%B4.pdf#page=12"
+      }
+    ]
+  },
+  {
     "school": "아주대",
     "year": 2027,
     "instructions": [

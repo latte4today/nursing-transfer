@@ -11,6 +11,22 @@ import check_coverage as coverage
 
 
 class CoverageTests(unittest.TestCase):
+    def test_inaccessible_notice_is_not_promoted_to_verified_publication(self):
+        board = 'https://example.ac.kr/transfer'
+        post = board + '/1'
+        school = {'id':'대학', 'domain':'example.ac.kr', 'noticeUrl':board}
+        head = type('Page', (), {'title': None})()
+        def page(url, domain):
+            if url == post:
+                raise ValueError('blocked')
+            return head, board
+        with patch.object(coverage, 'public_page', side_effect=page), \
+             patch.object(coverage, 'notice_links', return_value=[('2027학년도 편입학 모집요강', post)]):
+            record = coverage.walk(school, 2027, False)
+        self.assertEqual(record['state'], '공지 링크 발견 · 공식 원문 재확인 필요')
+        self.assertEqual(record['candidateNotice']['url'], post)
+        self.assertNotIn('notice', record)
+
     def test_overdue_schools_are_selected_independently_of_detail_collection(self):
         year = str(coverage.current_year({'year': 2027}))
         fresh = (coverage.NOW - timedelta(hours=1)).isoformat()

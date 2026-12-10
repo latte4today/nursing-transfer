@@ -24,6 +24,7 @@ BOARDS = {
 }
 
 GUIDE_PAGES = {
+    '호서대': ('https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D',),
     '남부대': ('https://ipsi.nambu.ac.kr/content/view.do?menuCd=ipsi003003',),
     '동아대': ('https://ent.donga.ac.kr/admission/html/transfer/guide.asp',),
     '공주대': ('https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077',),
@@ -60,6 +61,7 @@ DEFERRED_QUOTAS = {
 }
 PLANNED_GUIDELINES = {
     ('성신여대', 2027): 'https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&bltn_seq=36820&ctg_cd=all&mode=view&page=1',
+    ('국립순천대', 2027): 'https://ama.scnu.ac.kr/iphak/na/ntt/selectNttInfo.do?nttSn=281325349',
 }
 
 
