@@ -5,7 +5,7 @@
   "candidateCount": 206,
   "officialCurrentSeatCount": 48,
   "verifiedSeatRecords": 98,
-  "officialNoticeConfigured": 66,
+  "officialNoticeConfigured": 69,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
   "nationalCheckCount": 205,
@@ -400,7 +400,7 @@
       "name": "수원대",
       "region": "경기",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
+      "officialNoticeConfigured": true,
       "verifiedSeatYears": [
         2027
       ],
@@ -873,7 +873,7 @@
       "name": "인하대",
       "region": "인천",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
+      "officialNoticeConfigured": true,
       "verifiedSeatYears": [
         2027
       ],
@@ -2322,7 +2322,7 @@
       "name": "충북대",
       "region": "충북",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
+      "officialNoticeConfigured": true,
       "verifiedSeatYears": [
         2027
       ],
