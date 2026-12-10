@@ -115,6 +115,11 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Apply reviewed admissions records
         run: python scripts/update.py --offline
+      - name: Publish reviewed admissions records
+        if: github.event_name == 'push'
+        run: |
+          python scripts/audit.py
+          bash scripts/publish_catalog.sh
       - name: Recheck schools whose national record is overdue
         if: steps.catalog.outputs.due == 'true' || github.event_name == 'schedule'
         id: national

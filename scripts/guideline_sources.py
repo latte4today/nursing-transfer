@@ -1,6 +1,9 @@
 """Public admissions pages with year-independent addresses."""
 
 BOARDS = {
+    '수원대': ('https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1',),
+    '충북대': ('https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do',),
+    '인하대': ('https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=210',),
     '상명대(천안)': ('https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list',),
     '가천대': ('https://admission.gachon.ac.kr/admission/html/transfer/notice.asp',),
     '경남정보대': ('https://www.kit.ac.kr/iphak/transfer',),
@@ -25,6 +28,9 @@ BOARDS = {
 }
 
 GUIDE_PAGES = {
+    '충남대': ('https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html',),
+    '충북대': ('https://ipsi.chungbuk.ac.kr/kor/transfer/doctrine/view.do',),
+    '인하대': ('https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620',),
     '상지대': ('https://www.sangji.ac.kr/go/sub03_01.do',),
     '목포가톨릭대': ('https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_PYUNIPMOZIP&pageID=ipsi0301000000',),
     '한림대': ('https://admission.hallym.ac.kr/admission/6051/subview.do',),

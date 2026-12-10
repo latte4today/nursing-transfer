@@ -128,9 +128,14 @@
       "state": "대학 사이트 확인 · 입학처 경로 재탐색"
     },
     "수원대": {
-      "attempted": "2026-12-10T19:23+09:00",
-      "state": "입학처 확인 · 편입 공지 경로 재탐색",
-      "admission": "https://ipsi.suwon.ac.kr/"
+      "attempted": "2026-12-10T20:03+09:00",
+      "state": "해당 학년도 요강 링크 확인",
+      "admission": "https://ipsi.suwon.ac.kr/",
+      "guide": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
+      "notice": {
+        "title": "2027학년도 편입생모집 원서접수 안내",
+        "url": "https://ipsi.suwon.ac.kr/board/notice/read/6342?cate=%ED%8E%B8%EC%9E%85%ED%95%99"
+      }
     },
     "신한대": {
       "attempted": "2026-12-10T19:23+09:00",
@@ -265,8 +270,13 @@
       }
     },
     "인하대": {
-      "attempted": "2026-12-10T19:23+09:00",
-      "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+      "attempted": "2026-12-10T20:03+09:00",
+      "state": "해당 학년도 요강 링크 확인",
+      "guide": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
+      "notice": {
+        "title": "2027학년도 편입학 모집요강",
+        "url": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620"
+      }
     },
     "경인여대": {
       "attempted": "2026-12-10T19:23+09:00",
@@ -455,8 +465,13 @@
       }
     },
     "충남대": {
-      "attempted": "2026-12-10T19:23+09:00",
-      "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+      "attempted": "2026-12-10T20:03+09:00",
+      "state": "해당 학년도 요강 링크 확인",
+      "guide": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html",
+      "notice": {
+        "title": "2027학년도 편입학전형 모집요강 공지",
+        "url": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0301&mode=V&no=2027940&post_dvs_cd=03&site_dvs_cd=uadm"
+      }
     },
     "한남대": {
       "attempted": "2026-12-10T19:23+09:00",
@@ -690,9 +705,14 @@
       "board": "https://www.cju.ac.kr/ipsi/index.do"
     },
     "충북대": {
-      "attempted": "2026-12-10T19:23+09:00",
-      "state": "입학처 확인 · 편입 공지 경로 재탐색",
-      "admission": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do"
+      "attempted": "2026-12-10T20:03+09:00",
+      "state": "해당 학년도 요강 링크 확인",
+      "admission": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do",
+      "guide": "https://ipsi.chungbuk.ac.kr/kor/transfer/doctrine/view.do",
+      "notice": {
+        "title": "2027학년도 대학 편입학 모집요강 공지",
+        "url": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000021/24659/view.do"
+      }
     },
     "강동대": {
       "attempted": "2026-12-10T19:23+09:00",
