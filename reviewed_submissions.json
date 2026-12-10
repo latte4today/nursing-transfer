@@ -1,5 +1,38 @@
 [
   {
+    "school": "상지대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "1차 일반편입 지원자",
+        "method": "등기우편 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "등기우편은 마감일 소인까지 인정합니다. 서류는 11월 9일 이후 발급분을 제출합니다.",
+        "source": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=15"
+      },
+      {
+        "stage": "1단계 합격자",
+        "method": "원서접수 사이트에 직접 입력",
+        "scheduleKey": "학업계획 입력",
+        "note": "학과 선택 동기와 학업계획을 입력합니다.",
+        "source": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "school": "목포가톨릭대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자",
+        "method": "우편 또는 방문",
+        "scheduleKey": "서류 제출",
+        "note": "목포가톨릭대 입학처에 제출합니다.",
+        "source": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=downLoad&pageID=ipsi0301000000&boardID=IPSI_PYUNIPMOZIP&SEQ=983040&fileDownSEQ=17917"
+      }
+    ]
+  },
+  {
     "school": "한림대",
     "year": 2027,
     "instructions": [

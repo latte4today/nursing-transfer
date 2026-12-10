@@ -594,14 +594,15 @@
       "admission": "https://www.kduniv.ac.kr/iphak/intro.do"
     },
     "상지대": {
-      "attempted": "2026-12-10T19:23+09:00",
+      "attempted": "2026-12-10T19:50+09:00",
       "state": "해당 학년도 요강 링크 확인",
       "admission": "https://www.sangji.ac.kr/go/index.do",
       "board": "https://www.sangji.ac.kr/go/index.do",
       "notice": {
-        "title": "2027학년도 편입학 모집요강 공지 2026.11.27",
-        "url": "https://www.sangji.ac.kr/prog/bbsArticle/BBSMSTR_000000000199/view.do?nttId=B000000317163Fq5pU7f"
-      }
+        "title": "2027학년도 편입학 모집요강",
+        "url": "https://www.sangji.ac.kr/go/sub03_01.do"
+      },
+      "guide": "https://www.sangji.ac.kr/go/sub03_01.do"
     },
     "연세대(미래)": {
       "attempted": "2026-12-10T19:23+09:00",
@@ -874,12 +875,12 @@
       "state": "대학 사이트 확인 · 입학처 경로 재탐색"
     },
     "목포가톨릭대": {
-      "attempted": "2026-12-10T19:23+09:00",
-      "state": "공지 링크 발견 · 공식 원문 재확인 필요",
-      "admission": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
+      "attempted": "2026-12-10T19:50+09:00",
+      "state": "해당 학년도 요강 링크 확인",
+      "admission": "https://www.mcu.ac.kr/ipsi/",
       "board": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
       "guide": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_PYUNIPMOZIP&pageID=ipsi0301000000",
-      "candidateNotice": {
+      "notice": {
         "title": "2027학년도 전기 편입학 모집요강 안내",
         "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0301000000&SEQ=983040&movePage=1&boardID=IPSI_PYUNIPMOZIP"
       }

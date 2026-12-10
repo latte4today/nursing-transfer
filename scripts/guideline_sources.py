@@ -24,6 +24,8 @@ BOARDS = {
 }
 
 GUIDE_PAGES = {
+    '상지대': ('https://www.sangji.ac.kr/go/sub03_01.do',),
+    '목포가톨릭대': ('https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_PYUNIPMOZIP&pageID=ipsi0301000000',),
     '한림대': ('https://admission.hallym.ac.kr/admission/6051/subview.do',),
     '호서대': ('https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D',),
     '남부대': ('https://ipsi.nambu.ac.kr/content/view.do?menuCd=ipsi003003',),

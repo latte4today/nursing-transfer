@@ -1,5 +1,63 @@
 [
   {
+    "school": "상지대",
+    "year": 2027,
+    "seats": 2,
+    "track": "정원 내 일반편입",
+    "source": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=17",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 17,
+    "sourceSection": "전형별 모집인원 → 간호학과",
+    "officialListing": "https://www.sangji.ac.kr/go/sub03_01.do",
+    "evidence": "1차 간호학과 일반편입(3학년) 2명. 학사편입 1명은 별도.",
+    "checked": "2026-12-10",
+    "schoolName": "상지대학교",
+    "campus": "원주",
+    "methods": [
+      "학점",
+      "공인영어",
+      "면접"
+    ],
+    "schedule": {
+      "원서접수": "2026-12-07 09:00 ~ 2026-12-10 16:00",
+      "서류 제출": "2026-12-18 16:00",
+      "1단계 합격": "2027-01-26",
+      "학업계획 입력": "2027-01-27 09:00 ~ 2027-01-28 23:00",
+      "면접": "2027-02-02",
+      "합격자 발표": "2027-02-10 오후 예정",
+      "등록금 납부": "2027-02-10 ~ 2027-02-12 16:00",
+      "충원합격 발표": "2027-02-12 18:00 ~ 2027-02-18 18:00"
+    },
+    "scheduleSource": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=15"
+  },
+  {
+    "school": "목포가톨릭대",
+    "year": 2027,
+    "seats": 9,
+    "track": "정원 내 일반편입",
+    "source": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=downLoad&pageID=ipsi0301000000&boardID=IPSI_PYUNIPMOZIP&SEQ=983040&fileDownSEQ=17917",
+    "sourceType": "대학 공식 모집요강 이미지",
+    "sourcePage": 1,
+    "sourceSection": "모집단위별 전공분야 및 모집인원 → 간호학과",
+    "officialListing": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0301000000&SEQ=983040&movePage=1&boardID=IPSI_PYUNIPMOZIP",
+    "evidence": "간호학과 정원 내 일반편입 9명. 정원 외 학사 2명과 농어촌 2명은 별도.",
+    "checked": "2026-12-10",
+    "schoolName": "목포가톨릭대학교",
+    "campus": "목포",
+    "schedule": {
+      "원서접수": "2027-01-04 ~ 2027-01-08",
+      "서류 제출": "2027-01-12",
+      "면접": "2027-01-19 10:00",
+      "합격자 발표": "2027-01-22 14:00",
+      "등록금 납부": "2027-01-25 ~ 2027-01-26",
+      "충원합격 발표": "2027-01-27, 01-28, 01-29 각 10:00"
+    },
+    "scheduleSource": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=downLoad&pageID=ipsi0301000000&boardID=IPSI_PYUNIPMOZIP&SEQ=983040&fileDownSEQ=17917",
+    "scheduleNotes": {
+      "원서접수": "2027년 일정은 입학처 공지에 첨부된 공식 모집계획의 전형일정표 기준입니다."
+    }
+  },
+  {
     "school": "한림대",
     "year": 2027,
     "seats": 6,
