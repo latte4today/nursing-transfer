@@ -9256,12 +9256,44 @@
       "type": "대학교",
       "hospitalType": "확인 필요",
       "hospital": "",
-      "domain": "smuc.ac.kr",
+      "domain": "smu.ac.kr",
       "logo": "",
-      "noticeUrl": "",
-      "history": {},
-      "methods": [],
-      "methodYear": null,
+      "noticeUrl": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
+      "history": {
+        "2027": {
+          "seats": 3,
+          "status": "공식 확인",
+          "source": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=10",
+          "checked": "2026-12-10",
+          "note": "천안캠퍼스 모집표 간호학과 일반편입 모집인원 3명. 학사 4명과 의료인력 6명은 별도.",
+          "applicants": null,
+          "competition": null,
+          "methods": [
+            "학점",
+            "서류"
+          ],
+          "schedule": {
+            "원서접수": "2026-12-22 10:00 ~ 2026-12-30 18:00",
+            "서류 제출": "2026-12-22 10:00 ~ 2026-12-31 15:00",
+            "합격자 발표": "2027-02-04 10:00",
+            "등록금 납부": "2027-02-05 10:00 ~ 2027-02-10 16:00",
+            "충원합격 발표": "2027-02-11 09:00 ~ 2027-02-18 18:00",
+            "최종 원본 서류": "2027-02-24 17:00 도착 마감"
+          },
+          "scheduleSource": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=11",
+          "track": "정원 내 일반편입",
+          "schoolName": "상명대학교",
+          "campus": "천안",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 10,
+          "officialListing": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&bltn_seq=62521&ctg_cd=pyunip&mode=view"
+        }
+      },
+      "methods": [
+        "학점",
+        "서류"
+      ],
+      "methodYear": 2027,
       "eligibility": "확인 필요",
       "notes": "",
       "rosterAdded": true,
@@ -9281,8 +9313,9 @@
         }
       ],
       "legacyHistory": {},
-      "universityHomepage": "https://www.smuc.ac.kr/",
-      "domainSource": "https://www.data.go.kr/data/15107736/standard.do"
+      "universityHomepage": "https://www.smu.ac.kr/kor/intro/cheonan.do",
+      "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
+      "admissionUrl": "https://admission.smu.ac.kr/_cheonan/"
     },
     {
       "id": "창신대",
@@ -16413,7 +16446,7 @@
       "전주비전대": "새 모집요강 미감지",
       "국립순천대": "새 모집요강 미감지",
       "목포과학대": "새 모집요강 미감지",
-      "경운대": "모집인원 확인 필요",
+      "경운대": "모집인원 확인",
       "신경주대": "새 모집요강 미감지",
       "위덕대": "모집인원 확인 필요",
       "선린대": "새 모집요강 미감지",
@@ -16422,7 +16455,8 @@
       "삼육보건대": "모집인원 확인 필요",
       "공주대": "모집인원 확인 필요",
       "호서대": "공식 요강 확인 · 공지 재점검",
-      "한림대": "모집인원 확인 필요"
+      "한림대": "모집인원 확인 필요",
+      "상명대(천안)": "모집인원 확인 필요"
     }
   },
   "officialGuidelines": {
@@ -16462,7 +16496,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2403",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2405",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -16553,8 +16587,8 @@
       "삼육보건대": {
         "title": "2027학년도 전기편입학 모집요강 안내(선발인원은 추후 공지) 2026.12.08",
         "url": "https://exam.shu.ac.kr/cms/CmnCommonCon/mainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=4&CONFIG_CD=C1461&CONFIG_SEQ=4&SUB_SEQ=1&SITE_NO=4&BOARD_SEQ=1&BBS_SEQ=36330",
-        "status": "모집인원 확인 필요",
-        "attachment": "https://exam.shu.ac.kr/ajaxfile/CmnFileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=1&SITE_NO=4&BBS_SEQ=36330&FILE_SEQ=1"
+        "attachment": "https://exam.shu.ac.kr/ajaxfile/CmnFileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=1&SITE_NO=4&BBS_SEQ=36330&FILE_SEQ=1",
+        "status": "모집인원 확인 필요"
       },
       "가천대": {
         "title": "2027학년도 편입학 모집요강",
@@ -16603,8 +16637,8 @@
       "경운대": {
         "title": "2027학년도 편입학모집요강",
         "url": "https://www.ikw.ac.kr/ipsi/page/2422/1763.tc",
-        "status": "모집인원 확인 필요",
-        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf"
+        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf",
+        "status": "모집인원 확인"
       },
       "위덕대": {
         "title": "공지사항 2026.11.27 2027학년도 전기 편입학 모집요강 …",
@@ -16655,11 +16689,32 @@
         "title": "2027학년도 전기 편입학 모집요강 안내",
         "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0301000000&SEQ=983040&movePage=1&boardID=IPSI_PYUNIPMOZIP",
         "status": "모집인원 확인 필요"
+      },
+      "상명대(천안)": {
+        "title": "2027학년도 편입생 모집요강_천안캠퍼스",
+        "url": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&page=1&skey=&keyword=&mode=view&bltn_seq=62521",
+        "status": "모집인원 확인 필요"
       }
     }
   },
   "documentSubmissions": {
     "2027": {
+      "상명대(천안)": [
+        {
+          "stage": "지원자 공통서류",
+          "method": "원서접수 사이트에 PDF 업로드",
+          "scheduleKey": "서류 제출",
+          "note": "제출서류를 PDF 한 파일로 묶어 50MB 이하로 업로드합니다.",
+          "source": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=11"
+        },
+        {
+          "stage": "최종등록자 원본",
+          "method": "등기우편·택배 또는 방문",
+          "scheduleKey": "최종 원본 서류",
+          "note": "포트폴리오와 전자문서 원본 업로드는 제외됩니다.",
+          "source": "https://admission.smu.ac.kr/bbs/fileview.php?bbsid=chunan_mojib&file_seq=8652#page=11"
+        }
+      ],
       "상지대": [
         {
           "stage": "1차 일반편입 지원자",
@@ -18176,8 +18231,14 @@
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "상명대(천안)": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "공식 사이트 재접속 필요"
+        "attempted": "2026-12-10T19:53+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "admission": "https://admission.smu.ac.kr/_cheonan/",
+        "board": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
+        "notice": {
+          "title": "2027학년도 편입생 모집요강_천안캠퍼스",
+          "url": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&bltn_seq=62521&ctg_cd=pyunip&mode=view"
+        }
       },
       "창신대": {
         "attempted": "2026-12-10T19:23+09:00",

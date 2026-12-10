@@ -3,9 +3,9 @@
   "rosterSource": "https://www.kabone.or.kr/mainbusin/nurse01perform.do",
   "officialRosterReference": "2026-11-23 기준 공식 화면 225개 프로그램. 인증·운영·일반편입 모집 여부는 각각 별도 확인.",
   "candidateCount": 206,
-  "officialCurrentSeatCount": 43,
-  "verifiedSeatRecords": 93,
-  "officialNoticeConfigured": 65,
+  "officialCurrentSeatCount": 44,
+  "verifiedSeatRecords": 94,
+  "officialNoticeConfigured": 66,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
   "nationalCheckCount": 205,
@@ -3865,15 +3865,23 @@
       "name": "상명대학교(천안)",
       "region": "충남",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
-      "verifiedSeatYears": [],
+      "officialNoticeConfigured": true,
+      "verifiedSeatYears": [
+        2027
+      ],
       "referenceYears": [],
       "officialResultCount": 0,
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "공식 사이트 재접속 필요"
+        "attempted": "2026-12-10T19:53+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "admission": "https://admission.smu.ac.kr/_cheonan/",
+        "board": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
+        "notice": {
+          "title": "2027학년도 편입생 모집요강_천안캠퍼스",
+          "url": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&bltn_seq=62521&ctg_cd=pyunip&mode=view"
+        }
       },
       "archived": false
     },
