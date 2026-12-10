@@ -1,5 +1,37 @@
 [
   {
+    "school": "한림대",
+    "year": 2027,
+    "seats": 6,
+    "track": "정원 내 일반편입",
+    "source": "https://admission.hallym.ac.kr/bbs/admission/995/236999/download.do#page=15",
+    "sourceType": "대학 공식 모집요강 PDF",
+    "sourcePage": 15,
+    "sourceSection": "전형별 모집인원 → 간호학과",
+    "officialListing": "https://admission.hallym.ac.kr/admission/6051/subview.do",
+    "evidence": "간호학과 정원 내 일반전형 6명. 정원 외 농어촌학생 1명은 별도.",
+    "checked": "2026-12-10",
+    "schoolName": "한림대학교",
+    "campus": "춘천",
+    "methods": [
+      "학점",
+      "서류",
+      "공인영어",
+      "면접"
+    ],
+    "schedule": {
+      "원서접수": "2026-12-01 09:00 ~ 2026-12-06 17:00",
+      "서류 제출": "2026-12-01 09:00 ~ 2026-12-06 17:00",
+      "추가 서류": "2026-12-07 17:00 도착 마감",
+      "1단계 합격": "2027-01-05 16:00",
+      "면접": "2027-01-08",
+      "합격자 발표": "2027-01-15 16:00",
+      "등록금 납부": "2027-02-04 17:00 ~ 2027-02-06 11:00",
+      "충원합격 발표": "2027-01-16 17:00 (1차), 2027-01-18 13:00 ~ 2027-02-18 18:00 (2차)"
+    },
+    "scheduleSource": "https://admission.hallym.ac.kr/bbs/admission/995/236999/download.do#page=19"
+  },
+  {
     "school": "호서대",
     "year": 2027,
     "seats": 4,

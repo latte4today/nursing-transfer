@@ -614,8 +614,14 @@
       }
     },
     "한림대": {
-      "attempted": "2026-12-10T19:23+09:00",
-      "state": "대학 사이트 확인 · 입학처 경로 재탐색"
+      "attempted": "2026-12-10T19:35+09:00",
+      "state": "해당 학년도 요강 링크 확인",
+      "admission": "https://admission.hallym.ac.kr/",
+      "guide": "https://admission.hallym.ac.kr/admission/6051/subview.do",
+      "notice": {
+        "title": "2027학년도 편입학 모집요강",
+        "url": "https://admission.hallym.ac.kr/admission/6051/subview.do"
+      }
     },
     "강릉영동대": {
       "attempted": "2026-12-10T19:23+09:00",

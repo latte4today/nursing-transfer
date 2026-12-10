@@ -1,5 +1,25 @@
 [
   {
+    "school": "한림대",
+    "year": 2027,
+    "instructions": [
+      {
+        "stage": "지원자 공통서류",
+        "method": "원서접수 사이트에 PDF 업로드",
+        "scheduleKey": "서류 제출",
+        "note": "성적·공인영어·학력 증빙을 PDF 한 파일로 묶어 제출합니다.",
+        "source": "https://admission.hallym.ac.kr/bbs/admission/995/236999/download.do#page=36"
+      },
+      {
+        "stage": "지원자 학업계획서 및 해당자 증빙",
+        "method": "등기우편 또는 방문",
+        "scheduleKey": "추가 서류",
+        "note": "12월 7일 17시 도착 기준입니다.",
+        "source": "https://admission.hallym.ac.kr/bbs/admission/995/236999/download.do#page=51"
+      }
+    ]
+  },
+  {
     "school": "호서대",
     "year": 2027,
     "instructions": [

@@ -24,6 +24,7 @@ BOARDS = {
 }
 
 GUIDE_PAGES = {
+    '한림대': ('https://admission.hallym.ac.kr/admission/6051/subview.do',),
     '호서대': ('https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D',),
     '남부대': ('https://ipsi.nambu.ac.kr/content/view.do?menuCd=ipsi003003',),
     '동아대': ('https://ent.donga.ac.kr/admission/html/transfer/guide.asp',),
