@@ -5188,9 +5188,46 @@
       "domain": "sangji.ac.kr",
       "noticeUrl": "https://www.sangji.ac.kr/go/index.do",
       "logo": "https://www.sangji.ac.kr/images/kor/common/favicon.ico",
-      "history": {},
-      "methods": [],
-      "methodYear": null,
+      "history": {
+        "2027": {
+          "seats": 2,
+          "status": "공식 확인",
+          "source": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=17",
+          "checked": "2026-12-10",
+          "note": "1차 간호학과 일반편입(3학년) 2명. 학사편입 1명은 별도.",
+          "applicants": null,
+          "competition": null,
+          "methods": [
+            "학점",
+            "공인영어",
+            "면접"
+          ],
+          "schedule": {
+            "원서접수": "2026-12-07 09:00 ~ 2026-12-10 16:00",
+            "서류 제출": "2026-12-18 16:00",
+            "1단계 합격": "2027-01-26",
+            "학업계획 입력": "2027-01-27 09:00 ~ 2027-01-28 23:00",
+            "면접": "2027-02-02",
+            "합격자 발표": "2027-02-10 오후 예정",
+            "등록금 납부": "2027-02-10 ~ 2027-02-12 16:00",
+            "충원합격 발표": "2027-02-12 18:00 ~ 2027-02-18 18:00"
+          },
+          "scheduleSource": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=15",
+          "track": "정원 내 일반편입",
+          "schoolName": "상지대학교",
+          "campus": "원주",
+          "sourceType": "대학 공식 모집요강 PDF",
+          "sourcePage": 17,
+          "sourceSection": "전형별 모집인원 → 간호학과",
+          "officialListing": "https://www.sangji.ac.kr/go/sub03_01.do"
+        }
+      },
+      "methods": [
+        "학점",
+        "공인영어",
+        "면접"
+      ],
+      "methodYear": 2027,
       "eligibility": "확인 필요",
       "notes": "",
       "catalogSource": "https://www.kabone.or.kr/mainbusin/nurse01perform.do",
@@ -5219,7 +5256,8 @@
       "universityHomepage": "https://www.sangji.ac.kr/",
       "domainSource": "https://www.data.go.kr/data/15107736/standard.do",
       "logoType": "공식 홈페이지 아이콘",
-      "admissionUrl": "https://www.sangji.ac.kr/go/index.do"
+      "admissionUrl": "https://www.sangji.ac.kr/go/index.do",
+      "guideUrl": "https://www.sangji.ac.kr/go/sub03_01.do"
     },
     {
       "id": "연세대(미래)",
@@ -7396,7 +7434,36 @@
       "domain": "mcu.ac.kr",
       "noticeUrl": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
       "logo": "https://www.mcu.ac.kr/home/mcu/images/1488763933330598.png",
-      "history": {},
+      "history": {
+        "2027": {
+          "seats": 9,
+          "status": "공식 확인",
+          "source": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=downLoad&pageID=ipsi0301000000&boardID=IPSI_PYUNIPMOZIP&SEQ=983040&fileDownSEQ=17917",
+          "checked": "2026-12-10",
+          "note": "간호학과 정원 내 일반편입 9명. 정원 외 학사 2명과 농어촌 2명은 별도.",
+          "applicants": null,
+          "competition": null,
+          "schedule": {
+            "원서접수": "2027-01-04 ~ 2027-01-08",
+            "서류 제출": "2027-01-12",
+            "면접": "2027-01-19 10:00",
+            "합격자 발표": "2027-01-22 14:00",
+            "등록금 납부": "2027-01-25 ~ 2027-01-26",
+            "충원합격 발표": "2027-01-27, 01-28, 01-29 각 10:00"
+          },
+          "scheduleSource": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=downLoad&pageID=ipsi0301000000&boardID=IPSI_PYUNIPMOZIP&SEQ=983040&fileDownSEQ=17917",
+          "scheduleNotes": {
+            "원서접수": "2027년 일정은 입학처 공지에 첨부된 공식 모집계획의 전형일정표 기준입니다."
+          },
+          "track": "정원 내 일반편입",
+          "schoolName": "목포가톨릭대학교",
+          "campus": "목포",
+          "sourceType": "대학 공식 모집요강 이미지",
+          "sourcePage": 1,
+          "sourceSection": "모집단위별 전공분야 및 모집인원 → 간호학과",
+          "officialListing": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0301000000&SEQ=983040&movePage=1&boardID=IPSI_PYUNIPMOZIP"
+        }
+      },
       "methods": [],
       "methodYear": null,
       "eligibility": "확인 필요",
@@ -16238,9 +16305,9 @@
       "광주대": "모집인원 확인 필요",
       "유원대": "입학처 접속 실패",
       "예수대": "모집인원 확인 필요",
-      "목포가톨릭대": "새 모집요강 미감지",
+      "목포가톨릭대": "모집인원 확인 필요",
       "청암대": "입학처 접속 실패",
-      "경남대": "입학처 접속 실패",
+      "경남대": "새 모집요강 미감지",
       "마산대": "새 모집요강 미감지",
       "서울대": "새 모집요강 미감지",
       "광주여대": "모집인원 확인",
@@ -16253,7 +16320,7 @@
       "화성의과학대": "새 모집요강 미감지",
       "경복대": "새 모집요강 미감지",
       "동남보건대": "새 모집요강 미감지",
-      "경성대": "모집인원 확인",
+      "경성대": "모집인원 확인 필요",
       "동아대": "모집인원 확인 필요",
       "경남정보대": "입학처 접속 실패",
       "부산보건대": "새 모집요강 미감지",
@@ -16271,7 +16338,7 @@
       "전주비전대": "새 모집요강 미감지",
       "국립순천대": "새 모집요강 미감지",
       "목포과학대": "새 모집요강 미감지",
-      "경운대": "모집인원 확인",
+      "경운대": "모집인원 확인 필요",
       "신경주대": "새 모집요강 미감지",
       "위덕대": "모집인원 확인 필요",
       "선린대": "새 모집요강 미감지",
@@ -16320,7 +16387,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2400",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2403",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -16411,8 +16478,8 @@
       "삼육보건대": {
         "title": "2027학년도 전기편입학 모집요강 안내(선발인원은 추후 공지) 2026.12.08",
         "url": "https://exam.shu.ac.kr/cms/CmnCommonCon/mainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=4&CONFIG_CD=C1461&CONFIG_SEQ=4&SUB_SEQ=1&SITE_NO=4&BOARD_SEQ=1&BBS_SEQ=36330",
-        "attachment": "https://exam.shu.ac.kr/ajaxfile/CmnFileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=1&SITE_NO=4&BBS_SEQ=36330&FILE_SEQ=1",
-        "status": "모집인원 확인 필요"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://exam.shu.ac.kr/ajaxfile/CmnFileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=1&SITE_NO=4&BBS_SEQ=36330&FILE_SEQ=1"
       },
       "가천대": {
         "title": "2027학년도 편입학 모집요강",
@@ -16422,8 +16489,8 @@
       "경성대": {
         "title": "2027학년도 편입학모집 모집요강",
         "url": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044&mode=view&mgr_seq=13&board_seq=181030",
-        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk=",
-        "status": "모집인원 확인"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk="
       },
       "동아대": {
         "title": "편입학 2027학년도 편입학 모집요강 01",
@@ -16450,6 +16517,7 @@
       "상지대": {
         "title": "2027학년도 편입학 모집요강 공지 2026.11.27",
         "url": "https://www.sangji.ac.kr/prog/bbsArticle/BBSMSTR_000000000199/view.do?nttId=B000000317163Fq5pU7f",
+        "reference": "https://www.sangji.ac.kr/go/sub03_01.do",
         "status": "모집인원 확인 필요"
       },
       "예수대": {
@@ -16460,8 +16528,8 @@
       "경운대": {
         "title": "2027학년도 편입학모집요강",
         "url": "https://www.ikw.ac.kr/ipsi/page/2422/1763.tc",
-        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf",
-        "status": "모집인원 확인"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf"
       },
       "위덕대": {
         "title": "공지사항 2026.11.27 2027학년도 전기 편입학 모집요강 …",
@@ -16507,11 +16575,41 @@
         "title": "2027학년도 편입학 모집요강",
         "url": "https://admission.hallym.ac.kr/admission/6051/subview.do",
         "status": "모집인원 확인 필요"
+      },
+      "목포가톨릭대": {
+        "title": "2027학년도 전기 편입학 모집요강 안내",
+        "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0301000000&SEQ=983040&movePage=1&boardID=IPSI_PYUNIPMOZIP",
+        "status": "모집인원 확인 필요"
       }
     }
   },
   "documentSubmissions": {
     "2027": {
+      "상지대": [
+        {
+          "stage": "1차 일반편입 지원자",
+          "method": "등기우편 또는 방문",
+          "scheduleKey": "서류 제출",
+          "note": "등기우편은 마감일 소인까지 인정합니다. 서류는 11월 9일 이후 발급분을 제출합니다.",
+          "source": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=15"
+        },
+        {
+          "stage": "1단계 합격자",
+          "method": "원서접수 사이트에 직접 입력",
+          "scheduleKey": "학업계획 입력",
+          "note": "학과 선택 동기와 학업계획을 입력합니다.",
+          "source": "https://www.sangji.ac.kr/thumbnail/pdf/CMS_202611270344451881.pdf#page=15"
+        }
+      ],
+      "목포가톨릭대": [
+        {
+          "stage": "지원자",
+          "method": "우편 또는 방문",
+          "scheduleKey": "서류 제출",
+          "note": "목포가톨릭대 입학처에 제출합니다.",
+          "source": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=downLoad&pageID=ipsi0301000000&boardID=IPSI_PYUNIPMOZIP&SEQ=983040&fileDownSEQ=17917"
+        }
+      ],
       "한림대": [
         {
           "stage": "지원자 공통서류",
@@ -17470,14 +17568,15 @@
         "admission": "https://www.kduniv.ac.kr/iphak/intro.do"
       },
       "상지대": {
-        "attempted": "2026-12-10T19:23+09:00",
+        "attempted": "2026-12-10T19:50+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.sangji.ac.kr/go/index.do",
         "board": "https://www.sangji.ac.kr/go/index.do",
         "notice": {
-          "title": "2027학년도 편입학 모집요강 공지 2026.11.27",
-          "url": "https://www.sangji.ac.kr/prog/bbsArticle/BBSMSTR_000000000199/view.do?nttId=B000000317163Fq5pU7f"
-        }
+          "title": "2027학년도 편입학 모집요강",
+          "url": "https://www.sangji.ac.kr/go/sub03_01.do"
+        },
+        "guide": "https://www.sangji.ac.kr/go/sub03_01.do"
       },
       "연세대(미래)": {
         "attempted": "2026-12-10T19:23+09:00",
@@ -17750,12 +17849,12 @@
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "목포가톨릭대": {
-        "attempted": "2026-12-10T19:23+09:00",
-        "state": "공지 링크 발견 · 공식 원문 재확인 필요",
-        "admission": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
+        "attempted": "2026-12-10T19:50+09:00",
+        "state": "해당 학년도 요강 링크 확인",
+        "admission": "https://www.mcu.ac.kr/ipsi/",
         "board": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
         "guide": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_PYUNIPMOZIP&pageID=ipsi0301000000",
-        "candidateNotice": {
+        "notice": {
           "title": "2027학년도 전기 편입학 모집요강 안내",
           "url": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?action=view&pageID=ipsi0301000000&SEQ=983040&movePage=1&boardID=IPSI_PYUNIPMOZIP"
         }
