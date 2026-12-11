@@ -17782,7 +17782,7 @@
       "화성의과학대": "새 모집요강 미감지",
       "경복대": "새 모집요강 미감지",
       "동남보건대": "새 모집요강 미감지",
-      "경성대": "모집인원 확인",
+      "경성대": "모집인원 확인 필요",
       "동아대": "모집인원 확인 필요",
       "경남정보대": "입학처 접속 실패",
       "부산보건대": "새 모집요강 미감지",
@@ -17854,7 +17854,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2560",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2571",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -17956,8 +17956,8 @@
       "경성대": {
         "title": "2027학년도 편입학모집 모집요강",
         "url": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044&mode=view&mgr_seq=13&board_seq=181030",
-        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk=",
-        "status": "모집인원 확인"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk="
       },
       "동아대": {
         "title": "편입학 2027학년도 편입학 모집요강 01",
