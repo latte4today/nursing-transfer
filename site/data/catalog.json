@@ -17188,7 +17188,7 @@
   },
   "scheduleMonitor": {
     "2027": {
-      "호남대": "공식 일정 확인",
+      "호남대": "공식 페이지 대조 실패",
       "아주대": "공식 일정 확인",
       "전주대": "공식 일정 확인"
     }
@@ -17302,7 +17302,7 @@
       "차의과학대": "모집인원 확인 필요",
       "가천대": "모집인원 확인 필요",
       "대구가톨릭대": "모집인원 확인",
-      "호남대": "모집인원 확인 필요",
+      "호남대": "입학처 접속 실패",
       "연세대(미래)": "모집인원 확인 필요",
       "건국대(글로컬)": "모집인원 확인 필요",
       "단국대(천안)": "모집인원 확인 필요",
@@ -17312,7 +17312,7 @@
       "동명대": "모집인원 확인 필요",
       "광주대": "모집인원 확인 필요",
       "유원대": "입학처 접속 실패",
-      "예수대": "모집인원 확인 필요",
+      "예수대": "모집인원 확인",
       "목포가톨릭대": "모집인원 확인 필요",
       "청암대": "입학처 접속 실패",
       "경남대": "새 모집요강 미감지",
@@ -17328,7 +17328,7 @@
       "화성의과학대": "새 모집요강 미감지",
       "경복대": "새 모집요강 미감지",
       "동남보건대": "새 모집요강 미감지",
-      "경성대": "모집인원 확인 필요",
+      "경성대": "모집인원 확인",
       "동아대": "모집인원 확인 필요",
       "경남정보대": "입학처 접속 실패",
       "부산보건대": "새 모집요강 미감지",
@@ -17400,7 +17400,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2461",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2512",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -17439,8 +17439,8 @@
       "단국대(천안)": {
         "title": "2027학년도 편입학 모집요강",
         "url": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&camp_type=&ctg_cd=05&page=1&skey=&keyword=&mode=view&bltn_seq=52837",
-        "attachment": "https://ipsi.dankook.ac.kr/bbs/filedown.php?bbsid=juk_info&file_seq=6966",
-        "status": "모집인원 확인 필요"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://ipsi.dankook.ac.kr/bbs/filedown.php?bbsid=juk_info&file_seq=6966"
       },
       "전주대": {
         "title": "2027학년도 편입 모집요강 공지",
@@ -17491,8 +17491,8 @@
       "삼육보건대": {
         "title": "2027학년도 전기편입학 모집요강 안내(선발인원은 추후 공지) 2026.12.08",
         "url": "https://exam.shu.ac.kr/cms/CmnCommonCon/mainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=4&CONFIG_CD=C1461&CONFIG_SEQ=4&SUB_SEQ=1&SITE_NO=4&BOARD_SEQ=1&BBS_SEQ=36330",
-        "attachment": "https://exam.shu.ac.kr/ajaxfile/CmnFileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=1&SITE_NO=4&BBS_SEQ=36330&FILE_SEQ=1",
-        "status": "모집인원 확인 필요"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://exam.shu.ac.kr/ajaxfile/CmnFileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=1&SITE_NO=4&BBS_SEQ=36330&FILE_SEQ=1"
       },
       "가천대": {
         "title": "2027학년도 편입학 모집요강",
@@ -17502,8 +17502,8 @@
       "경성대": {
         "title": "2027학년도 편입학모집 모집요강",
         "url": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044&mode=view&mgr_seq=13&board_seq=181030",
-        "status": "모집인원 확인 필요",
-        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk="
+        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk=",
+        "status": "모집인원 확인"
       },
       "동아대": {
         "title": "편입학 2027학년도 편입학 모집요강 01",
@@ -17536,7 +17536,8 @@
       "예수대": {
         "title": "2027학년도 예수대학교 전기 편입학 모집요강 안내",
         "url": "https://jesus.ac.kr/enter/?menu=190&mode=view&no=697",
-        "status": "모집인원 확인 필요"
+        "attachment": "https://jesus.ac.kr/enter/filedown.php?menu=190&no=12960",
+        "status": "모집인원 확인"
       },
       "경운대": {
         "title": "2027학년도 편입학모집요강",
