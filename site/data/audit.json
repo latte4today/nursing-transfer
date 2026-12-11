@@ -5,7 +5,7 @@
   "candidateCount": 206,
   "officialCurrentSeatCount": 48,
   "verifiedSeatRecords": 98,
-  "officialNoticeConfigured": 70,
+  "officialNoticeConfigured": 71,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
   "nationalCheckCount": 205,
@@ -413,9 +413,10 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-10T20:03+09:00",
-        "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://ipsi.suwon.ac.kr/",
+        "attempted": "2026-12-11T09:38+09:00",
+        "state": "편입 공지 확인 · 새 요강 미감지",
+        "admission": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
+        "board": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
         "guide": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
         "notice": {
           "title": "2027학년도 편입생모집 원서접수 안내",
@@ -886,8 +887,9 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-10T20:03+09:00",
-        "state": "해당 학년도 요강 링크 확인",
+        "attempted": "2026-12-11T09:38+09:00",
+        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "admission": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=210",
         "guide": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
         "notice": {
           "title": "2027학년도 편입학 모집요강",
@@ -1520,7 +1522,7 @@
       "name": "충남대",
       "region": "대전",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
+      "officialNoticeConfigured": true,
       "verifiedSeatYears": [
         2027
       ],
@@ -1529,13 +1531,15 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-10T20:03+09:00",
+        "attempted": "2026-12-11T09:38+09:00",
         "state": "해당 학년도 요강 링크 확인",
-        "guide": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html",
+        "admission": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html",
+        "board": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&post_dvs_cd=03&site_dvs_cd=uadm&menu_dvs_cd=0301",
         "notice": {
           "title": "2027학년도 편입학전형 모집요강 공지",
-          "url": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0301&mode=V&no=2027940&post_dvs_cd=03&site_dvs_cd=uadm"
-        }
+          "url": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2027940&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0301&skey=&sval=&site_dvs=&post_dvs_cd=03&GotoPage="
+        },
+        "guide": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html"
       },
       "archived": false
     },
@@ -2340,8 +2344,8 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-10T20:03+09:00",
-        "state": "해당 학년도 요강 링크 확인",
+        "attempted": "2026-12-11T09:38+09:00",
+        "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do",
         "guide": "https://ipsi.chungbuk.ac.kr/kor/transfer/doctrine/view.do",
         "notice": {

@@ -2698,7 +2698,8 @@
         "type": "대학병원·의료원",
         "name": "인하대병원"
       },
-      "guideUrl": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620"
+      "guideUrl": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
+      "admissionUrl": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=210"
     },
     {
       "id": "경인여대",
@@ -3974,7 +3975,7 @@
       "hospitalType": "확인 필요",
       "hospital": "",
       "domain": "cnu.ac.kr",
-      "noticeUrl": "",
+      "noticeUrl": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&post_dvs_cd=03&site_dvs_cd=uadm&menu_dvs_cd=0301",
       "logo": "",
       "history": {
         "2027": {
@@ -4027,7 +4028,8 @@
         "type": "대학병원·의료원",
         "name": "충남대학교병원"
       },
-      "guideUrl": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html"
+      "guideUrl": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html",
+      "admissionUrl": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html"
     },
     {
       "id": "한남대",
@@ -17091,11 +17093,11 @@
       "예수대": "모집인원 확인 필요",
       "목포가톨릭대": "모집인원 확인 필요",
       "청암대": "입학처 접속 실패",
-      "경남대": "입학처 접속 실패",
+      "경남대": "새 모집요강 미감지",
       "마산대": "새 모집요강 미감지",
       "서울대": "새 모집요강 미감지",
       "광주여대": "모집인원 확인",
-      "가톨릭관동대": "입학처 접속 실패",
+      "가톨릭관동대": "모집인원 확인",
       "국립군산대": "모집인원 확인 필요",
       "경상국립대": "모집인원 확인",
       "경북대": "모집인원 확인 필요",
@@ -17112,7 +17114,7 @@
       "우송대": "모집인원 확인",
       "남부대": "모집인원 확인 필요",
       "전남대": "모집인원 확인",
-      "광주보건대": "새 모집요강 미감지",
+      "광주보건대": "입학처 접속 실패",
       "상지대": "모집인원 확인 필요",
       "중원대": "새 모집요강 미감지",
       "청주대": "새 모집요강 미감지",
@@ -17122,7 +17124,7 @@
       "전주비전대": "새 모집요강 미감지",
       "국립순천대": "새 모집요강 미감지",
       "목포과학대": "새 모집요강 미감지",
-      "경운대": "모집인원 확인 필요",
+      "경운대": "모집인원 확인",
       "신경주대": "새 모집요강 미감지",
       "위덕대": "모집인원 확인 필요",
       "선린대": "새 모집요강 미감지",
@@ -17135,7 +17137,7 @@
       "상명대(천안)": "모집인원 확인 필요",
       "수원대": "새 모집요강 미감지",
       "인하대": "모집인원 확인 필요",
-      "충남대": "모집인원 확인",
+      "충남대": "모집인원 확인 필요",
       "충북대": "모집인원 확인 필요"
     }
   },
@@ -17176,7 +17178,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2454",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2461",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -17317,8 +17319,8 @@
       "경운대": {
         "title": "2027학년도 편입학모집요강",
         "url": "https://www.ikw.ac.kr/ipsi/page/2422/1763.tc",
-        "status": "모집인원 확인 필요",
-        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf"
+        "attachment": "https://www.ikw.ac.kr/resources/templates/ipsi/assets/file/transfer_2027.pdf",
+        "status": "모집인원 확인"
       },
       "위덕대": {
         "title": "공지사항 2026.11.27 2027학년도 전기 편입학 모집요강 …",
@@ -17386,10 +17388,9 @@
         "status": "모집인원 확인 필요"
       },
       "충남대": {
-        "title": "2027학년도 편입학전형 모집요강 공지",
-        "url": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0301&mode=V&no=2027940&post_dvs_cd=03&site_dvs_cd=uadm",
-        "attachment": "https://ipsi.cnu.ac.kr/_prog/_board/common/download.php?code=notice_faculty&ntt_no=2027940&atch_no=1",
-        "status": "모집인원 확인"
+        "title": "2027학년도 편입학전형 모집요강 서식(한글파일) 안내",
+        "url": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2027963&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0301&skey=&sval=&site_dvs=&post_dvs_cd=03&GotoPage=",
+        "status": "모집인원 확인 필요"
       },
       "충북대": {
         "title": "2027학년도 대학 편입학 모집요강 공지",
@@ -17967,9 +17968,10 @@
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "수원대": {
-        "attempted": "2026-12-10T20:03+09:00",
-        "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://ipsi.suwon.ac.kr/",
+        "attempted": "2026-12-11T09:38+09:00",
+        "state": "편입 공지 확인 · 새 요강 미감지",
+        "admission": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
+        "board": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
         "guide": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
         "notice": {
           "title": "2027학년도 편입생모집 원서접수 안내",
@@ -18109,8 +18111,9 @@
         }
       },
       "인하대": {
-        "attempted": "2026-12-10T20:03+09:00",
-        "state": "해당 학년도 요강 링크 확인",
+        "attempted": "2026-12-11T09:38+09:00",
+        "state": "입학처 확인 · 편입 공지 경로 재탐색",
+        "admission": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=210",
         "guide": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
         "notice": {
           "title": "2027학년도 편입학 모집요강",
@@ -18303,13 +18306,15 @@
         }
       },
       "충남대": {
-        "attempted": "2026-12-10T20:03+09:00",
+        "attempted": "2026-12-11T09:38+09:00",
         "state": "해당 학년도 요강 링크 확인",
-        "guide": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html",
+        "admission": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html",
+        "board": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&post_dvs_cd=03&site_dvs_cd=uadm&menu_dvs_cd=0301",
         "notice": {
           "title": "2027학년도 편입학전형 모집요강 공지",
-          "url": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0301&mode=V&no=2027940&post_dvs_cd=03&site_dvs_cd=uadm"
-        }
+          "url": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2027940&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0301&skey=&sval=&site_dvs=&post_dvs_cd=03&GotoPage="
+        },
+        "guide": "https://ipsi.cnu.ac.kr/html/uadm/sub03/sub03_0303.html"
       },
       "한남대": {
         "attempted": "2026-12-11T07:55+09:00",
@@ -18544,8 +18549,8 @@
         "board": "https://www.cju.ac.kr/ipsi/index.do"
       },
       "충북대": {
-        "attempted": "2026-12-10T20:03+09:00",
-        "state": "해당 학년도 요강 링크 확인",
+        "attempted": "2026-12-11T09:38+09:00",
+        "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do",
         "guide": "https://ipsi.chungbuk.ac.kr/kor/transfer/doctrine/view.do",
         "notice": {
