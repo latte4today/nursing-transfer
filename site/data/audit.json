@@ -5,7 +5,7 @@
   "candidateCount": 206,
   "officialCurrentSeatCount": 48,
   "verifiedSeatRecords": 98,
-  "officialNoticeConfigured": 71,
+  "officialNoticeConfigured": 72,
   "officialResultSchools": 1,
   "officialLogoSchools": 1,
   "nationalCheckCount": 205,
@@ -26,7 +26,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.catholic.ac.kr/submenu.do?menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D",
         "board": "https://ipsi.catholic.ac.kr/submenu.do?menuurl=shTyaGgSAy79vI5n2yB%2FhA%3D%3D",
@@ -54,7 +54,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -74,7 +74,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://iphak.khu.ac.kr/submenu.do?menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D",
         "board": "https://iphak.khu.ac.kr/submenu.do?menuurl=cRn%2FaEwx6apTQh9HEMyZTw%3D%3D",
@@ -100,7 +100,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://oku.korea.ac.kr/oku/index.do",
         "board": "https://oku.korea.ac.kr/oku/index.do",
@@ -125,7 +125,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.syu.ac.kr/2016_syu/main/main.asp",
         "board": "https://ipsi.syu.ac.kr/2016_syu/main/main.asp",
@@ -148,7 +148,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.snu.ac.kr/transfer/notice?sc=y"
       },
@@ -166,10 +166,14 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
-        "state": "해당 학년도 요강 링크 확인",
+        "attempted": "2026-12-12T17:56+09:00",
+        "state": "공지 링크 발견 · 공식 원문 재확인 필요",
         "admission": "https://ipsi.sungshin.ac.kr/main/",
         "board": "https://ipsi.sungshin.ac.kr/main/",
+        "candidateNotice": {
+          "title": "2027학년도 편입모집요강",
+          "url": "https://ipsi.sungshin.ac.kr/guide/recruit.htm?ctg_cd=transfer"
+        },
         "notice": {
           "title": "2027학년도 편입모집요강",
           "url": "https://ipsi.sungshin.ac.kr/guide/recruit.htm?ctg_cd=transfer"
@@ -195,7 +199,7 @@
       "hospitalStatus": "대학병원·의료원",
       "officialLogo": true,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/notice.asp",
         "board": "https://admission.yonsei.ac.kr/seoul/admission/html/transfer/notice.asp"
@@ -221,7 +225,7 @@
       "hospitalStatus": "대학병원·의료원",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
         "board": "https://admission.ewha.ac.kr/admission/html/transfer/notice.asp",
@@ -247,7 +251,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.cau.ac.kr/submenu.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D",
         "board": "https://admission.cau.ac.kr/submenu.do?menuurl=%2BSEb%2B8ZxT2JhjxbjGeo8mw%3D%3D",
@@ -272,7 +276,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.bible.ac.kr/help/notice.aspx",
         "board": "https://ipsi.bible.ac.kr/help/notice.aspx"
@@ -293,12 +297,12 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://go.hanyang.ac.kr/web/notice/notice_list.do?m_type=PYEONIP",
         "board": "https://go.hanyang.ac.kr/web/notice/notice_list.do?m_type=PYEONIP",
         "notice": {
-          "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2559",
+          "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 2641",
           "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1"
         }
       },
@@ -316,7 +320,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -333,7 +337,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "admission": "https://exam.shu.ac.kr/index.do",
         "notice": {
@@ -355,7 +359,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.snjc.ac.kr/"
       },
@@ -373,7 +377,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -390,7 +394,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -409,7 +413,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
         "board": "https://ipsi.suwon.ac.kr/board/notice?cate=%ED%8E%B8%EC%9E%85%ED%95%99&nPage=1",
@@ -433,7 +437,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.shinhan.ac.kr/"
       },
@@ -454,7 +458,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.iajou.ac.kr/notice/?m_type=PYEONIP",
         "board": "https://www.iajou.ac.kr/notice/?m_type=PYEONIP",
@@ -477,7 +481,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.eulji.ac.kr/"
       },
@@ -495,7 +499,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.eulji.ac.kr/"
       },
@@ -516,7 +520,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.cha.ac.kr/",
         "board": "https://admission.cha.ac.kr/",
@@ -539,7 +543,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -556,7 +560,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.hsmu.ac.kr/admission/main/index.do",
         "board": "https://www.hsmu.ac.kr/admission/main/index.do"
@@ -575,7 +579,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://iphak.kyungmin.ac.kr/"
       },
@@ -593,7 +597,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://kbu.ac.kr/efms/CMS/Board/Board.do?mCode=MN045",
         "board": "https://kbu.ac.kr/efms/CMS/Board/Board.do?mCode=MN045"
@@ -612,7 +616,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -631,7 +635,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.dongnam.ac.kr/ipsi/1576/subview.do",
         "board": "https://ipsi.dongnam.ac.kr/ipsi/1576/subview.do"
@@ -650,7 +654,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -667,7 +671,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -684,7 +688,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.bc.ac.kr/ipsi/intro.do"
       },
@@ -702,7 +706,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://igapa.seoyeong.ac.kr/pjipsi/main.do"
       },
@@ -720,7 +724,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.seojeong.ac.kr/iphak/index.do"
       },
@@ -738,7 +742,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -755,7 +759,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -772,7 +776,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://iphak.ansan.ac.kr/iphak"
       },
@@ -790,7 +794,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.yit.ac.kr/ipsi/index.do"
       },
@@ -808,7 +812,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -832,7 +836,7 @@
       "hospitalStatus": "동일재단·관계",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "board": "https://admission.gachon.ac.kr/admission/html/transfer/notice.asp",
         "admission": "https://admission.gachon.ac.kr",
@@ -858,7 +862,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
         "board": "https://admission.iccu.ac.kr/bbs/board.php?bo_table=notice&sca=%ED%8E%B8%EC%9E%85%ED%95%99",
@@ -883,7 +887,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=210",
         "guide": "https://admission.inha.ac.kr/cms/FR_CON/index.do?MENU_ID=620",
@@ -908,7 +912,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -925,7 +929,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://apply.jeiu.ac.kr:4443/apply/"
       },
@@ -945,7 +949,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044",
         "board": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044",
@@ -968,7 +972,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -985,7 +989,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1004,7 +1008,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.tu.ac.kr/iphak/sub02_03.do?mode=list&srCategoryId=26&srSearchVal=&articleLimit=10",
         "board": "https://www.tu.ac.kr/iphak/sub02_03.do?mode=list&srCategoryId=26&srSearchVal=&articleLimit=10",
@@ -1027,7 +1031,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.dongseo.ac.kr/"
       },
@@ -1048,7 +1052,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ent.donga.ac.kr/admission/html/transfer/notice.asp",
         "board": "https://ent.donga.ac.kr/admission/html/transfer/notice.asp",
@@ -1071,7 +1075,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.deu.ac.kr/"
       },
@@ -1089,7 +1093,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.cup.ac.kr/entrance/home/front/conts/103002005000000.do"
       },
@@ -1107,7 +1111,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.silla.ac.kr/"
       },
@@ -1125,7 +1129,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1142,7 +1146,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1159,7 +1163,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.daedong.ac.kr/ipsi/Main.do"
       },
@@ -1177,7 +1181,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.dit.ac.kr/ipsi/"
       },
@@ -1195,7 +1199,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.bist.ac.kr/"
       },
@@ -1213,7 +1217,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1230,7 +1234,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.bhu.ac.kr/ipsi/board/2",
         "board": "https://ipsi.bhu.ac.kr/ipsi/board/2"
@@ -1251,7 +1255,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi1.knu.ac.kr/notice/?r=GCgVAF0VXCI4KGImIDQ",
         "board": "https://ipsi1.knu.ac.kr/notice/?r=GCgVAF0VXCI4KGImIDQ",
@@ -1274,7 +1278,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1294,7 +1298,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ibsi.cu.ac.kr/kor/bbs/BBSMSTR_000000000072/lst.do",
         "board": "https://ibsi.cu.ac.kr/kor/bbs/BBSMSTR_000000000072/lst.do",
@@ -1319,7 +1323,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.daegu.ac.kr/kor/article/ATCL4?pageIndex=1",
         "board": "https://ipsi.daegu.ac.kr/kor/article/ATCL4?pageIndex=1",
@@ -1343,7 +1347,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1360,7 +1364,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.tsu.ac.kr/"
       },
@@ -1378,7 +1382,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1395,7 +1399,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1412,7 +1416,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1429,7 +1433,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1439,16 +1443,17 @@
       "name": "건양대",
       "region": "대전",
       "catalogStatus": "인증 명단 일치 · 기준일 유효",
-      "officialNoticeConfigured": false,
+      "officialNoticeConfigured": true,
       "verifiedSeatYears": [],
       "referenceYears": [],
       "officialResultCount": 0,
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
-        "state": "입학처 확인 · 편입 공지 경로 재탐색",
-        "admission": "https://www.konyang.ac.kr/kor/sub02_01.do"
+        "attempted": "2026-12-12T17:56+09:00",
+        "state": "편입 공지 확인 · 새 요강 미감지",
+        "admission": "https://www.konyang.ac.kr/kor/sub02_01.do",
+        "board": "https://ipsi.konyang.ac.kr/cop/bbs/BBSMSTR_000000000615/selectBoardList.do"
       },
       "archived": false
     },
@@ -1464,7 +1469,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.dju.ac.kr/"
       },
@@ -1482,7 +1487,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.pcu.ac.kr/kor/contents/22"
       },
@@ -1502,7 +1507,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ent.wsu.ac.kr/main/index.jsp",
         "board": "https://ent.wsu.ac.kr/main/index.jsp",
@@ -1527,7 +1532,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&post_dvs_cd=03&site_dvs_cd=uadm&menu_dvs_cd=0301",
         "board": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&post_dvs_cd=03&site_dvs_cd=uadm&menu_dvs_cd=0301",
@@ -1551,7 +1556,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1568,7 +1573,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "admission": "https://ipsi.dst.ac.kr/ipsi/Main.do"
       },
@@ -1586,7 +1591,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "admission": "https://ipsi.hit.ac.kr/consult/applicant"
       },
@@ -1604,7 +1609,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ent.wsi.ac.kr/main/index.jsp"
       },
@@ -1625,14 +1630,14 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
-        "admission": "https://iphak.ulsan.ac.kr/main/25",
-        "board": "https://iphak.ulsan.ac.kr/main/25",
+        "admission": "https://iphak.ulsan.ac.kr/main/18",
         "notice": {
-          "title": "2027학년도 편입학 모집요강",
-          "url": "https://iphak.ulsan.ac.kr/main/25?action=view&no=17211"
-        }
+          "title": "편입학 2027학년도 편입학 편입학 모집요강 확인하기",
+          "url": "https://iphak.ulsan.ac.kr/main/18"
+        },
+        "board": "https://iphak.ulsan.ac.kr/main/25"
       },
       "archived": false
     },
@@ -1648,7 +1653,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.uc.ac.kr/ipsi/Main.do"
       },
@@ -1666,7 +1671,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1685,7 +1690,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://iphak.gwangju.ac.kr/?d=transfer02&src_category=12",
         "board": "https://iphak.gwangju.ac.kr/?d=transfer02&src_category=12",
@@ -1710,7 +1715,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.kwu.ac.kr/mod/board/list.do?MID=IPSI_B06010101",
         "board": "https://ipsi.kwu.ac.kr/mod/board/list.do?MID=IPSI_B06010101",
@@ -1735,7 +1740,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.nambu.ac.kr/ipsi/index.do",
         "board": "https://ipsi.nambu.ac.kr/ipsi/index.do",
@@ -1758,7 +1763,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "admission": "https://iphak.songwon.ac.kr/"
       },
@@ -1779,7 +1784,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "board": "https://www.jnu.ac.kr/jnumain.aspx",
         "admission": "https://www.jnu.ac.kr/MainAdmission/Adm_University/Adm_Uni01"
@@ -1798,7 +1803,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1822,7 +1827,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1839,7 +1844,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1856,7 +1861,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ccn.ac.kr/Admission/"
       },
@@ -1874,7 +1879,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -1891,7 +1896,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1908,7 +1913,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1928,7 +1933,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.cku.ac.kr/iphak/index.do",
         "board": "https://www.cku.ac.kr/iphak/index.do"
@@ -1949,7 +1954,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1966,7 +1971,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -1983,7 +1988,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2000,7 +2005,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.kduniv.ac.kr/iphak/intro.do"
       },
@@ -2020,7 +2025,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.sangji.ac.kr/go/index.do",
         "board": "https://www.sangji.ac.kr/go/index.do",
@@ -2047,7 +2052,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/notice.asp",
         "board": "https://admission.yonsei.ac.kr/mirae/admission/html/transfer/notice.asp",
@@ -2072,7 +2077,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.hallym.ac.kr/admission/6057/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYWRtaXNzaW9uJTJGOTU3JTJGYXJ0Y2xMaXN0LmRvJTNGZmluZENsU2VxJTNEMzA0JTI2ZmluZE9wbndyZCUzRCUyNmZpbmRUeXBlJTNEc2olMjZmaW5kV29yZCUzRCUyNg%3D%3D",
         "board": "https://www.hallym.ac.kr/admission/6057/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYWRtaXNzaW9uJTJGOTU3JTJGYXJ0Y2xMaXN0LmRvJTNGZmluZENsU2VxJTNEMzA0JTI2ZmluZE9wbndyZCUzRCUyNmZpbmRUeXBlJTNEc2olMjZmaW5kV29yZCUzRCUyNg%3D%3D",
@@ -2096,7 +2101,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2113,7 +2118,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2130,7 +2135,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2147,7 +2152,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2164,7 +2169,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2181,7 +2186,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -2202,7 +2207,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://enter.kku.ac.kr/notice/?m_type=PYEONIP",
         "board": "https://enter.kku.ac.kr/notice/?m_type=PYEONIP",
@@ -2225,7 +2230,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색",
         "admission": "https://www.ut.ac.kr/ipsi.do"
       },
@@ -2243,7 +2248,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2260,7 +2265,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -2277,7 +2282,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "board": "https://www.u1.ac.kr/ipsi/main.do",
         "admission": "https://www.u1.ac.kr/ipsi/main.do"
@@ -2296,7 +2301,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.jwu.ac.kr/boards/admission-guidelines",
         "board": "https://ipsi.jwu.ac.kr/boards/admission-guidelines"
@@ -2315,7 +2320,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.cju.ac.kr/ipsi/index.do",
         "board": "https://www.cju.ac.kr/ipsi/index.do"
@@ -2336,7 +2341,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000021/lst.do",
         "guide": "https://ipsi.chungbuk.ac.kr/kor/transfer/doctrine/view.do",
@@ -2359,7 +2364,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -2376,7 +2381,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.daewon.ac.kr/mbs/ipsi/"
       },
@@ -2394,7 +2399,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2411,7 +2416,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.ok.ac.kr/ipsi/index.do"
       },
@@ -2432,7 +2437,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공지 링크 발견 · 공식 원문 재확인 필요",
         "admission": "https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077",
         "board": "https://ipsi.kongju.ac.kr/kor/59/pdfViewer/CAT077",
@@ -2460,7 +2465,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "board": "https://ipsi.kornu.ac.kr/ipsi/3158/subview.do",
         "admission": "https://ipsi.kornu.ac.kr/ipsi/3158/subview.do"
@@ -2479,7 +2484,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2499,7 +2504,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&ctg_cd=05&mode=list&page=1",
         "board": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&ctg_cd=05&mode=list&page=1",
@@ -2522,7 +2527,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2539,7 +2544,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2556,7 +2561,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2573,7 +2578,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.joongbu.ac.kr/index.es?sid=a6",
         "board": "https://www.joongbu.ac.kr/index.es?sid=a6"
@@ -2592,7 +2597,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://enter.chungwoon.ac.kr/enter/selectBbsNttList.do?bbsNo=11&key=140",
         "board": "https://enter.chungwoon.ac.kr/enter/selectBbsNttList.do?bbsNo=11&key=140"
@@ -2611,7 +2616,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2630,7 +2635,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ipsi.hoseo.ac.kr/submenu.do?menuurl=hB8GYKGYSI7BBlNJFDXa%2BQ%3D%3D",
         "notice": {
@@ -2653,7 +2658,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2670,7 +2675,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2687,7 +2692,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2706,7 +2711,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.kunsan.ac.kr/iphak/board/list.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&contentsSid=5067&cpath=%2Fiphak",
         "board": "https://www.kunsan.ac.kr/iphak/board/list.kunsan?boardId=BBS_0000779&menuCd=DOM_000001214005000000&contentsSid=5067&cpath=%2Fiphak",
@@ -2729,7 +2734,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -2746,7 +2751,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.wku.ac.kr/submenu.do?menuurl=2YmZUZGvsmKEoKRLPZRjqw%3D%3D&"
       },
@@ -2766,7 +2771,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://jesus.ac.kr/enter/?menu=190",
         "board": "https://jesus.ac.kr/enter/?menu=190",
@@ -2789,7 +2794,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2811,7 +2816,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.jj.ac.kr/iphak/assistant/notice.do",
         "board": "https://www.jj.ac.kr/iphak/assistant/notice.do",
@@ -2834,7 +2839,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.hanil.ac.kr/portal/ipsi/main/main.do"
       },
@@ -2852,7 +2857,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2869,7 +2874,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.kcn.ac.kr/index.do"
       },
@@ -2887,7 +2892,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -2904,7 +2909,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.jbsc.ac.kr/portal/ipsi/bbs/list.do?menuId=M0147000100000000"
       },
@@ -2922,7 +2927,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://iphak.jvision.ac.kr/main/",
         "board": "https://iphak.jvision.ac.kr/main/"
@@ -2941,7 +2946,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.mokpo.ac.kr/"
       },
@@ -2959,7 +2964,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.scnu.ac.kr/iphak/na/ntt/selectNttList.do?mi=5079&bbsId=2515",
         "board": "https://www.scnu.ac.kr/iphak/na/ntt/selectNttList.do?mi=5079&bbsId=2515"
@@ -2978,7 +2983,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -2997,7 +3002,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
         "board": "https://www.mcu.ac.kr/ipsi/bb/bbBoard.php?boardID=IPSI_NOTICE&pageID=ipsi0501000000",
@@ -3021,7 +3026,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3038,7 +3043,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://admission.cdu.ac.kr/mod/page/view.do?MID=ADM_01050100"
       },
@@ -3056,7 +3061,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3073,7 +3078,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3090,7 +3095,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.msu.ac.kr:443/ipsi/board/list?boardManagementNo=1416&menuLevel=2&menuNo=499",
         "board": "https://www.msu.ac.kr:443/ipsi/board/list?boardManagementNo=1416&menuLevel=2&menuNo=499"
@@ -3109,7 +3114,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3126,7 +3131,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3143,7 +3148,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "board": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56",
         "admission": "https://ca.ac.kr/exam/boardList.do?boardId=CA_904&pageId=exam56"
@@ -3162,7 +3167,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3182,7 +3187,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://www.ikw.ac.kr/ipsi/main.tc",
         "board": "https://www.ikw.ac.kr/ipsi/main.tc",
@@ -3205,7 +3210,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3222,7 +3227,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3239,7 +3244,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3256,7 +3261,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3273,7 +3278,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3290,7 +3295,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.dyu.ac.kr/"
       },
@@ -3308,7 +3313,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://sgu.ac.kr/admissions/notices/transfer",
         "board": "https://sgu.ac.kr/admissions/notices/transfer"
@@ -3329,7 +3334,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요",
         "board": "https://ipsi.uu.ac.kr/",
         "admission": "https://ipsi.uu.ac.kr/",
@@ -3352,7 +3357,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://enter.yu.ac.kr/"
       },
@@ -3370,7 +3375,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3387,7 +3392,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3404,7 +3409,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3421,7 +3426,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.kbc.ac.kr/ipsi/Main.do"
       },
@@ -3439,7 +3444,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.gumi.ac.kr/"
       },
@@ -3457,7 +3462,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://www.mkc.ac.kr/ipsi/"
       },
@@ -3475,7 +3480,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://admission.sunlin.ac.kr/admission/notice",
         "board": "https://admission.sunlin.ac.kr/admission/notice"
@@ -3494,7 +3499,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.asc.ac.kr/ascc/index.do"
       },
@@ -3512,7 +3517,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3529,7 +3534,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3546,7 +3551,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3563,7 +3568,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3580,7 +3585,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2",
         "board": "https://ipsi.kyungnam.ac.kr/ipsi/6836/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaXBzaSUyRjEyMTMlMkZhcnRjbExpc3QuZG8lM0ZiYnNDbFNlcSUzRDYxNSUyNmJic09wZW5XcmRTZXElM0QlMjZpc1ZpZXdNaW5lJTNEZmFsc2UlMjZzcmNoQ29sdW1uJTNEc2olMjZzcmNoV3JkJTNEJTI2"
@@ -3601,7 +3606,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://new.gnu.ac.kr/new/na/ntt/selectNttList.do?bbsId=1953&mi=4966",
         "board": "https://new.gnu.ac.kr/new/na/ntt/selectNttList.do?bbsId=1953&mi=4966",
@@ -3624,7 +3629,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3647,7 +3652,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://go.pusan.ac.kr/"
       },
@@ -3665,7 +3670,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.ysu.ac.kr/ipsi/Main.do"
       },
@@ -3683,7 +3688,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3700,7 +3705,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3731,8 +3736,8 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
-        "state": "대학 사이트 확인 · 입학처 경로 재탐색",
+        "attempted": "2026-12-12T17:56+09:00",
+        "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.gimhae.ac.kr/ipsi"
       },
       "archived": false
@@ -3749,7 +3754,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3766,7 +3771,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "편입 공지 확인 · 새 요강 미감지",
         "admission": "https://www.masan.ac.kr/info/CMS/Board/Board.do?mCode=MN058",
         "board": "https://www.masan.ac.kr/info/CMS/Board/Board.do?mCode=MN058"
@@ -3785,7 +3790,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ibsi.jhc.ac.kr/"
       },
@@ -3803,7 +3808,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3822,7 +3827,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://ibsi.jejunu.ac.kr/10000048?mode=list",
         "board": "https://ibsi.jejunu.ac.kr/10000048?mode=list",
@@ -3846,7 +3851,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3863,7 +3868,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.chu.ac.kr/"
       },
@@ -3881,7 +3886,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3898,7 +3903,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3917,7 +3922,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "해당 학년도 요강 링크 확인",
         "admission": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
         "board": "https://admission.smu.ac.kr/_cheonan/board/bbs.html?bbsid=chunan_notice&ctg_cd=pyunip&mode=list",
@@ -3940,7 +3945,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3957,7 +3962,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -3974,7 +3979,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "공식 사이트 재접속 필요"
       },
       "archived": false
@@ -3991,7 +3996,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "입학처 확인 · 편입 공지 경로 재탐색",
         "admission": "https://ipsi.yeonsung.ac.kr/ipsi/index.do"
       },
@@ -4009,7 +4014,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
@@ -4026,7 +4031,7 @@
       "hospitalStatus": "확인 필요",
       "officialLogo": false,
       "nationalCheck": {
-        "attempted": "2026-12-12T00:15+09:00",
+        "attempted": "2026-12-12T17:56+09:00",
         "state": "대학 사이트 확인 · 입학처 경로 재탐색"
       },
       "archived": false
