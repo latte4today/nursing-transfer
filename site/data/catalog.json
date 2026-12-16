@@ -20477,7 +20477,7 @@
       "우송대": "모집인원 확인",
       "남부대": "모집인원 확인 필요",
       "전남대": "모집인원 확인",
-      "광주보건대": "새 모집요강 미감지",
+      "광주보건대": "입학처 접속 실패",
       "상지대": "모집인원 확인 필요",
       "중원대": "새 모집요강 미감지",
       "청주대": "모집인원 확인 필요",
@@ -20544,7 +20544,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 3285",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 3298",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -20788,7 +20788,7 @@
       "한남대": {
         "title": "편입학 2027학년도 전기 편입학 모집요강 바로가기",
         "url": "https://ibsi.hannam.ac.kr/adms5/transfer/8_1.asp",
-        "attachment": "https://ibsi.hannam.ac.kr/upload/GUIDES/20261216093349001.pdf",
+        "attachment": "https://ibsi.hannam.ac.kr/upload/GUIDES/20261216111818001.pdf",
         "status": "모집인원 확인 필요"
       }
     }
