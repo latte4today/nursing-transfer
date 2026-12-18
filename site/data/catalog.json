@@ -21787,7 +21787,7 @@
       "마산대": "공지 링크 미인식",
       "서울대": "새 모집요강 미감지",
       "광주여대": "모집인원 확인",
-      "가톨릭관동대": "모집인원 확인 필요",
+      "가톨릭관동대": "모집인원 확인",
       "국립군산대": "모집인원 확인 필요",
       "경상국립대": "모집인원 확인",
       "경북대": "모집인원 확인 필요",
@@ -21873,7 +21873,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 3651",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 3664",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -21936,8 +21936,8 @@
       "가톨릭관동대": {
         "title": "편입학 2027학년도 편입학 모집 안내 2026.11.30 더보기",
         "url": "https://www.cku.ac.kr/bbs/iphak/1059/369324/artclView.do?layout=unknown",
-        "status": "모집인원 확인 필요",
-        "attachment": "https://www.cku.ac.kr/bbs/iphak/1059/154074/download.do"
+        "attachment": "https://www.cku.ac.kr/bbs/iphak/1059/154074/download.do",
+        "status": "모집인원 확인"
       },
       "국립군산대": {
         "title": "2027학년도 편입학 모집요강",
