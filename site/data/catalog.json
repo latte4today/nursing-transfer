@@ -21958,12 +21958,12 @@
       "화성의과학대": "새 모집요강 미감지",
       "경복대": "새 모집요강 미감지",
       "동남보건대": "새 모집요강 미감지",
-      "경성대": "모집인원 확인 필요",
+      "경성대": "모집인원 확인",
       "동아대": "모집인원 확인 필요",
       "경남정보대": "입학처 접속 실패",
       "부산보건대": "새 모집요강 미감지",
       "대구대": "모집인원 확인 필요",
-      "우송대": "모집인원 확인",
+      "우송대": "모집인원 확인 필요",
       "남부대": "모집인원 확인 필요",
       "전남대": "모집인원 확인",
       "광주보건대": "새 모집요강 미감지",
@@ -22036,7 +22036,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 4423",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 4426",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -22138,8 +22138,8 @@
       "경성대": {
         "title": "2027학년도 편입학모집 모집요강",
         "url": "https://kscms.ks.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN044&mode=view&mgr_seq=13&board_seq=181030",
-        "status": "모집인원 확인 필요",
-        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk="
+        "attachment": "https://kscms.ks.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjEyNTA0LFk=",
+        "status": "모집인원 확인"
       },
       "동아대": {
         "title": "편입학 2027학년도 편입학 모집요강 05",
@@ -22154,8 +22154,8 @@
       "우송대": {
         "title": "모집요강 2027학년도 편입학 모집요강 2026.11.26",
         "url": "https://ent.wsu.ac.kr/board/read.jsp?id=270292&code=einfo0601",
-        "attachment": "https://ent.wsu.ac.kr/board/download.jsp?file=KO2OuOyehe2VmSkyMDI37ZWZ64WE64PLUSEIOyasOyGoeuMgO2Vmeq1kCDtjrjsnoXsg50g66qo7KeR7JqU6rCVLnBkZgEQUALEQUAL&ek=e6292942e64495b33fc0d6693bbc5605&id=298361",
-        "status": "모집인원 확인"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://ent.wsu.ac.kr/board/download.jsp?file=KO2OuOyehe2VmSkyMDI37ZWZ64WE64PLUSEIOyasOyGoeuMgO2Vmeq1kCDtjrjsnoXsg50g66qo7KeR7JqU6rCVLnBkZgEQUALEQUAL&ek=e6292942e64495b33fc0d6693bbc5605&id=298361"
       },
       "남부대": {
         "title": "모집요강 [편입]2027학년도 편입학 모집요강 2026-12-07",
@@ -22246,8 +22246,8 @@
         "status": "모집인원 확인 필요"
       },
       "충남대": {
-        "title": "2027학년도 편입학전형 모집요강 서식(한글파일) 안내",
-        "url": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2027963&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0301&skey=&sval=&site_dvs=&post_dvs_cd=03&GotoPage=",
+        "title": "2027학년도 편입학전형 모집요강 공지",
+        "url": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2027940&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0301&skey=&sval=&site_dvs=&post_dvs_cd=03&GotoPage=",
         "status": "모집인원 확인 필요"
       },
       "충북대": {
