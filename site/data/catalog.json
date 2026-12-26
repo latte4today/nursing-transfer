@@ -22216,7 +22216,7 @@
       "동명대": "모집인원 확인 필요",
       "광주대": "모집인원 확인 필요",
       "유원대": "입학처 접속 실패",
-      "예수대": "모집인원 확인",
+      "예수대": "모집인원 확인 필요",
       "목포가톨릭대": "모집인원 확인 필요",
       "청암대": "입학처 접속 실패",
       "경남대": "모집인원 확인 필요",
@@ -22310,7 +22310,7 @@
         "status": "모집인원 확인 필요"
       },
       "한양대": {
-        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 4946",
+        "title": "편입학 2027학년도 편입학 전형 모집요강 2026.12.04 4962",
         "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=22184&m_type=PYEONIP&nPage=1",
         "status": "모집인원 확인 필요"
       },
@@ -22446,8 +22446,8 @@
       "예수대": {
         "title": "2027학년도 예수대학교 전기 편입학 모집요강 안내",
         "url": "https://jesus.ac.kr/enter/?menu=190&mode=view&no=697",
-        "attachment": "https://jesus.ac.kr/enter/filedown.php?menu=190&no=12960",
-        "status": "모집인원 확인"
+        "status": "모집인원 확인 필요",
+        "attachment": "https://jesus.ac.kr/enter/filedown.php?menu=190&no=12960"
       },
       "경운대": {
         "title": "2027학년도 편입학모집요강 안내 2026-12-02",
